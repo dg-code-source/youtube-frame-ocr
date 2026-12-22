@@ -23,6 +23,8 @@ using frame OCR, with resumable/pausable runs and progress tracked in git.
 2. **Plan**: compute eligible/pending/skipped status; write `pipeline/progress.md`.
 3. **Process** (oldest first by default): for each pending video, run
    `yt_frame_ocr.py` into `<output_dir>/<video_id>/` with settings from config.
+   The default `crop: auto` detects the text region per video from yellow/white
+   text pixels, so layouts that differ from the usual right-side slide box work.
 4. **Checkpoint**: after each completed/failed video, atomically update
    `pipeline/state.json` and `pipeline/progress.md`, then commit and push to git.
 5. **Master document**: rebuild `<output_dir>/master_transcripts.txt` after each
@@ -70,6 +72,9 @@ python3 pipeline.py --retry-failed --limit 1
 
 # Process a specific video ID
 python3 pipeline.py --video-id VIDEO_ID
+
+# Reprocess a completed video with current settings
+python3 pipeline.py --video-id VIDEO_ID --force --limit 1
 
 # Run without committing/pushing (for testing)
 python3 pipeline.py --no-git --limit 1

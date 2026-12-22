@@ -246,11 +246,11 @@ def eligibility_counts(videos, current_year, exclude_current_year):
     return counts
 
 
-def select_candidates(videos, current_year, exclude_current_year, retry_failed, order):
+def select_candidates(videos, current_year, exclude_current_year, retry_failed, order, force=False):
     candidates = []
     for v in videos.values():
         st = video_status(v, current_year, exclude_current_year)
-        if st == "pending" or (retry_failed and st == "failed"):
+        if st == "pending" or (retry_failed and st == "failed") or (force and st == "done"):
             candidates.append(v)
     if order == "newest":
         candidates.sort(key=lambda v: (v.get("upload_date") or "", v["id"]), reverse=True)
@@ -441,6 +441,7 @@ def main():
     parser.add_argument("--limit", type=int, default=0, help="Process at most N videos this run (0 = all)")
     parser.add_argument("--dry-run", action="store_true", help="Discover/update state and show plan only")
     parser.add_argument("--retry-failed", action="store_true", help="Include failed videos")
+    parser.add_argument("--force", action="store_true", help="Reprocess completed videos too (use with --video-id)")
     parser.add_argument("--video-id", action="append", default=[], help="Only process this video ID (repeatable)")
     parser.add_argument("--order", choices=["oldest", "newest"], default=None, help="Processing order")
     parser.add_argument("--no-git", action="store_true", help="Do not commit or push state/progress")
@@ -482,7 +483,8 @@ def main():
            counts["skipped-current-year"], counts["skipped-future"] + counts["unknown-date"]))
 
     candidates = select_candidates(videos, current_year, exclude_current,
-                                   args.retry_failed, config.get("order", "oldest"))
+                                   args.retry_failed, config.get("order", "oldest"),
+                                   args.force)
     if args.video_id:
         wanted = set(args.video_id)
         candidates = [v for v in candidates if v["id"] in wanted]

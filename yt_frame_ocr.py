@@ -143,6 +143,62 @@ def download_video(url, workdir, args):
     return candidates[0]
 
 
+def detect_auto_crop(samples, video_w, video_h):
+    """Find the text region from sampled frames using bright yellow/white pixels."""
+    if not samples:
+        return None, None
+
+    def collect(mask_fn, exclude_bottom=0.0):
+        xs, ys, shape = [], [], None
+        for path in samples:
+            a = np.asarray(Image.open(path).convert("RGB")).astype(np.int32)
+            h, w = a.shape[:2]
+            shape = (h, w)
+            m = mask_fn(a[..., 0], a[..., 1], a[..., 2])
+            my = max(1, int(h * 0.02))
+            mx = max(1, int(w * 0.02))
+            m[:my, :] = False
+            m[-my:, :] = False
+            m[:, :mx] = False
+            m[:, -mx:] = False
+            if exclude_bottom:
+                m[int(h * (1.0 - exclude_bottom)):, :] = False
+            yy, xx = np.nonzero(m)
+            if len(xx) >= 30:
+                xs.append(xx)
+                ys.append(yy)
+        return xs, ys, shape
+
+    xs, ys, shape = collect(
+        lambda R, G, B: (R > 190) & (G > 160) & (B < 90) & ((R - B) > 120))
+    if not xs:
+        xs, ys, shape = collect(
+            lambda R, G, B: (R > 210) & (G > 210) & (B > 210), exclude_bottom=0.07)
+    if not xs or shape is None:
+        return None, None
+    sh, sw = shape
+    X = np.concatenate(xs)
+    Y = np.concatenate(ys)
+    x0, x1 = np.percentile(X, [1, 99])
+    y0, y1 = np.percentile(Y, [1, 99])
+    pad_x, pad_y = 0.02, 0.02
+    x0 = max(0.0, x0 / sw - pad_x)
+    x1 = min(1.0, x1 / sw + pad_x)
+    y0 = max(0.0, y0 / sh - pad_y)
+    y1 = min(1.0, y1 / sh + pad_y)
+    if x1 - x0 < 0.05 or y1 - y0 < 0.03:
+        return None, None
+    x = max(0, min(int(round(x0 * video_w)), video_w - 2))
+    y = max(0, min(int(round(y0 * video_h)), video_h - 2))
+    w = max(2, min(int(round((x1 - x0) * video_w)), video_w - x))
+    h = max(2, min(int(round((y1 - y0) * video_h)), video_h - y))
+    w -= w % 2
+    h -= h % 2
+    if w < 2 or h < 2:
+        return None, None
+    return (x, y, w, h), (x0, y0, x1, y1)
+
+
 def sample_frames(video, workdir, crop, interval):
     sample_dir = workdir / "samples"
     sample_dir.mkdir(parents=True, exist_ok=True)
@@ -158,16 +214,24 @@ def sample_frames(video, workdir, crop, interval):
     return sorted(sample_dir.glob("sample_*.jpg"))
 
 
-def detect_change_times(samples, interval, threshold):
+def detect_change_times(samples, interval, threshold, frac_box=None):
     prev = None
     times = []
     for idx, path in enumerate(samples):
         img = np.asarray(Image.open(path).convert("L"), dtype=np.int16)
+        if frac_box:
+            h, w = img.shape
+            x0, y0, x1, y1 = frac_box
+            img = img[int(y0 * h):max(int(y1 * h), int(y0 * h) + 1),
+                      int(x0 * w):max(int(x1 * w), int(x0 * w) + 1)]
         if prev is None:
             changed = True
         else:
-            frac = float(np.mean(np.abs(img - prev) > 25))
-            changed = frac >= threshold
+            if img.shape != prev.shape:
+                changed = True
+            else:
+                frac = float(np.mean(np.abs(img - prev) > 25))
+                changed = frac >= threshold
         if changed:
             times.append(idx * interval)
         prev = img
@@ -275,7 +339,7 @@ def clean_text(text, min_letter_ratio):
 
 
 def norm_text(text):
-    return "".join(c for c in text if unicodedata.category(c)[0] in ("L", "N"))
+    return "".join(c for c in text if unicodedata.category(c)[0] in ("L", "N", "M"))
 
 
 def group_slides(results, threshold):
@@ -361,7 +425,7 @@ def main():
     parser.add_argument("--min-conf", type=float, default=45,
                         help="Minimum Tesseract word confidence (0-100) to keep")
     parser.add_argument("--crop", default=None,
-                        help="Text region X:Y:W:H in pixels or percentages (e.g. 38%%:4%%:61%%:90%%)")
+                        help="Text region X:Y:W:H in pixels or percentages, or 'auto' to detect it")
     parser.add_argument("--text-color", default="auto",
                         help="auto, none, or comma-separated colours: yellow,white,red,green,blue,orange,cyan,magenta or #rrggbb")
     parser.add_argument("--color-tol", type=float, default=100,
@@ -416,10 +480,20 @@ def main():
             if not video.is_file():
                 raise SystemExit("Video file not found: %s" % video)
         width, height = probe_size(video)
-        crop = parse_crop(args.crop, width, height)
+        auto_crop = bool(args.crop) and args.crop.strip().lower() == "auto"
+        frac_box = None
+        if auto_crop:
+            samples = sample_frames(video, workdir, None, args.interval)
+            crop, frac_box = detect_auto_crop(samples, width, height)
+            if crop:
+                log("Auto crop X:Y:W:H = %d:%d:%d:%d" % (crop[0], crop[1], crop[2], crop[3]))
+            else:
+                log("Auto crop failed; using full frame")
+        else:
+            crop = parse_crop(args.crop, width, height)
+            samples = sample_frames(video, workdir, crop, args.interval)
 
-        samples = sample_frames(video, workdir, crop, args.interval)
-        times = detect_change_times(samples, args.interval, args.change_threshold)
+        times = detect_change_times(samples, args.interval, args.change_threshold, frac_box)
         log("Detected %d candidate text frames" % len(times))
 
         results = []

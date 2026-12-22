@@ -83,7 +83,7 @@ Run `python3 yt_frame_ocr.py --help` for all options.
 | `-o`, `--output` | `out` | Output directory |
 | `-l`, `--lang` | `eng` | Tesseract languages, e.g. `hin`, `hin+eng` |
 | `--psm` | `6` | Tesseract page segmentation mode |
-| `--crop` | full frame | Text region `X:Y:W:H`; pixels or percent values (e.g. `38%:4%:61%:90%`) |
+| `--crop` | full frame | Text region `X:Y:W:H` (pixels or percent, e.g. `38%:4%:61%:90%`) or `auto` to detect from yellow/white text |
 | `--text-color` | `auto` | `auto`, `none`, or comma-separated colour names/hex |
 | `--color-tol` | `100` | RGB distance tolerance for explicit colours |
 | `--bg-distance` | `90` | Distance from background median for `auto` |
@@ -147,6 +147,9 @@ python3 pipeline.py --retry-failed --limit 1
 # Process one specific video ID
 python3 pipeline.py --video-id fTQassXOzHk
 
+# Reprocess a completed video (e.g. after changing crop/OCR settings)
+python3 pipeline.py --video-id fTQassXOzHk --force --limit 1
+
 # Use custom output directory / no git (testing)
 python3 pipeline.py --no-git --output /tmp/ocr_out --limit 1
 ```
@@ -159,6 +162,9 @@ Outputs go to `pipeline/config.json` -> `output_dir` (default
 - `<video_id>/slides.json`
 - `<video_id>/slides/`
 - `master_transcripts.txt` — combined document of all completed videos
+
+The default config uses `"crop": "auto"`, which detects the text region per
+video (so both right-side slide layouts and full-width slide layouts work).
 
 After each video the pipeline atomically saves `pipeline/state.json` and
 `pipeline/progress.md`, rebuilds the master document, and commits/pushes the
