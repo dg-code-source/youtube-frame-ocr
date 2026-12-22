@@ -123,3 +123,43 @@ Run `python3 yt_frame_ocr.py --help` for all options.
 - Only works on text that is visibly rendered in the video frames (no audio transcription).
 - OCR quality depends on frame resolution, font, contrast, and language data.
 - Moving backgrounds or multi-coloured backgrounds may produce noise with `auto` masking; prefer explicit `--text-color` or a tighter crop.
+
+## Channel pipeline (incremental, resumable)
+
+`pipeline.py` runs the OCR tool over a whole YouTube channel in an incremental,
+pausable way. Plan: `pipeline/PLAN.md`. Settings: `pipeline/config.json`.
+Progress is tracked in git (`pipeline/state.json`, `pipeline/progress.md`).
+
+Default channel: `@SwamiSharnanandJiMaharaj` — all videos older than the current
+calendar year are processed (uploads from the current year are skipped and
+re-evaluated in later years).
+
+```bash
+# Discover channel videos and show the pending plan (no OCR)
+python3 pipeline.py --dry-run
+
+# Process up to 3 pending videos; safe to stop with Ctrl+C and re-run
+python3 pipeline.py --limit 3
+
+# Retry failed videos
+python3 pipeline.py --retry-failed --limit 1
+
+# Process one specific video ID
+python3 pipeline.py --video-id fTQassXOzHk
+
+# Use custom output directory / no git (testing)
+python3 pipeline.py --no-git --output /tmp/ocr_out --limit 1
+```
+
+Outputs go to `pipeline/config.json` -> `output_dir` (default
+`/mnt/sdcard/Download/code/video/pipeline_out`):
+
+- `<video_id>/transcript.txt`
+- `<video_id>/transcript_timestamped.txt`
+- `<video_id>/slides.json`
+- `<video_id>/slides/`
+- `master_transcripts.txt` — combined document of all completed videos
+
+After each video the pipeline atomically saves `pipeline/state.json` and
+`pipeline/progress.md`, rebuilds the master document, and commits/pushes the
+progress files to git. Interrupted videos are retried on the next run.

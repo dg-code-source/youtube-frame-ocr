@@ -1,0 +1,20 @@
+{
+  "channel_url": "https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos",
+  "output_dir": "/mnt/sdcard/Download/code/video/pipeline_out",
+  "exclude_current_year": true,
+  "order": "oldest",
+  "max_height": 720,
+  "ocr": {
+    "lang": "hin",
+    "crop": "38%:4%:61%:90%",
+    "text_color": "auto",
+    "min_conf": 45,
+    "scale": 2,
+    "interval": 1.0,
+    "change_threshold": 0.01
+  },
+  "git": {
+    "auto_commit": true,
+    "auto_push": true
+  }
+}
