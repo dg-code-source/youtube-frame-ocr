@@ -1,0 +1,1332 @@
+Video: https://www.youtube.com/watch?v=fhRDgjQAsvw
+Engines: Tesseract + RapidOCR + Tesseract (best)
+Slides: 45 | with disagreements: 44 | majority-resolved slides: 39 | heuristic tie-break slides: 30
+============================================================
+
+[00:00] method=heuristic agreement=0.959
+Line 1:
+  Tesseract         : (no line)
+  RapidOCR           [0.96]: प्रेम
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
+  Final: प्रेम
+Line 2:
+  Tesseract          [0.90]: मानव सेवा संघ के प्रवर्त्तक सन्त ब्रह्मलीन पूज्यपाद
+  RapidOCR           [0.93]: मानव सेवा संघ के प्रवर्तक सन्त ब्रह्मलीन पूज्पाद
+  Tesseract (best)   [0.87]: मानव सेवा संघ के सन्त ब्रह्मललीन पूज्यपाद
+  Decision: heuristic tie-break
+  Chosen: Tesseract
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: मानव सेवा संघ के प्रवर्त्तक सन्त ब्रह्मलीन पूज्यपाद
+
+[00:44] method=majority+heuristic agreement=0.987
+Line 2:
+  Tesseract          [0.95]: है इसंलिए कि क्रोध की उत्पत्ति न
+  RapidOCR           [0.97]: है इसलिए कि क्रोध की उत्पत्ि न
+  Tesseract (best)   [0.96]: है कि क्रोध की उत्पत्ति न
+  Decision: heuristic tie-break
+  Chosen: Tesseract
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: है इसंलिए कि क्रोध की उत्पत्ति न
+Line 3:
+  Tesseract          [0.95]: हों; दूसरों के अधिकार की रक्षा
+  RapidOCR           [0.96]: हो; दूसरों के अधिकार की रक्षा
+  Tesseract (best)   [0.91]: हों; दूसरों के अधिकार की रक्षा
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: हों; दूसरों के अधिकार की रक्षा
+Line 5:
+  Tesseract          [0.90]: की निवृत्ति हो जाये । तो-विद्यमान
+  RapidOCR           [0.97]: की निवृत्ि हो जाये । तो-विद्यमान
+  Tesseract (best)   [0.92]: की निवृत्ति हो जाये । तो-विद्यमान
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: की निवृत्ति हो जाये । तो-विद्यमान
+Line 8:
+  Tesseract          [0.93]: को कहते हैं- राग-रहित होना।
+  RapidOCR           [0.95]: को कहते है- राग-रहित होना।
+  Tesseract (best)   [0.93]: को कहते हैं- राग-रहित होना।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: को कहते हैं- राग-रहित होना।
+
+[01:06] method=majority agreement=0.983
+Line 2:
+  Tesseract          [0.94]: इसकां कोई दृश्य नहीं बना सकते-
+  RapidOCR           [0.97]: इसका कोई इश्य नहीं बना सकते-
+  Tesseract (best)   [0.94]: इसकां कोई दृश्य नहीं बना सकते-
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: इसकां कोई दृश्य नहीं बना सकते-
+Line 3:
+  Tesseract          [0.93]: आपंकी रहन-सहन का ढ़ग ऐसा
+  RapidOCR           [0.97]: आपकी रहन-सहन का ढ़ग ऐसा
+  Tesseract (best)   [0.84]: आपकी रहन-सहन का ढ़ग ऐसा
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: आपकी रहन-सहन का ढ़ग ऐसा
+
+[01:27] method=majority+heuristic agreement=0.984
+Line 2:
+  Tesseract          [0.92]: ब्रह्मवित्‌ हो जाइए। यह राग-रहित
+  RapidOCR           [0.97]: ब्रहवित हो जाइए। यह राग-रहित
+  Tesseract (best)   [0.88]: ब्रह्मवित्‌ हो जाइए। यह राग-रहित
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: ब्रह्मवित्‌ हो जाइए। यह राग-रहित
+Line 5:
+  Tesseract          [0.94]: तब होता है जब हम पर जो द्वूसरों
+  RapidOCR           [0.99]: तब होता है जब हम पर जो दूसरों
+  Tesseract (best)   [0.91]: तब होता है जब हम पर जो द्रसरों
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise tie (1 pair wins each); chose highest confidence/preferred source
+  Final: तब होता है जब हम पर जो दूसरों
+Line 6:
+  Tesseract          [0.97]: के अधिकार हैं उनको देते रहें,
+  RapidOCR           [0.95]: के अधिकार हैं उनको ल देते रहें
+  Tesseract (best)   [0.95]: के अधिकार हैं उनको देते रहें,
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: के अधिकार हैं उनको देते रहें,
+
+[02:00] method=majority+heuristic agreement=0.972
+Line 1:
+  Tesseract          [0.95]: धर्म का अर्थ इतना ही है- दूसरों
+  RapidOCR           [0.96]: धर्म का अर्थ इतना ही है-दूसरों
+  Tesseract (best)   [0.92]: धर्म का अर्थ इतना ही है- ट्रसरों
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: धर्म का अर्थ इतना ही है-दूसरों
+Line 5:
+  Tesseract          [0.95]: है, धर्म और चीज है। तो धर्म
+  RapidOCR           [0.98]: है, ध्म और चीज है। मजहब तो धर्म
+  Tesseract (best)   [0.95]: है, धर्म और चीज है। मजहब तो धर्म
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: है, ध्म और चीज है। मजहब तो धर्म
+Line 6:
+  Tesseract          [0.94]: का बाह्य रूप है- एक देशीय, और
+  RapidOCR           [0.96]: का बाहा रूप है- एक देशीय, और
+  Tesseract (best)   [0.92]: का बाहा रूप है- एक देशीय, और
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: का बाहा रूप है- एक देशीय, और
+
+[02:18] method=majority agreement=0.974
+Line 1:
+  Tesseract          [0.94]: तो हम धर्म-विज्ञान के अनुसार
+  RapidOCR           [0.97]: तो हम धर्म-वि्ञान के अनुसार
+  Tesseract (best)   [0.95]: तो हम धर्म-विज्ञान के अनुसार
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो हम धर्म-विज्ञान के अनुसार
+Line 3:
+  Tesseract          [0.89]: विज्ञान के अनुसार जीवनमुक्त हो
+  RapidOCR           [0.98]: विज्ञान के अनुसार जीवनमुक्त हो
+  Tesseract (best)   [0.96]: विज्ञान के अनुसार हो
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: विज्ञान के अनुसार जीवनमुक्त हो
+Line 5:
+  Tesseract          [0.94]: अनुसार हो सकते हैं।
+  RapidOCR           [0.96]: अनुसार भगवत्भक्त हो सकते हैं।
+  Tesseract (best)   [0.93]: अनुसार हो सकते हैं।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: अनुसार हो सकते हैं।
+
+[02:44] method=heuristic agreement=0.992
+Line 9:
+  Tesseract          [0.71]: नहीं रहती- तही भक्त हो जाता हेै।
+  RapidOCR           [0.95]: नहीं रहती- वही भक्त हो जाता है।
+  Tesseract (best)   [0.88]: नहीं रहती- भक्त हो जाता है।
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: नहीं रहती- वही भक्त हो जाता है।
+
+[03:18] method=majority+heuristic agreement=0.952
+Line 1:
+  Tesseract          [0.86]: क्यों? क्योंकि संसार माने उत्पन्न
+  RapidOCR           [0.93]: क्यों? क्योंकि संसार माने उत्पत्र
+  Tesseract (best)   [0.87]: क्यों? क्योंकि संसार माने
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: क्यों? क्योंकि संसार माने उत्पत्र
+Line 2:
+  Tesseract          [0.96]: हुई चीज और जिसको उत्पन्न हुई
+  RapidOCR           [0.97]: हुई चीज और जिसको उत्पत्र हुई
+  Tesseract (best)   [0.93]: हुई चीज और जिसको उत्पन्न हुई
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: हुई चीज और जिसको उत्पन्न हुई
+Line 4:
+  Tesseract          [0.95]: उसे अनुत्पन्न हुआ जीवन मिल जाता
+  RapidOCR           [0.94]: उसे अनुत्त्र हुआ जीवन मिल जाता
+  Tesseract (best)   [0.94]: उसे अनुत्पन्न हुआ जीवन मिल जाता
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: उसे अनुत्पन्न हुआ जीवन मिल जाता
+
+[03:37] method=majority+heuristic agreement=0.304
+Line 1:
+  Tesseract          [0.83]: प्रश्न- ब्रह्मवित्‌ होना और भक्त होना
+  RapidOCR           [0.92]: प्रश्न- बरहमवित् होना और भक्त होना
+  Tesseract (best)   [0.89]: प्रश्न- होना और भक्त होना
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: प्रश्न- बरहमवित् होना और भक्त होना
+Line 2:
+  Tesseract          [0.96]: एक ही बात है?
+  RapidOCR           [0.93]: एक ही बात है?
+  Tesseract (best)   [0.91]: एक ही बात हे?
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: एक ही बात है?
+Line 3:
+  Tesseract          [0.91]: उत्तर- हाँ, एक ही बात हे- एक ही
+  RapidOCR           [0.95]: उत्तर- हाँ, एक ही बात है- एक ही
+  Tesseract (best)   [0.94]: उत्तर- हाँ, एक ही बात एक ही
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: उत्तर- हाँ, एक ही बात है- एक ही
+Line 4:
+  Tesseract          [0.92]: बात है। यह तो ऐसा है भेया, कि स्थूल
+  RapidOCR           [0.94]: बात है। यह तो ऐसा है भैया, कि स्थूल
+  Tesseract (best)   [0.91]: बात है। यह तो ऐसा है कि स्थूल
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: बात है। यह तो ऐसा है भैया, कि स्थूल
+Line 5:
+  Tesseract          [0.87]: जगत्‌, सुक्ष्म जगतू, कारण जगत्‌ और
+  RapidOCR           [0.96]: जगत्, सुक्षम जगत्, कारण जगत् और
+  Tesseract (best)   [0.84]: जगतु, सुक्ष्म जगतु, कारण जगत्‌ और
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: जगत्, सुक्षम जगत्, कारण जगत् और
+Line 7:
+  Tesseract          [0.91]: शरीर क्या है? सृष्टि का एक और छोट
+  RapidOCR           [0.95]: शरीर क्या है? सृष्ट का एक और छोटा
+  Tesseract (best)   [0.93]: शरीर क्या हे? सृष्टि का एक और छोटा
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: शरीर क्या है? सृष्ट का एक और छोटा
+Line 9:
+  Tesseract          [0.91]: सूक्ष्म और कारण। तो स्थूल शरीर,
+  RapidOCR           [0.95]: सूक्म और कारण। तो स्थूल शरीर, सूक्ष्म
+  Tesseract (best)   [0.88]: सूक्ष्म और कारण। तो स्थूल शरीर, सूक्ष्म
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: सूक्म और कारण। तो स्थूल शरीर, सूक्ष्म
+
+[04:18] method=majority+heuristic agreement=0.967
+Line 1:
+  Tesseract          [0.95]: शुद्ध होता है, अचाह होने से सूक्ष्म शरीर
+  RapidOCR           [0.92]: शुद्ध होता है, अचाह होने से सू्ष्म शरीर
+  Tesseract (best)   [0.94]: शुद्ध होता है, अचाह होने से सूक्ष्म शरीर
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: शुद्ध होता है, अचाह होने से सूक्ष्म शरीर
+Line 2:
+  Tesseract          [0.95]: शुद्ध हो जाता हे और अप्रयत्र होने से
+  RapidOCR           [0.93]: शुद्ध हो जाता है और अप्रयल होने से
+  Tesseract (best)   [0.95]: शुद्ध हो जाता है और अप्रयत्र होने से
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: शुद्ध हो जाता है और अप्रयत्र होने से
+Line 6:
+  Tesseract          [0.86]: स्थूल शरीर और स्थूल जगत्‌ की
+  RapidOCR           [1.00]: स्थूल शरीर और स्थूल जगत की
+  Tesseract (best)   [0.86]: स्थूल शरीर और स्थूल जगत्‌ की
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: स्थूल शरीर और स्थूल जगत्‌ की
+Line 8:
+  Tesseract          [0.95]: से सूक्ष्म शरीर और सूक्ष्म जगत्‌ की
+  RapidOCR           [0.93]: से सूक्षम शरीर और सू्ष्म जगत् की
+  Tesseract (best)   [0.93]: से सूक्ष्म शरीर और सूक्ष्म जगत्‌ की
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: से सूक्ष्म शरीर और सूक्ष्म जगत्‌ की
+Line 9:
+  Tesseract          [0.94]: आवश्यकता नहीं रहती ओर अप्रयत्र
+  RapidOCR           [0.97]: आवश्यकता नहीं रहती और अप्रयल
+  Tesseract (best)   [0.93]: आवश्यकता नहीं रहती और अप्रयत्र
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: आवश्यकता नहीं रहती और अप्रयत्र
+Line 10:
+  Tesseract          [0.96]: होने से कारण शरीर और कारण जगत
+  RapidOCR           [0.97]: होने से कारण शरीर और कारण जगत्
+  Tesseract (best)   [0.96]: होने से कारण शरीर और कारण जगत
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: होने से कारण शरीर और कारण जगत
+
+[04:54] method=majority+heuristic agreement=0.833
+Line 1:
+  Tesseract          [0.80]: याह था कह दा स्थूल सूद्षम भ,
+  RapidOCR           [0.95]: चाहे यो कह दो कि स्थूल सूक्ष्म में,
+  Tesseract (best)   [0.83]: चाह वा कह दा स्थूल सूदम म,
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: चाहे यो कह दो कि स्थूल सूक्ष्म में,
+Line 2:
+  Tesseract          [0.95]: सूक्ष्म कारण में विलीन हो जाता है
+  RapidOCR           [0.97]: सूक्षम कारण में विलीन हो जाता है
+  Tesseract (best)   [0.94]: सूक्ष्म कारण में विलीन हो जाता है
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: सूक्ष्म कारण में विलीन हो जाता है
+Line 3:
+  Tesseract          [0.86]: और फिर देहातीत जीवन की प्राप्ति
+  RapidOCR           [0.98]: और फिर देहातीत जीवन की प्राप्ति
+  Tesseract (best)   [0.93]: और फिर देहातीत जींवन की प्राप्ति
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: और फिर देहातीत जीवन की प्राप्ति
+Line 7:
+  Tesseract          [0.95]: तरह से भी कह सकते हैं-
+  RapidOCR           [0.97]: दूसरी तरह से भी कह सकते हैं-
+  Tesseract (best)   [0.95]: तरह से भी कह सकते हैं-
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: lone result is more complete and contains the majority text (confidence comparable)
+  Final: दूसरी तरह से भी कह सकते हैं-
+Line 8:
+  Tesseract          [0.93]: इन्द्रियों की शक्ति को मन में लय
+  RapidOCR           [0.97]: इ्द्वियों की शक्ति को मन में लय
+  Tesseract (best)   [0.93]: इन्द्रियों की शक्ति को मन में लय
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: इन्द्रियों की शक्ति को मन में लय
+Line 9:
+  Tesseract          [0.94]: करदो, मन की शक्ति को बुद्धि में लय
+  RapidOCR           [0.95]: करदो, मन की शक्ति को बुद्ध में लय
+  Tesseract (best)   [0.89]: करदो, मन की शक्ति को बुद्धि में लय
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: करदो, मन की शक्ति को बुद्धि में लय
+Line 10:
+  Tesseract         : (no line)
+  RapidOCR           [0.90]: कर हो।
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
+  Final: कर हो।
+
+[05:56] method=majority agreement=0.996
+Line 1:
+  Tesseract          [0.95]: भौतिकवाद का अर्थ यह नहीं है
+  RapidOCR           [0.99]: भौतिकवाद का अर्थ यह नहीं है
+  Tesseract (best)   [0.96]: का अर्थ यह नहीं है
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: भौतिकवाद का अर्थ यह नहीं है
+Line 5:
+  Tesseract          [0.91]: प्राप्ति हो जाये । उसमें बड़ी-बड़ी
+  RapidOCR           [0.96]: प्राप्ि हो जाये । उसमें बड़ी-बड़ी
+  Tesseract (best)   [0.83]: प्राप्ति हो जाये । उसमें बड़ी -बड़ी
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: प्राप्ति हो जाये । उसमें बड़ी -बड़ी
+Line 6:
+  Tesseract          [0.92]: अलौकिक शक्तियाँ भी आती है।
+  RapidOCR           [0.99]: अलौकिक शक्तियाँ भी आती है।
+  Tesseract (best)   [0.85]: अलौकिक शकक्‍्तियाँ भी आती है।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: अलौकिक शक्तियाँ भी आती है।
+
+[07:23] method=majority+heuristic agreement=0.919
+Line 1:
+  Tesseract          [0.76]: तान चरह स पाग का 6 जाता
+  RapidOCR           [0.94]: तीन तरह से योग की प्राप्ति हो जाती
+  Tesseract (best)   [0.61]: तरह घाग ज्ाग्त हा जाता
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: तीन तरह से योग की प्राप्ति हो जाती
+Line 2:
+  Tesseract          [0.93]: है- धर्मात्मा होने से भी- यह कर्मयोग
+  RapidOCR           [0.97]: है- धर्मा्मा होने से भी- यह कर्मयोग
+  Tesseract (best)   [0.93]: है- धर्मात्मा होने से भी- यह कर्मयोग
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: है- धर्मात्मा होने से भी- यह कर्मयोग
+Line 5:
+  Tesseract          [0.93]: भक्तियोग कहलाता है। तो चाहे कर्म के
+  RapidOCR           [1.00]: भक्तियोग कहलाता है। तो चाहे कर्म के
+  Tesseract (best)   [0.92]: भक्तियोग कहलाता हे। तो चाहे कर्म के
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: भक्तियोग कहलाता है। तो चाहे कर्म के
+Line 6:
+  Tesseract          [0.96]: द्वारा योग प्राप्त करो अथवा ज्ञान के द्वारा
+  RapidOCR           [0.98]: द्वारा योग प्राप्त करो अथवा जान के द्वारा
+  Tesseract (best)   [0.96]: द्वारा योग प्राप्त करो अथवा ज्ञान के द्वारा
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: द्वारा योग प्राप्त करो अथवा ज्ञान के द्वारा
+Line 9:
+  Tesseract          [0.95]: है जो कि मनुष्यमात्र को मिल सकता है।
+  RapidOCR           [0.97]: है जो कि मनुष्यमात्र को मिल सकता है।
+  Tesseract (best)   [0.90]: हे जो कि मनुष्यमात्र को मिल सकता हे।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: है जो कि मनुष्यमात्र को मिल सकता है।
+
+[08:25] method=majority agreement=0.994
+Line 2:
+  Tesseract          [0.95]: आस्था, श्रद्धा, विश्वास की प्रबलता है कि
+  RapidOCR           [0.94]: आस्था, शबद्धा, विश्वास की प्रबलता हैकि
+  Tesseract (best)   [0.91]: आस्था, श्रद्धा, विश्वास की प्रबलता है कि
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: आस्था, श्रद्धा, विश्वास की प्रबलता है कि
+
+[09:08] method=majority+heuristic agreement=0.913
+Line 1:
+  Tesseract          [0.91]: प्रश्न- अकिंचन और अचाह के
+  RapidOCR           [0.95]: प्रश्न- अकिचन और अचाह होने के
+  Tesseract (best)   [0.81]: प्रश्न- अ्किंचन और अचाह होने के
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: प्रश्न- अकिचन और अचाह होने के
+Line 2:
+  Tesseract          [0.86]: बाद अप्रयत्र होना क्या है?
+  RapidOCR           [0.98]: बाद अप्रयल होना क्या है?
+  Tesseract (best)   [0.90]: बाद अप्रयत्र होना क्या है?
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: बाद अप्रयत्र होना क्या है?
+Line 3:
+  Tesseract          [0.90]: पूज्यपाद- देखो, अकिंचन और
+  RapidOCR           [0.96]: पूज्यपाद- देखो, अकिचन और
+  Tesseract (best)   [0.92]: पूज्यपाद- देखो, अकिंचन और
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: पूज्यपाद- देखो, अकिंचन और
+Line 5:
+  Tesseract          [0.96]: होती है न! करने में भी तो रस आता है।
+  RapidOCR           [0.97]: होती है न! करने में भी तो रस आता है।
+  Tesseract (best)   [0.95]: होती हे न! करने में भी तो रस आता है।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: होती है न! करने में भी तो रस आता है।
+Line 6:
+  Tesseract          [0.96]: जेसे आप अपने जीवन में देखिए कि
+  RapidOCR           [0.97]: जैसे आप अपने जीवन में देखिए कि
+  Tesseract (best)   [0.95]: जेसे आप अपने जीवन में देखिए कि
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: जेसे आप अपने जीवन में देखिए कि
+Line 7:
+  Tesseract          [0.89]: अगर हम कहें कि पैर दबाओ तो केसा
+  RapidOCR           [0.98]: अगर हम कहें कि पैर दबाओ तो कैसा
+  Tesseract (best)   [0.94]: अगर हम कहें कि पेर दबाओ तो केसा
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: अगर हम कहें कि पैर दबाओ तो कैसा
+Line 9:
+  Tesseract          [0.95]: लगता है, बेठने से भी ज्यादा शान्ति
+  RapidOCR           [0.98]: लगता है, बैठने से भी ज्यादा शान्ति
+  Tesseract (best)   [0.94]: लगता है, बेठने से भी ज्यादा शान्ति
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: लगता है, बेठने से भी ज्यादा शान्ति
+Line 10:
+  Tesseract          [0.95]: लगती
+  RapidOCR           [1.00]: लगती है-
+  Tesseract (best)   [0.93]: लगती
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: लगती
+
+[09:33] method=majority+heuristic agreement=0.979
+Line 2:
+  Tesseract          [0.92]: है। मैं कुछ कर रहा हूँ- इस बात का भी
+  RapidOCR           [0.92]: है। मैं कुछ कर रहा हू-इस बात का भी
+  Tesseract (best)   [0.95]: है। में कुछ कर रहा हूँ- इस बात का भी
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: है। मैं कुछ कर रहा हू-इस बात का भी
+Line 3:
+  Tesseract          [0.94]: सुंख होता हैं। अहंकृति-रहित माने अपने
+  RapidOCR           [0.96]: सुख होता है। अहंकृति-रहित माने अपने
+  Tesseract (best)   [0.89]: सुख होंता हैं। अहंकृति-रहित माने अपने
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise tie (1 pair wins each); chose highest confidence/preferred source
+  Final: सुख होता है। अहंकृति-रहित माने अपने
+Line 5:
+  Tesseract          [0.94]: इसको अप्रयत्र होना कहते हैं। करना
+  RapidOCR           [0.99]: इसको अप्रयल होना कहते हैं। करना
+  Tesseract (best)   [0.92]: इसको अप्रयत्र होना कहते हैं। करना
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: इसको अप्रयत्र होना कहते हैं। करना
+Line 6:
+  Tesseract          [0.96]: शेष नहीं है अर्थात्‌ अपने लिए कुछ भी
+  RapidOCR           [0.96]: शेष नहीं है अर्थांत् अपने लिए कुछ भी
+  Tesseract (best)   [0.96]: शेष नहीं हे अर्थात्‌ अपने लिए कुछ भी
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: शेष नहीं है अर्थांत् अपने लिए कुछ भी
+Line 7:
+  Tesseract          [0.94]: करना शेष नहीं है- यह अहंकृति-रहित
+  RapidOCR           [0.98]: करना शेष नहीं है- यह अहंकृति-रहित
+  Tesseract (best)   [0.89]: करना शेष नहीं हे- यह अहंकृति-रहित
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: करना शेष नहीं है- यह अहंकृति-रहित
+
+[09:50] method=majority+heuristic agreement=0.955
+Line 1:
+  Tesseract          [0.82]: श्रीता- यह अप्रयत्र होना क्या
+  RapidOCR           [0.95]: श्रोता- यह अप्रयल होना क्या
+  Tesseract (best)   [0.83]: श्रोता- यह अप्रयत्र होना क्या
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: श्रोता- यह अप्रयल होना क्या
+Line 3:
+  Tesseract          [0.94]: स्वामी जी- हाँ अध्यात्मवाद है, शुद्ध
+  RapidOCR           [0.91]: स्वामी जी- हाँ अध्यातमवाद है, शुद्ध
+  Tesseract (best)   [0.94]: स्वामी जी- हाँ अध्यात्मवाद है, शुद्ध
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: स्वामी जी- हाँ अध्यात्मवाद है, शुद्ध
+
+[09:56] method=majority+heuristic agreement=0.984
+Line 3:
+  Tesseract          [0.94]: अर्थ होता हे कि जिसने अपनी असमर्थता
+  RapidOCR           [0.98]: अर्थ होता है कि जिसने अपनी असमर्थता
+  Tesseract (best)   [0.96]: अर्थ होता है कि जिसने अपनी
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: अर्थ होता है कि जिसने अपनी असमर्थता
+Line 6:
+  Tesseract          [0.89]: जाएँगी, अपने आप। और धर्मात्मा में भी
+  RapidOCR           [0.98]: जाएँगी, अपने आप। और ध्मात्मा में भी
+  Tesseract (best)   [0.94]: जाएँगी, अपने आप। और धर्मात्मा में भी
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: जाएँगी, अपने आप। और धर्मात्मा में भी
+Line 7:
+  Tesseract          [0.94]: तीनों बातें आ जाएँगी ओर अध्यात्मवाद
+  RapidOCR           [0.98]: तीनों बातें आ जाएँंगी और अध्यात्मवाद
+  Tesseract (best)   [0.93]: तीनों बातें आ जाएँगी और अध्यात्मवाद
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: तीनों बातें आ जाएँंगी और अध्यात्मवाद
+Line 8:
+  Tesseract          [0.95]: में भी तीनों बातें आ जाएँगी।
+  RapidOCR           [0.96]: में भी तीनों बातें आ जाएँंगी।
+  Tesseract (best)   [0.94]: में भी तीनों बातें आ जाएँगी।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: में भी तीनों बातें आ जाएँगी।
+
+[10:25] method=majority+heuristic agreement=0.991
+Line 1:
+  Tesseract          [0.91]: आस्था का मतलब कया है? अगर
+  RapidOCR           [0.99]: आस्था का मतलब क्या है? अगर
+  Tesseract (best)   [0.91]: आस्था का मतलब क्या हे? अगर
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: आस्था का मतलब क्या है? अगर
+Line 3:
+  Tesseract          [0.92]: माननां क्‍यों जरूरी है? देखा तो है नहीं,
+  RapidOCR           [0.96]: मानना क्यों जरूरी है? देखा तो है नहीं,
+  Tesseract (best)   [0.93]: माननां क्यों जरूरी है? देखा तो है नहीं,
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: माननां क्यों जरूरी है? देखा तो है नहीं,
+Line 5:
+  Tesseract          [0.85]: मानना क्‍यों जरूरी है? ऐरे-गैरे नत्यू-खेरे
+  RapidOCR           [0.95]: मानना क्यों जरूरी है? ऐरे-गैरे न्यू-खेरे
+  Tesseract (best)   [0.90]: मानना क्यों जरूरी है? ऐरे-गैरे नत्यू-खेरे
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: मानना क्यों जरूरी है? ऐरे-गैरे नत्यू-खेरे
+Line 7:
+  Tesseract          [0.94]: होता भाई। परमात्मा को मानने का प्रश्र
+  RapidOCR           [0.96]: होता भाई। परमात्मा को मानने का प्रश्वर
+  Tesseract (best)   [0.92]: होता भाई। परमात्मा को मानने का प्रश्र
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: होता भाई। परमात्मा को मानने का प्रश्र
+
+[11:47] method=majority agreement=0.983
+Line 2:
+  Tesseract          [0.94]: लेकिन परमात्मा को अपना मनवाना
+  RapidOCR           [0.99]: लेकिन परमात्मा को अपना मनवाना
+  Tesseract (best)   [0.94]: परमात्मा को अपना मनवाना
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: लेकिन परमात्मा को अपना मनवाना
+Line 3:
+  Tesseract          [0.95]: अभीष्ट नहीं है। सृष्टि को कुछ लोग
+  RapidOCR           [0.95]: अभीष्ट नहीं है। सृष्ट को कुछ लोग
+  Tesseract (best)   [0.88]: अभीष्ट नहीं है। सृष्टि को कुछ लोग
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: अभीष्ट नहीं है। सृष्टि को कुछ लोग
+Line 4:
+  Tesseract          [0.96]: ईश्वरकृत मानते हैं, कुछ लोग प्राकृतिक
+  RapidOCR           [0.93]: ईश्रकृत मानतेहैं कुछ लोग प्राकृतिक
+  Tesseract (best)   [0.95]: ईश्वरकृत मानते हैं, कुछ लोग प्राकृतिक
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: ईश्वरकृत मानते हैं, कुछ लोग प्राकृतिक
+Line 5:
+  Tesseract          [0.95]: यानी स्वभाव से ही मानते हैं। यानी खेल
+  RapidOCR           [0.98]: यानी स्वभाव से ही मानते है। यानी खेल
+  Tesseract (best)   [0.95]: यानी स्वभाव से ही मानते हैं। यानी खेल
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: यानी स्वभाव से ही मानते हैं। यानी खेल
+Line 6:
+  Tesseract          [0.95]: को मानते हैं, खिलोने को मानते हैं और
+  RapidOCR           [0.96]: को मानते हैं, , खिलौने को मानते हैं और
+  Tesseract (best)   [0.93]: को मानते हैं, खिलौने को मानते हैं और
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: को मानते हैं, , खिलौने को मानते हैं और
+Line 8:
+  Tesseract          [0.93]: हैं। ऐसे दोनों सिद्धान्त है।
+  RapidOCR           [0.94]: हैं। ऐसे दोनों सिद्वान्त है।
+  Tesseract (best)   [0.92]: हैं। ऐसे दोनों सिद्धान्त है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: हैं। ऐसे दोनों सिद्धान्त है।
+
+[12:48] method=majority agreement=0.982
+Line 1:
+  Tesseract          [0.95]: तो बुराई-रहित होना सृष्टि का विधान
+  RapidOCR           [0.93]: तो बुराई-रहित होना सृ्एट का विधान
+  Tesseract (best)   [0.95]: तो बुराई-रहित होना सृष्टि का विधान
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो बुराई-रहित होना सृष्टि का विधान
+Line 2:
+  Tesseract          [0.94]: हो गया। अच्छा, और मुझसे सबल मेरी
+  RapidOCR           [0.98]: हो गया। अच्छा, और मुझसे सबल मेरी
+  Tesseract (best)   [0.95]: हो अच्छा, और मुझसे सबल मेरी
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: हो गया। अच्छा, और मुझसे सबल मेरी
+Line 4:
+  Tesseract          [0.96]: गया। तो जो सृष्टि को माने, परमात्मा को
+  RapidOCR           [0.92]: गया। तो जो सृ्ट को माने, परमात्मा को
+  Tesseract (best)   [0.95]: गया। तो जो सृष्टि को माने, परमात्मा को
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: गया। तो जो सृष्टि को माने, परमात्मा को
+Line 6:
+  Tesseract          [0.95]: पड़ेगी कि नहीं? सहयोग और बुराई-
+  RapidOCR           [0.96]: पड़गी कि नहीं? सहयोग और बुराई-
+  Tesseract (best)   [0.95]: पड़ेगी कि नहीं? सहयोग और बुराई-
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: पड़ेगी कि नहीं? सहयोग और बुराई-
+
+[13:37] method=heuristic agreement=0.954
+Line 1:
+  Tesseract          [0.92]: होने से क्या होगा?
+  RapidOCR           [0.96]: तो बुराई-रहित होने से क्या होगा?
+  Tesseract (best)   [0.83]: 'तौखुराई-रहित होने से क्या होगा?
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: तो बुराई-रहित होने से क्या होगा?
+
+[13:58] method=majority agreement=0.972
+Line 1:
+  Tesseract          [0.91]: श्रोता- पराधीन।
+  RapidOCR           [0.98]: श्रोता- पराधीन।
+  Tesseract (best)   [0.91]: श्रीता- पराधीन।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: श्रोता- पराधीन।
+Line 4:
+  Tesseract          [0.95]: लेकिन आगे आपके सामने प्रश्न पेदा होगा
+  RapidOCR           [0.97]: लेकिन आगे आपके सामने प्र्र पैदा होगा
+  Tesseract (best)   [0.94]: लेकिन आगे आपके सामने प्रश्न पेदा होगा
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: लेकिन आगे आपके सामने प्रश्न पेदा होगा
+Line 5:
+  Tesseract          [0.95]: कि भाई! मेंने भलाई तो की, पर इसका
+  RapidOCR           [0.98]: कि भाई! मैंने भलाई तो की, पर इसका
+  Tesseract (best)   [0.95]: कि भाई! मेंने भलाई तो की, पर इसका
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: कि भाई! मेंने भलाई तो की, पर इसका
+Line 7:
+  Tesseract          [0.93]: होना पडेगा।
+  RapidOCR           [0.90]: होना पड़ेगा।
+  Tesseract (best)   [0.93]: होना पड़ेगा।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: होना पड़ेगा।
+
+[14:40] method=majority+heuristic agreement=0.979
+Line 1:
+  Tesseract          [0.90]: तो अचाह होने से क्या होता हे कि
+  RapidOCR           [1.00]: तो अचाह होने से क्या होता हैकि
+  Tesseract (best)   [0.90]: तो अचाह होने से क्या होता हे कि
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो अचाह होने से क्या होता हे कि
+Line 2:
+  Tesseract          [0.90]: जगत्‌ की निवृत्ति हो जाती है, ओर जो
+  RapidOCR           [0.96]: जगत् की तो निवृति हो जाती है, ओर जो
+  Tesseract (best)   [0.91]: की त्ञो निवृत्ति हो जाती हे, ओर जो
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: जगत् की तो निवृति हो जाती है, ओर जो
+Line 3:
+  Tesseract          [0.94]: 'जगत्‌ की उत्पत्ति से पूर्व है- जगत्‌ काल
+  RapidOCR           [0.90]: जगत् की उत्पति से पूर्व है- जगत् काल
+  Tesseract (best)   [0.94]: की उत्पत्ति से पूर्व है- जगत्‌ काल
+  Decision: heuristic tie-break
+  Chosen: Tesseract
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: 'जगत्‌ की उत्पत्ति से पूर्व है- जगत्‌ काल
+Line 4:
+  Tesseract          [0.93]: में है- न रहने पर भी है- उसकी प्राप्ति हो
+  RapidOCR           [0.95]: में है-न रहने पर भी है- उसकी प्राप्ति हो
+  Tesseract (best)   [0.94]: में हे- न रहने पर भी हे- उसकी प्राप्ति हो
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: में है-न रहने पर भी है- उसकी प्राप्ति हो
+Line 7:
+  Tesseract          [0.95]: जाता है- मानो तो, न मानो तो- और
+  RapidOCR           [0.95]: जाता है- मानो तो, न मानो तो-और
+  Tesseract (best)   [0.94]: जाता हे- मानो तो, न मानो तो- और
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: जाता है- मानो तो, न मानो तो-और
+
+[15:00] method=majority+heuristic agreement=0.989
+Line 1:
+  Tesseract          [0.96]: चाहे उसे सत्य मानो तब भी छूट
+  RapidOCR           [0.97]: चाहे उसे र सत्य मानो तब भी छूट
+  Tesseract (best)   [0.95]: चाहे उसे सत्य मानो तब भी छूट
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: चाहे उसे सत्य मानो तब भी छूट
+Line 2:
+  Tesseract          [0.92]: जाएगा; मिथ्या मानो तब भी छूट जाएगा,
+  RapidOCR           [0.95]: जाएगा, मिथ्या मानो तब भी छूट जाएगा,
+  Tesseract (best)   [0.89]: जाएगा; मिंथ्या मानो तब भी छूट जाएगा,
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: जाएगा, मिथ्या मानो तब भी छूट जाएगा,
+Line 3:
+  Tesseract          [0.88]: अनित्यमानों तब भी छूट जाएगा।
+  RapidOCR           [0.92]: अनित्य मानो तब भी छूट जाएगा।
+  Tesseract (best)   [0.94]: तब भी छूट जाएगा।
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: अनित्य मानो तब भी छूट जाएगा।
+Line 7:
+  Tesseract          [0.95]: है, बोलो? थोड़ा चाहिए यह थोडे ही होता
+  RapidOCR           [0.96]: है, बोलो? थोड़ा चाहिए यह थोड़ ही होता
+  Tesseract (best)   [0.95]: है, बोलो? थोड़ा चाहिए यह थोड़े ही होता
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: है, बोलो? थोड़ा चाहिए यह थोड़ ही होता
+
+[15:16] method=majority+heuristic agreement=0.858
+Line 1:
+  Tesseract          [0.92]: तो सकाम कर्म से भोग प्राप्त होता
+  RapidOCR           [0.97]: तो सकाम कर्म से भोग प्ाप्त होता
+  Tesseract (best)   [0.87]: तो सकाम कर्म सें भोग प्राप्त होता
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: तो सकाम कर्म से भोग प्ाप्त होता
+Line 2:
+  Tesseract          [0.95]: है, निष्काम कर्म से मोक्ष प्राप्त होता है।
+  RapidOCR           [0.92]: है, निष्काम कर्म से मोक्ष प्ाप्त होता है।
+  Tesseract (best)   [0.91]: है, निष्काम कर्म से मोक्ष प्राप्त होता है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: है, निष्काम कर्म से मोक्ष प्राप्त होता है।
+
+[15:41] method=heuristic agreement=0.959
+Line 1:
+  Tesseract         : (no line)
+  RapidOCR           [0.94]: प्रेम
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
+  Final: प्रेम
+Line 2:
+  Tesseract          [0.92]: मानव सेवा संघ के प्रवर्त्तक सन्त ब्रह्मलीन पूज्यपाद
+  RapidOCR           [0.96]: मानव सेवा संघ के प्रवर्तक सन्त ब्र्मलीन पूज्यपाद
+  Tesseract (best)   [0.86]: मानव सेवा संघ के प्रवर्त्तक सन्त पूज्यपाद
+  Decision: heuristic tie-break
+  Chosen: Tesseract
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: मानव सेवा संघ के प्रवर्त्तक सन्त ब्रह्मलीन पूज्यपाद
+
+[16:03] method=majority+heuristic agreement=0.934
+Line 3:
+  Tesseract          [0.96]: परमात्मा कितने महान हैं ओर परमात्मा
+  RapidOCR           [0.95]: परमात्मा कितने महान हैं और परमात्मा
+  Tesseract (best)   [0.92]: परमात्मा कितने महान हैं और परमात्मा
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: परमात्मा कितने महान हैं और परमात्मा
+Line 4:
+  Tesseract          [0.95]: के मानने वाले कितने उच्चकोटि के
+  RapidOCR           [0.96]: के मानने वाले कितने उच्वकोटि के
+  Tesseract (best)   [0.94]: के मानने वाले कितने उच्चकोटि के
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: के मानने वाले कितने उच्चकोटि के
+Line 5:
+  Tesseract          [0.82]: विरक्त और हैं। आ-हा-हा,
+  RapidOCR           [0.97]: विरक्त और अनुरक्त हैं। आ-हा-हा,
+  Tesseract (best)   [0.84]: और अनुरक्‍त हैं। आ-हा-हा,
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: विरक्त और अनुरक्त हैं। आ-हा-हा,
+Line 8:
+  Tesseract          [0.95]: वह है? वह तो अपने में संतुष्ट है।
+  RapidOCR           [0.91]: वह विरक्त है? वह तो अपने में संतुए् है।
+  Tesseract (best)   [0.88]: वह है? वह तो अपने में संतुष्ट हे।
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: वह विरक्त है? वह तो अपने में संतुए् है।
+
+[16:28] method=majority+heuristic agreement=0.923
+Line 1:
+  Tesseract          [0.93]: भोग से, दुःख से विरंक्त है,
+  RapidOCR           [0.95]: भोग से, दुःख से विरक्त है,
+  Tesseract (best)   [0.81]: भोग से, दुःख से विरंक्त है,
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: भोग से, दुःख से विरंक्त है,
+Line 2:
+  Tesseract          [0.92]: पराधीनता से है, अशान्ति से
+  RapidOCR           [0.92]: पराधीनता से विरक्त है, अशान्ति से
+  Tesseract (best)   [0.89]: पराधीनता से है, अशान्ति से
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: पराधीनता से है, अशान्ति से
+Line 3:
+  Tesseract          [0.95]: है, अभाव से है। लेकिन
+  RapidOCR           [0.99]: विरक्त है, अभाव से विरक्त है। लेकिन
+  Tesseract (best)   [0.88]: विरक्‍त है, अभाव से है। लेकिन
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: विरक्त है, अभाव से विरक्त है। लेकिन
+Line 5:
+  Tesseract          [0.93]: है! वेसे तो आजकल सभी लोग
+  RapidOCR           [0.95]: विरक्त है! वैसे तो आजकल सभी लोग
+  Tesseract (best)   [0.89]: विरक्‍त है! वेसे तो आजकल सभी लोग
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: विरक्त है! वैसे तो आजकल सभी लोग
+
+[17:02] method=majority agreement=0.986
+Line 5:
+  Tesseract          [0.93]: सद्भाव में जो रहे, वह जगत्‌ को मानने
+  RapidOCR           [0.95]: सद्भाव में जो रहे, वह जगत् को मानने
+  Tesseract (best)   [0.95]: में जो रहे, वह जगत्‌ को मानने
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: सद्भाव में जो रहे, वह जगत् को मानने
+Line 7:
+  Tesseract          [0.96]: शान्ति और चाहिए, अपने को
+  RapidOCR           [0.97]: शान्ति और सद्भाव चाहिए, अपने को
+  Tesseract (best)   [0.91]: शान्ति और सद्भाव चाहिए, अपने को
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: शान्ति और सद्भाव चाहिए, अपने को
+
+[18:01] method=majority+heuristic agreement=0.940
+Line 1:
+  Tesseract          [0.94]: पण्डित जी- मेरा प्रश्न यह नहीं है। मेरा
+  RapidOCR           [0.95]: पण्डित जी- मेरा प्र्र यह नहींहै। मेरा
+  Tesseract (best)   [0.94]: पण्डित जी- मेरा प्रश्न यह नहीं है। मेरा
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: पण्डित जी- मेरा प्रश्न यह नहीं है। मेरा
+Line 2:
+  Tesseract          [0.95]: प्रश्न यह है कि परमात्मा का मानना तभी हो
+  RapidOCR           [0.94]: प्रश्र यह है कि परमात्मा का मानना तभी हो
+  Tesseract (best)   [0.96]: प्रश्न यह है कि परमात्मा का मानना तभी हो
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: प्रश्न यह है कि परमात्मा का मानना तभी हो
+Line 6:
+  Tesseract          [0.94]: प्रश्न- आस्था के आधार पर तो माना ही
+  RapidOCR           [0.96]: प्रश्र- आस्था के आधार पर तो माना ही
+  Tesseract (best)   [0.94]: प्रश्- आस्था के आधार पर तो माना ही
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: प्रश्र- आस्था के आधार पर तो माना ही
+Line 8:
+  Tesseract          [0.91]: स्वामी जी- अगर मोक्ष खारी लगे तब
+  RapidOCR           [0.99]: स्वामी जी-अगर मोक्ष खारी लगे तब त
+  Tesseract (best)   [0.88]: स्वामी जी- अगर मोक्ष खारी लगे तब 7
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: स्वामी जी-अगर मोक्ष खारी लगे तब त
+Line 9:
+  Tesseract          [0.78]: ग्रिल ज़ारोगा
+  RapidOCR           [0.99]: परमात्मा मिल जायेगा।
+  Tesseract (best)   [0.72]: फित्त
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: परमात्मा मिल जायेगा।
+
+[18:24] method=majority+heuristic agreement=0.890
+Line 6:
+  Tesseract          [0.94]: मोक्षार्थी है वह है भोग से, और जे
+  RapidOCR           [0.96]: मोक्षार्थी है वह विरक्त है भोग से, और जो
+  Tesseract (best)   [0.95]: मोक्षार्थी है वह है भोग से, और जो
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: मोक्षार्थी है वह विरक्त है भोग से, और जो
+Line 7:
+  Tesseract          [0.88]: प्रेमार्थी है वह मोक्ष से भी विरक्‍्त है- यह
+  RapidOCR           [0.97]: प्रमार्थी है वह मोक्ष से भी विरक्त है- यह
+  Tesseract (best)   [0.94]: प्रेमार्थी है वह मोक्ष से भी है- यह
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: प्रमार्थी है वह मोक्ष से भी विरक्त है- यह
+Line 8:
+  Tesseract          [0.94]: कहा था। महान है। तो आसान
+  RapidOCR           [0.99]: कहा था। महान विरक्त है। तो आसान
+  Tesseract (best)   [0.87]: कहा था। महान विरक्‍्त है। तो आसान
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: कहा था। महान विरक्त है। तो आसान
+Line 9:
+  Tesseract          [0.94]: चीज नहीं है परमात्मा का मानना। मो
+  RapidOCR           [0.97]: चीज नहीं है परमात्मा का मानना। मोक्ष
+  Tesseract (best)   [0.92]: चीज नहीं है परमात्मा का मानना। मो
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: चीज नहीं है परमात्मा का मानना। मो
+
+[19:47] method=majority+heuristic agreement=0.899
+Line 1:
+  Tesseract          [0.76]: एस हां अपन व
+  RapidOCR           [0.94]: ऐसे ही जिन्होंने अपने अस्तित्व के
+  Tesseract (best)   [0.70]: एस हा जिन्होने अपने आस्तत्व व
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: ऐसे ही जिन्होंने अपने अस्तित्व के
+Line 2:
+  Tesseract          [0.94]: नहीं माना, उन्हें भी तो दुःखों की
+  RapidOCR           [0.97]: नहीं माना, उन्हें भी तो दुःखों की निवृि
+  Tesseract (best)   [0.86]: माना, उन्हें भी तो दुःखों की निवृ
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: नहीं माना, उन्हें भी तो दुःखों की निवृि
+Line 3:
+  Tesseract          [0.92]: चाहिए। इस तरहं से मैं बोल रहा हूँ पण्
+  RapidOCR           [0.94]: चाहिए। इस तरह से मैं बोल रहा हू प्ि
+  Tesseract (best)   [0.90]: चाहिए।.इस तरह से मैं बोल रहा हूँ पणि
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise tie (1 pair wins each); chose highest confidence/preferred source
+  Final: चाहिए। इस तरह से मैं बोल रहा हू प्ि
+Line 5:
+  Tesseract          [0.90]: भगवान बुद्ध ने “निर्वाण“ शब्द
+  RapidOCR           [0.95]: भगवान बुद् ने "निर्वाण" शब्द
+  Tesseract (best)   [0.89]: भगवान बुद्ध ने “निर्वाण” शब्द
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: भगवान बुद्ध ने “निर्वाण” शब्द
+Line 8:
+  Tesseract          [0.92]: दुःख है, उसका कारण है, उपाय है अं
+  RapidOCR           [0.95]: दुःख है, उसका कारण है, उपाय है आ
+  Tesseract (best)   [0.94]: दुःख है, उसका कारण है, उपाय है अँ
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: दुःख है, उसका कारण है, उपाय है आ
+
+[20:05] method=majority agreement=0.991
+Line 2:
+  Tesseract          [0.96]: आस्था के आधार पर परमात्मा माना जाता
+  RapidOCR           [0.98]: आस्था के आधार पर परमात्मा माना जाता
+  Tesseract (best)   [0.95]: आस्था आधार पर परमात्मा माना जाता
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: आस्था के आधार पर परमात्मा माना जाता
+Line 3:
+  Tesseract          [0.95]: है। ज्ञान के द्वारा परमात्मा को सिद्ध नहीं
+  RapidOCR           [0.93]: है। जान के द्वारा परमात्मा को सिद्ध नहीं
+  Tesseract (best)   [0.93]: हैं। ज्ञान के द्वारा परमात्मा को सिद्ध नहीं
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 have near-identical text, similarity >= 0.985)
+  Final: हैं। ज्ञान के द्वारा परमात्मा को सिद्ध नहीं
+Line 6:
+  Tesseract          [0.94]: का। हम पहले स्वीकार करें कि हम श्रुति-
+  RapidOCR           [0.95]: का। हम पहले स्वीकार करें कि हम श्ुति-
+  Tesseract (best)   [0.94]: का। हम पहले स्वीकार करें कि हम श्रुति-
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: का। हम पहले स्वीकार करें कि हम श्रुति-
+Line 7:
+  Tesseract          [0.94]: भगवती को मानते हैं। तो श्रुति-भगवती से
+  RapidOCR           [0.95]: भगवती को मानते हैं। तो श्ुति-भगवती से
+  Tesseract (best)   [0.93]: भगवती को मानते हैं। तो श्रुति-भगवती से
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: भगवती को मानते हैं। तो श्रुति-भगवती से
+
+[21:17] method=majority+heuristic agreement=0.774
+Line 1:
+  Tesseract          [0.91]: तो यह जो एक शास्लवाद हे वह
+  RapidOCR           [0.96]: तो यह जो एक शास्लवाद है वह
+  Tesseract (best)   [0.91]: तो यह जो एक शास्त्रवाद है वह
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: तो यह जो एक शास्त्रवाद है वह
+Line 2:
+  Tesseract          [0.94]: परमात्मावाद कहलाता है शुद्ध रूप से।
+  RapidOCR           [0.96]: परमात्मावाद कहलाता है शुद् रूप से।
+  Tesseract (best)   [0.94]: परमात्मावाद कहलाता है शुद्ध रूप से।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: परमात्मावाद कहलाता है शुद्ध रूप से।
+Line 3:
+  Tesseract          [0.87]: अब शास्त्र तो सभी हैं- धर्मशास्त्र,
+  RapidOCR           [0.95]: अब शास्त तो सभी है- धर्मशास्ल,
+  Tesseract (best)   [0.89]: अब शास्त्र तो सभी हैं- धर्मशास्त्र,
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: अब शास्त्र तो सभी हैं- धर्मशास्त्र,
+Line 4:
+  Tesseract          [0.88]: अध्यात्मशास्त्र, आस्तिकशास्त्र। इसलिए मै
+  RapidOCR           [0.94]: अध्यात्मशास्ल, आस्तिकशास्त। इसलिए मैं
+  Tesseract (best)   [0.85]: अध्यात्मशास्त्र, आस्तिकशास्त्र। इसलिए मै
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: अध्यात्मशास्त्र, आस्तिकशास्त्र। इसलिए मै
+Line 5:
+  Tesseract          [0.96]: तो इस दृष्टि से निवेदन करता हूँ कि
+  RapidOCR           [0.92]: तो इस हष्ट से निवेदन करता हूकि
+  Tesseract (best)   [0.96]: तो इस दृष्टि से निवेदन करता हूँ कि
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो इस दृष्टि से निवेदन करता हूँ कि
+Line 7:
+  Tesseract          [0.94]: एक बात। द्वूसरी बात है कि जैसे मान
+  RapidOCR           [0.96]: एक बात। दूसरी बात है कि जैसे मान
+  Tesseract (best)   [0.91]: एक बात। ट्रसरी बात है कि जैसे मान
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise tie (1 pair wins each); chose highest confidence/preferred source
+  Final: एक बात। दूसरी बात है कि जैसे मान
+Line 11:
+  Tesseract         : (no line)
+  RapidOCR           [0.91]: विश्ास में मिलाता नहीं हूँ।
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
+  Final: विश्ास में मिलाता नहीं हूँ।
+
+[22:31] method=majority+heuristic agreement=0.973
+Line 2:
+  Tesseract          [0.90]: से पीड़ित है, जैसे श्री विभीषण जी ने प्रश्न
+  RapidOCR           [0.94]: से पीड़ित है, जैसे श्री विभीषण जी ने प्र्र
+  Tesseract (best)   [0.89]: से पीड़िंत है, जैसे श्री विभीषण जी ने प्रश्र
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: से पीड़िंत है, जैसे श्री विभीषण जी ने प्रश्र
+Line 4:
+  Tesseract          [0.93]: क्योंकि विश्वास में ही यह सब चलता है। तो
+  RapidOCR           [0.97]: क्योंकि विश्षास में ही यह सब चलता है। तो
+  Tesseract (best)   [0.94]: क्योंकि विश्वास में ही यह सब चलता है। तो
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: क्योंकि विश्वास में ही यह सब चलता है। तो
+Line 6:
+  Tesseract          [0.92]: तन कछु साधन नाहीं,
+  RapidOCR           [0.96]: 'तामस तन कछु साधन नाहीं,
+  Tesseract (best)   [0.81]: "तामस तन साधन नाहीं,
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: 'तामस तन कछु साधन नाहीं,
+
+[23:08] method=majority+heuristic agreement=0.940
+Line 1:
+  Tesseract          [0.89]: तामस शरीर होने से तो मैं धर्मात्मा
+  RapidOCR           [0.94]: तामस शरीर होने से तो मैं धर्मात्मा
+  Tesseract (best)   [0.93]: त्तामस शरीर होने से तो मैं धर्मात्मा
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: तामस शरीर होने से तो मैं धर्मात्मा
+Line 2:
+  Tesseract          [0.95]: नहीं हो सका और चतुष्टय-साधन-सम्पन्न न
+  RapidOCR           [0.96]: नहीं हो सका और चतुष्य-साधन-सम्पत्र न
+  Tesseract (best)   [0.91]: नहीं हों सका और चतुष्टय-साधन-सम्पत्र न
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: नहीं हो सका और चतुष्य-साधन-सम्पत्र न
+Line 3:
+  Tesseract          [0.96]: होने से मैं ज्ञान योग का अधिकारी नहीं हो
+  RapidOCR           [0.95]: होने से मैंज़ान योग का अधिकारी नहीं हो
+  Tesseract (best)   [0.94]: होने सें मैं ज्ञान योग का अधिकारी नहीं हो
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: होने सें मैं ज्ञान योग का अधिकारी नहीं हो
+Line 9:
+  Tesseract          [0.91]: दीक्षा दी, न तनत्र-दीक्षा दी और न कोई
+  RapidOCR           [0.96]: दीक्षा दी, न तन्त-दीक्षा दी और न कोई
+  Tesseract (best)   [0.90]: दीक्षा दी, न तन्त्र-दीक्षा दी और न कोई
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: दीक्षा दी, न तन्त-दीक्षा दी और न कोई
+
+[23:32] method=majority agreement=0.995
+Line 5:
+  Tesseract          [0.94]: स्वीकार कर ली। गुरु हो तो हनुमान जेसा
+  RapidOCR           [0.98]: स्वीकार कर ली। गुरु हो तो हनुमान जैसा
+  Tesseract (best)   [0.93]: स्वीकार कर ली। गुरु हो तो हनुमान जैसा
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: स्वीकार कर ली। गुरु हो तो हनुमान जैसा
+
+[23:49] method=majority+heuristic agreement=0.966
+Line 1:
+  Tesseract          [0.94]: वही विभीषण है जो यह
+  RapidOCR           [0.99]: आ-हा-हा! वही विभीषण है जो यह
+  Tesseract (best)   [0.94]: वही विभीषण है जो यह
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: lone result is more complete and contains the majority text (confidence comparable)
+  Final: आ-हा-हा! वही विभीषण है जो यह
+Line 2:
+  Tesseract          [0.95]: था कि मैं अनधिकारी हूँ, वह उस
+  RapidOCR           [0.95]: कहता था कि मैं अनधिकारी हूँ, वह उस
+  Tesseract (best)   [0.91]: ' कहता था कि मैं अनधिकारी हूँ. वह उस
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: कहता था कि मैं अनधिकारी हूँ, वह उस
+
+[24:19] method=majority agreement=0.974
+Line 1:
+  Tesseract          [0.95]: तो मैं यह निवेदन कर रहा था कि
+  RapidOCR           [0.96]: तो मैं यह निवेदन कर रहा था कि
+  Tesseract (best)   [0.95]: तो में यह निवेदन कर रहा था कि
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो मैं यह निवेदन कर रहा था कि
+Line 2:
+  Tesseract          [0.96]: को कौन मानता है? या तो ऐसा
+  RapidOCR           [0.98]: परमात्मा को कौन मानता है? या तो ऐसा
+  Tesseract (best)   [0.96]: परमात्मा को कौन मानता है? या तो ऐसा
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: परमात्मा को कौन मानता है? या तो ऐसा
+
+[24:40] method=majority agreement=0.992
+Line 1:
+  Tesseract          [0.93]: उसी को ज़ीवन कहते हैं। धर्मात्मा को
+  RapidOCR           [0.96]: उसी को जीवन कहते हैं। धर्मात्मा को
+  Tesseract (best)   [0.93]: उसी को ज़ीवन कहते हैं। धर्मात्मा को
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: उसी को ज़ीवन कहते हैं। धर्मात्मा को
+Line 5:
+  Tesseract          [0.96]: भेद करते हैं लोग। कहते हैं प्रेम का जो रस
+  RapidOCR           [0.97]: भेद करते हैं लोग। कहते हैं प्रम का जो रस
+  Tesseract (best)   [0.95]: भेद करते हैं लोग। कहते हैं प्रेम का जो रस
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: भेद करते हैं लोग। कहते हैं प्रेम का जो रस
+Line 7:
+  Tesseract          [0.90]: है और धर्मात्मा का रस शान्त है।
+  RapidOCR           [0.97]: है और ध्मात्मा का रस शान्त है।
+  Tesseract (best)   [0.89]: है और धर्मात्मा का रस शान्त है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: है और धर्मात्मा का रस शान्त है।
+
+[25:23] method=majority agreement=1.000
+Line 1:
+  Tesseract          [0.79]: तो शान्त रस, अखण्ड रस, अनन्त
+  RapidOCR           [0.96]: तो शान्त रस, अखण्ड रस, अनन्त
+  Tesseract (best)   [0.80]: तों शान्त रस, अखण्ड रस, अनन्त
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो शान्त रस, अखण्ड रस, अनन्त
+Line 5:
+  Tesseract          [0.94]: परमात्मा की प्राप्ति है, अनन्त-रस में भी
+  RapidOCR           [0.95]: परमात्मा की प्राप्ति है, अनन्त-रस में भी
+  Tesseract (best)   [0.89]: परमात्मा की प्राप्ति हे, अनन्त-रस में भी
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: परमात्मा की प्राप्ति है, अनन्त-रस में भी
+
+[25:50] method=heuristic agreement=0.893
+Line 8:
+  Tesseract          [0.92]: करके मैं कुछ भी मानूँगा, तब तक अचाह
+  RapidOCR           [0.96]: करके मैं कुछ भी मानूगा, तब तक अचाह
+  Tesseract (best)   [0.94]: करके में कुछ भी मानूँगा, तब तक अचाह
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: करके मैं कुछ भी मानूगा, तब तक अचाह
+
+[26:19] method=majority agreement=0.996
+Line 5:
+  Tesseract          [0.92]: निवृत्ति हो जाएगी। यह निर्विवाद सत्य है।
+  RapidOCR           [0.93]: निवृत्ि हो जाएगी। यह निर्विवाद सत्य है।
+  Tesseract (best)   [0.92]: निवृत्ति हो जाएगी। यह निर्विवाद सत्य है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: निवृत्ति हो जाएगी। यह निर्विवाद सत्य है।
