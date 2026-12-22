@@ -260,9 +260,10 @@ def select_candidates(videos, current_year, exclude_current_year, retry_failed, 
 
 
 def render_progress(state, config, current_year):
-    videos = list(state.get("videos", {}).values())
+    video_map = state.get("videos", {})
+    videos = list(video_map.values())
     exclude_current = config.get("exclude_current_year", True)
-    counts = eligibility_counts(videos, current_year, exclude_current)
+    counts = eligibility_counts(video_map, current_year, exclude_current)
     total = len(videos)
 
     lines = [
@@ -464,8 +465,10 @@ def main():
 
     log("Discovering channel videos...")
     changed = discover(state, config, not args.no_git)
-    if changed:
-        state["updated_at"] = now_iso()
+    progress_missing = not Path(args.progress).is_file()
+    if changed or progress_missing:
+        if changed or not state.get("updated_at"):
+            state["updated_at"] = now_iso()
         write_json_atomic(args.state, state)
         write_text_atomic(args.progress, render_progress(state, config, current_year))
         git_commit_push(config, [args.state, args.progress],
