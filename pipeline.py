@@ -20,6 +20,8 @@ REPO_DIR = Path(__file__).resolve().parent
 DEFAULT_CONFIG = REPO_DIR / "pipeline" / "config.json"
 DEFAULT_STATE = REPO_DIR / "pipeline" / "state.json"
 DEFAULT_PROGRESS = REPO_DIR / "pipeline" / "progress.md"
+DEFAULT_VIDEOS_JSON = REPO_DIR / "videos.json"
+TRANSCRIPTS_DIR = REPO_DIR / "transcripts"
 OCR_SCRIPT = REPO_DIR / "yt_frame_ocr.py"
 
 
@@ -353,6 +355,93 @@ def rebuild_master(output_root, state, current_year):
     return master
 
 
+def sync_text_artifacts(output_root, state, config, current_year, enabled=True):
+    if not enabled:
+        return []
+    output_root = Path(output_root)
+    exclude_current = config.get("exclude_current_year", True)
+    video_map = state.get("videos", {})
+    exported = []
+    entries = []
+    for v in sorted(video_map.values(),
+                    key=lambda x: (x.get("upload_date") or "00000000", x["id"])):
+        vid = v["id"]
+        st = video_status(v, current_year, exclude_current)
+        rel_dir = Path("transcripts") / vid
+        names = {
+            "transcript": "transcript.txt",
+            "transcript_timestamped": "transcript_timestamped.txt",
+            "ocr_comparison": "ocr_comparison.json",
+            "disagreement_report": "disagreement_report.txt",
+        }
+        rec = {
+            "id": vid,
+            "title": v.get("title") or "",
+            "url": "https://www.youtube.com/watch?v=" + vid,
+            "upload_date": v.get("upload_date"),
+            "duration": v.get("duration"),
+            "status": st,
+            "slides": v.get("slides") if st == "done" else None,
+            "processed_at": v.get("processed_at") if st == "done" else None,
+            "ocr_language": v.get("ocr_language") if st == "done" else None,
+        }
+        for key, filename in names.items():
+            target = REPO_DIR / rel_dir / filename
+            if st == "done":
+                src = output_root / vid / filename
+                if src.is_file():
+                    dst = target
+                    dst.parent.mkdir(parents=True, exist_ok=True)
+                    write_text_atomic(dst, src.read_text(encoding="utf-8"))
+                    exported.append(dst)
+                if target.is_file():
+                    rec[key] = (rel_dir / filename).as_posix()
+                else:
+                    rec[key] = None
+            else:
+                rec[key] = None
+        entries.append(rec)
+
+    videos_doc = {
+        "channel_url": config["channel_url"],
+        "updated_at": state.get("updated_at"),
+        "exclude_current_year": exclude_current,
+        "videos": entries,
+    }
+    write_json_atomic(DEFAULT_VIDEOS_JSON, videos_doc)
+    exported.append(DEFAULT_VIDEOS_JSON)
+
+    index = [
+        "# Videos and Transcripts",
+        "",
+        "- Channel: %s" % config["channel_url"],
+        "- Updated: %s" % state.get("updated_at", "unknown"),
+        "- Stored in git: video list and text transcripts/reports only (no videos or frames).",
+        "",
+        "| Status | Uploaded | Duration | Video | Title | Transcript |",
+        "|---|---|---|---|---|---|",
+    ]
+    for rec in sorted(entries, key=lambda x: (x.get("upload_date") or "00000000", x["id"]),
+                      reverse=True):
+        title = (rec["title"] or "").replace("|", "\\|").replace("\n", " ")
+        tr = "[txt](%s/transcript.txt)" % rec["id"] if rec.get("transcript") else "-"
+        index.append("| %s | %s | %s | [%s](%s) | %s | %s |" % (
+            STATUS_LABEL.get(rec["status"], rec["status"]),
+            fmt_date(rec.get("upload_date")), fmt_duration(rec.get("duration")),
+            rec["id"], rec["url"], title, tr))
+    index.append("")
+    index_path = TRANSCRIPTS_DIR / "index.md"
+    write_text_atomic(index_path, "\n".join(index))
+    exported.append(index_path)
+
+    master_src = output_root / "master_transcripts.txt"
+    if master_src.is_file():
+        master_dst = TRANSCRIPTS_DIR / "master_transcripts.txt"
+        write_text_atomic(master_dst, master_src.read_text(encoding="utf-8"))
+        exported.append(master_dst)
+    return exported
+
+
 def git_commit_push(config, files, message, no_git=False, no_push=False):
     if no_git:
         return
@@ -466,16 +555,24 @@ def main():
     current_year = datetime.now().year
     exclude_current = config.get("exclude_current_year", True)
 
+    output_root = Path(args.output or config["output_dir"]).expanduser().resolve()
     log("Discovering channel videos...")
     changed = discover(state, config, not args.no_git)
     progress_missing = not Path(args.progress).is_file()
-    if changed or progress_missing:
+    state_updated = changed or progress_missing
+    if state_updated:
         if changed or not state.get("updated_at"):
             state["updated_at"] = now_iso()
         write_json_atomic(args.state, state)
         write_text_atomic(args.progress, render_progress(state, config, current_year))
-        git_commit_push(config, [args.state, args.progress],
+    exported = sync_text_artifacts(output_root, state, config, current_year,
+                                   enabled=not args.no_git)
+    if state_updated:
+        git_commit_push(config, [args.state, args.progress] + exported,
                         "pipeline: discover channel videos", args.no_git, args.no_push)
+    elif exported:
+        git_commit_push(config, exported,
+                        "pipeline: sync video list and transcripts", args.no_git, args.no_push)
 
     videos = state["videos"]
     counts = eligibility_counts(videos, current_year, exclude_current)
@@ -503,7 +600,6 @@ def main():
 
     limit = args.limit if args.limit and args.limit > 0 else len(candidates)
     processed = 0
-    output_root = Path(args.output or config["output_dir"]).expanduser().resolve()
     output_root.mkdir(parents=True, exist_ok=True)
 
     try:
@@ -521,7 +617,9 @@ def main():
                 state["updated_at"] = now_iso()
                 write_json_atomic(args.state, state)
                 write_text_atomic(args.progress, render_progress(state, config, current_year))
-                git_commit_push(config, [args.state, args.progress],
+                exported = sync_text_artifacts(output_root, state, config, current_year,
+                                               enabled=not args.no_git)
+                git_commit_push(config, [args.state, args.progress] + exported,
                                 "pipeline: failed %s" % vid, args.no_git, args.no_push)
                 log("Failed %s: %s" % (vid, exc))
                 continue
@@ -535,13 +633,20 @@ def main():
             write_json_atomic(args.state, state)
             write_text_atomic(args.progress, render_progress(state, config, current_year))
             rebuild_master(output_root, state, current_year)
+            exported = sync_text_artifacts(output_root, state, config, current_year,
+                                           enabled=not args.no_git)
             title = (video.get("title") or vid)[:60]
-            git_commit_push(config, [args.state, args.progress],
+            git_commit_push(config, [args.state, args.progress] + exported,
                             "pipeline: process %s %s" % (vid, title), args.no_git, args.no_push)
             processed += 1
             log("Done %s (%d slides): %s" % (vid, slides if slides is not None else -1, outdir))
 
         rebuild_master(output_root, state, current_year)
+        exported = sync_text_artifacts(output_root, state, config, current_year,
+                                       enabled=not args.no_git)
+        if exported:
+            git_commit_push(config, exported, "pipeline: sync text artifacts",
+                            args.no_git, args.no_push)
         log("Run complete: processed %d video(s)" % processed)
         log("Master transcript: %s" % (output_root / "master_transcripts.txt"))
     except KeyboardInterrupt:

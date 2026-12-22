@@ -180,3 +180,19 @@ video (so both right-side slide layouts and full-width slide layouts work).
 After each video the pipeline atomically saves `pipeline/state.json` and
 `pipeline/progress.md`, rebuilds the master document, and commits/pushes the
 progress files to git. Interrupted videos are retried on the next run.
+
+### Text outputs stored in git
+
+The pipeline also mirrors text-only outputs into the repository (never videos
+or extracted frames):
+
+- `videos.json` — full channel video list with metadata, status, and links to stored transcripts/reports
+- `transcripts/index.md` — human-readable video/transcript index
+- `transcripts/<video_id>/transcript.txt`
+- `transcripts/<video_id>/transcript_timestamped.txt`
+- `transcripts/<video_id>/ocr_comparison.json`
+- `transcripts/<video_id>/disagreement_report.txt`
+- `transcripts/master_transcripts.txt`
+
+Raw videos, extracted `slides/` frames, and the local `pipeline_out/` directory
+are not committed (and are excluded by `.gitignore`).
