@@ -139,12 +139,26 @@ def download_video(url, workdir, args):
         raise RuntimeError("yt-dlp is not installed")
     template = str(workdir / "source.%(ext)s")
     fmt = args.format or "bv*[height<=%d]/b[height<=%d]/b" % (args.max_height, args.max_height)
-    cmd = ["yt-dlp", "--no-warnings", "--no-playlist", "-f", fmt, "-o", template]
-    if args.cookies:
-        cmd += ["--cookies", args.cookies]
-    cmd.append(url)
+    selectors = [fmt]
+    if not args.format:
+        selectors.append(
+            "bv*[height<=%d][protocol^=m3u8]/b[height<=%d][protocol^=m3u8]/b[height<=%d]/b"
+            % (args.max_height, args.max_height, args.max_height))
     log("Downloading video...")
-    run(cmd)
+    for i, selector in enumerate(selectors):
+        for stale in workdir.glob("source.*"):
+            stale.unlink()
+        cmd = ["yt-dlp", "--no-warnings", "--no-playlist", "-f", selector, "-o", template]
+        if args.cookies:
+            cmd += ["--cookies", args.cookies]
+        cmd.append(url)
+        try:
+            run(cmd)
+            break
+        except subprocess.CalledProcessError:
+            if i + 1 == len(selectors):
+                raise
+            log("Default yt-dlp formats failed (HTTP 403/DASH restriction); retrying with HLS/fallback formats")
     candidates = [p for p in workdir.iterdir()
                   if p.name.startswith("source.") and p.suffix not in (".part", ".ytdl", ".json")]
     if not candidates:
