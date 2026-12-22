@@ -1,0 +1,125 @@
+# youtube-frame-ocr
+
+Extract text from videos that have no transcript, by OCR-ing the video frames.
+Works with YouTube URLs (downloaded with `yt-dlp`) or local video files.
+
+Typical use case: discourse/lecture/pravachan videos where the speaker's text is shown as slides or text overlays on the video, but no captions exist.
+
+## Features
+
+- YouTube URL or local video input
+- Automatic slide/frame change detection (pixel diff sampling)
+- Configurable crop region (pixels or percentages)
+- Text colour masking:
+  - `auto` — detects text as pixels far from the background median colour
+  - `none` — grayscale/autocontrast fallback
+  - explicit colours: `yellow`, `white`, `red`, `green`, `blue`, `orange`, `cyan`, `magenta`, or `#rrggbb`
+- Tesseract OCR with confidence filtering and line cleanup
+- Duplicate/consecutive slide merging and repeated title-card removal
+- Outputs:
+  - `transcript.txt` — single merged document
+  - `transcript_timestamped.txt` — slides with `[MM:SS]` timestamps
+  - `slides.json` — per-slide metadata and text
+  - `slides/` — extracted key frames
+
+## Requirements
+
+System tools:
+
+- `ffmpeg` and `ffprobe`
+- `tesseract` + the language data you need (e.g. `tesseract-ocr-hin` for Hindi)
+- `yt-dlp` (only for YouTube URLs)
+
+Python packages: `numpy`, `Pillow`.
+
+### Install (Ubuntu/Debian)
+
+```bash
+sudo apt update
+sudo apt install -y ffmpeg tesseract-ocr tesseract-ocr-hin python3 python3-pip
+pip install -r requirements.txt yt-dlp
+# or, on PEP 668 systems: pip install --break-system-packages -r requirements.txt yt-dlp
+```
+
+### Install (Termux/PRoot)
+
+```bash
+pkg install ffmpeg tesseract tesseract-data-hin python
+pip install -r requirements.txt yt-dlp
+```
+
+Check available OCR languages with `tesseract --list-langs`.
+
+## Usage
+
+YouTube video, Hindi text on the right side of a 1280x720 frame:
+
+```bash
+python3 yt_frame_ocr.py "https://www.youtube.com/watch?v=EnRusS1VYGA" \
+  -o out --lang hin \
+  --crop 38%:4%:61%:90% \
+  --text-color yellow,white
+```
+
+Local file with automatic colour detection:
+
+```bash
+python3 yt_frame_ocr.py lecture.mp4 -o out --lang hin+eng --crop 0:0:100%:100%
+```
+
+Full-frame video with English slides:
+
+```bash
+python3 yt_frame_ocr.py video.mp4 -o out --lang eng
+```
+
+Run `python3 yt_frame_ocr.py --help` for all options.
+
+## Options
+
+| Option | Default | Description |
+|---|---|---|
+| `input` | required | YouTube URL or local video path |
+| `-o`, `--output` | `out` | Output directory |
+| `-l`, `--lang` | `eng` | Tesseract languages, e.g. `hin`, `hin+eng` |
+| `--psm` | `6` | Tesseract page segmentation mode |
+| `--crop` | full frame | Text region `X:Y:W:H`; pixels or percent values (e.g. `38%:4%:61%:90%`) |
+| `--text-color` | `auto` | `auto`, `none`, or comma-separated colour names/hex |
+| `--color-tol` | `100` | RGB distance tolerance for explicit colours |
+| `--bg-distance` | `90` | Distance from background median for `auto` |
+| `--mask-margin` | `1.5` | Percent border of crop ignored while masking |
+| `--scale` | `2` | Upscale factor before OCR |
+| `--interval` | `1.0` | Seconds between sampled frames for change detection |
+| `--change-threshold` | `0.01` | Fraction of changed pixels needed to treat a frame as a new slide |
+| `--dedupe-threshold` | `0.9` | Similarity above which consecutive OCR results are merged |
+| `--min-conf` | `45` | Minimum Tesseract word confidence (0–100) |
+| `--min-letter-ratio` | `0.6` | Drop lines with fewer letters/marks relative to other characters |
+| `--max-height` | `720` | Max download height for YouTube |
+| `--format` | auto | Custom `yt-dlp` format selector |
+| `--cookies` | none | Cookies file for `yt-dlp` |
+| `--keep-download` | off | Save downloaded video into output directory |
+| `--keep-work` | off | Keep temporary sampled frames |
+
+## How it works
+
+1. Downloads the video (video-only stream, up to `--max-height`) or opens a local file.
+2. Samples frames every `--interval` seconds, cropped to `--crop`, and selects frames whose pixels changed enough (`--change-threshold`) to indicate new text.
+3. Extracts those frames at full resolution.
+4. Builds a black-text-on-white image using the selected colour mask (`--text-color`), removes a small border margin, and upscales.
+5. Runs Tesseract (`--lang`, `--psm`) and keeps only words above `--min-conf` confidence.
+6. Cleans OCR lines and merges consecutive near-identical slides (`--dedupe-threshold`).
+7. Writes merged and timestamped transcripts.
+
+## Tips
+
+- Cropping to just the text box gives much cleaner OCR than full-frame, especially when the video also shows a speaker, logos, or moving backgrounds.
+- `--text-color yellow,white` is usually cleaner than `auto` when your slides use known colours. Use `auto` when colours vary.
+- If slides change slowly with fades, increase `--interval` or lower `--change-threshold` slightly.
+- If a slide's text is missed, try `--scale 3`, `--psm 6` (default), or a tighter `--crop`.
+- OCR is not perfect; expect occasional spelling errors or stray short lines.
+
+## Limitations
+
+- Only works on text that is visibly rendered in the video frames (no audio transcription).
+- OCR quality depends on frame resolution, font, contrast, and language data.
+- Moving backgrounds or multi-coloured backgrounds may produce noise with `auto` masking; prefer explicit `--text-color` or a tighter crop.
