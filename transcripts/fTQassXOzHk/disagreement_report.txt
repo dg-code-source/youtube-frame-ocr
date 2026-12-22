@@ -1,276 +1,476 @@
 Video: https://www.youtube.com/watch?v=fTQassXOzHk
-Engines: tesseract + rapidocr
-Slides: 12 | Slides with disagreements: 11
+Engines: Tesseract + RapidOCR + Tesseract (best)
+Slides: 12 | with disagreements: 12 | majority-resolved slides: 11 | heuristic tie-break slides: 11
 ============================================================
 
-[00:00] method=line-wise agreement=0.924
+[00:00] method=majority+heuristic agreement=0.924
 Line 1:
-  Tesseract [0.87]: मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद
-  RapidOCR  [0.97]: मानव सेवा संघ के प्रवर्तक सन्त ब्रह्लीन पूज्यपाद
-  Chosen: tesseract (longer similar text with comparable confidence)
+  Tesseract          [0.87]: मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद
+  RapidOCR           [0.97]: मानव सेवा संघ के प्रवर्तक सन्त ब्रह्लीन पूज्यपाद
+  Tesseract (best)   [0.86]: मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
   Final: मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद
 Line 4:
-  Tesseract [0.91]: संटेश
-  RapidOCR  [0.99]: महाप्रयाण संदेश
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.91]: संटेश
+  RapidOCR           [0.99]: महाप्रयाण संदेश
+  Tesseract (best)   [0.71]: न महाप्रयाण संटेश
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: महाप्रयाण संदेश
 
-[00:29] method=line-wise agreement=0.960
+[00:29] method=majority+heuristic agreement=0.960
 Line 3:
-  Tesseract [0.94]: शरीर विश्व के काम आ जाय, अहम्‌
-  RapidOCR  [0.98]: शरीर विश्वध के काम आ जाय, अहम्
-  Chosen: tesseract (comparable/higher confidence (Tesseract preferred on near tie))
-  Final: शरीर विश्व के काम आ जाय, अहम्‌
+  Tesseract          [0.94]: शरीर विश्व के काम आ जाय, अहम्‌
+  RapidOCR           [0.98]: शरीर विश्वध के काम आ जाय, अहम्
+  Tesseract (best)   [0.95]: शरीर विश्व के काम आ जाय,
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: शरीर विश्वध के काम आ जाय, अहम्
 Line 5:
-  Tesseract [0.93]: प्रेम से हो जाय ।
-  RapidOCR  [0.97]: प्रेम से परिपूर्ण हो जाय
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.93]: प्रेम से हो जाय ।
+  RapidOCR           [0.97]: प्रेम से परिपूर्ण हो जाय
+  Tesseract (best)   [0.95]: प्रेम से परिपूर्ण हो जाय ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
   Final: प्रेम से परिपूर्ण हो जाय
 
-[00:42] method=line-wise agreement=0.360
+[00:42] method=majority+heuristic agreement=0.360
 Line 1:
-  Tesseract [0.85]: इस आदश का अपन जावन स्र हम दशाया
-  RapidOCR  [0.92]: इस आद्श को उन्होंने अपने जीवन से हमें दशिया
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.85]: इस आदश का अपन जावन स्र हम दशाया
+  RapidOCR           [0.92]: इस आद्श को उन्होंने अपने जीवन से हमें दशिया
+  Tesseract (best)   [0.85]: इस आदश का उन्हान अपन जावन स हम दशाया
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: इस आद्श को उन्होंने अपने जीवन से हमें दशिया
-Line 3:
-  Tesseract [0.86]: उन्हें यह विंदित हो गया कि उनका शरीर अब समाज
-  RapidOCR  [0.98]: उन्हें यह विदित हो गया कि उनका शरीर अब समाज
-  Chosen: rapidocr (higher confidence (+0.11))
-  Final: उन्हें यह विदित हो गया कि उनका शरीर अब समाज
+Line 2:
+  Tesseract          [0.88]: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब
+  RapidOCR           [0.98]: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब
+  Tesseract (best)   [0.91]: और अपने से भी यही पाठ पढ़ाया । जब
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब
 Line 4:
-  Tesseract [0.93]: की सेवा के रह गया, तब उस शरीर को
-  RapidOCR  [0.99]: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.93]: की सेवा के रह गया, तब उस शरीर को
+  RapidOCR           [0.99]: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
+  Tesseract (best)   [0.92]: की सेवा के योग्य नहीं रह गया, तब उस शरीरें को
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
 Line 5:
-  Tesseract [0.90]: त्यागने का समय, ति एवम्‌ विधि भीतर ही भीतर
-  RapidOCR  [0.99]: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
-  Chosen: rapidocr (longer similar text with comparable confidence)
+  Tesseract          [0.90]: त्यागने का समय, ति एवम्‌ विधि भीतर ही भीतर
+  RapidOCR           [0.99]: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
+  Tesseract (best)   [0.86]: त्यागने का समय, ति थे एवम्‌ बिधि भीतर ही भीतर
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
 Line 6:
-  Tesseract [0.96]: निश्चित कर लिया और
-  RapidOCR  [0.96]: निश्चित कर लिया और कहने लंगे
-  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Tesseract          [0.96]: निश्चित कर लिया और
+  RapidOCR           [0.96]: निश्चित कर लिया और कहने लंगे
+  Tesseract (best)   [0.96]: कर लिया और
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: निश्चित कर लिया और कहने लंगे
 Line 7:
-  Tesseract [0.85]: - उस्र दिन गीता दा
-  RapidOCR  [0.97]: 25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.85]: - उस्र दिन गीता दा
+  RapidOCR           [0.97]: 25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)
+  Tesseract (best)   [0.84]: - उस दिन गीता दा
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: 25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)
 Line 8:
-  Tesseract [0.95]: एवं के तीन त्योहारों का
-  RapidOCR  [0.94]: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.95]: एवं के तीन त्योहारों का
+  RapidOCR           [0.94]: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
+  Tesseract (best)   [0.88]: क्रिसमस एवं ईद के लीन का
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
 Line 9:
-  Tesseract [0.00]: 
-  RapidOCR  [0.99]: था!
-  Chosen: rapidocr (only RapidOCR detected this line)
+  Tesseract         : (no line)
+  RapidOCR           [0.99]: था!
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
   Final: था!
 
-[01:06] method=line-wise agreement=0.318
+[01:06] method=majority+heuristic agreement=0.318
 Line 1:
-  Tesseract [0.85]: इस आदश का उन्हान अपन जावन हम दशापा
-  RapidOCR  [0.94]: इस आदश को उन्होंने अपने जीवन से हमें दशिया
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.85]: इस आदश का उन्हान अपन जावन हम दशापा
+  RapidOCR           [0.94]: इस आदश को उन्होंने अपने जीवन से हमें दशिया
+  Tesseract (best)   [0.88]: इस आदश का उन्हान अपन जावन स हम दशाया
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: इस आदश को उन्होंने अपने जीवन से हमें दशिया
 Line 2:
-  Tesseract [0.89]: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द
-  RapidOCR  [0.98]: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब
-  Chosen: tesseract (longer similar text with comparable confidence)
-  Final: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द
+  Tesseract          [0.89]: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द
+  RapidOCR           [0.98]: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब
+  Tesseract (best)   [0.88]: औरं अपने महाप्रयाण सें भी यही पाठ पढ़ाया । जब
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब
 Line 3:
-  Tesseract [0.89]: उन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज
-  RapidOCR  [0.99]: उ्हें यह विदित हो गया कि उनका शरीर अब समाज
-  Chosen: tesseract (much longer text with comparable confidence)
-  Final: उन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज
+  Tesseract          [0.89]: उन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज
+  RapidOCR           [0.99]: उ्हें यह विदित हो गया कि उनका शरीर अब समाज
+  Tesseract (best)   [0.92]: उन्हें यह विदित हो गया कि उनका शरीर अब समाज
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 have near-identical text, similarity >= 0.985)
+  Final: उन्हें यह विदित हो गया कि उनका शरीर अब समाज
 Line 4:
-  Tesseract [0.86]: की सेवा के योग्य रह गंयां, तब उस शरीर को
-  RapidOCR  [0.98]: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
-  Chosen: rapidocr (longer similar text with comparable confidence)
+  Tesseract          [0.86]: की सेवा के योग्य रह गंयां, तब उस शरीर को
+  RapidOCR           [0.98]: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
+  Tesseract (best)   [0.83]: की सेवां के योग्य रह तब उस शरीर को
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
 Line 5:
-  Tesseract [0.86]: त्यागने का समय, ति विधि भीतर ही भीतर
-  RapidOCR  [0.98]: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.86]: त्यागने का समय, ति विधि भीतर ही भीतर
+  RapidOCR           [0.98]: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
+  Tesseract (best)   [0.82]: त्यागने का समय, तिं विधि भीतर ही भीतर
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
 Line 6:
-  Tesseract [0.88]: निश्चित कर लिया और कहने लग
-  RapidOCR  [0.97]: निश्चित कर लिया और कहने लंगे
-  Chosen: rapidocr (longer similar text with comparable confidence)
+  Tesseract          [0.88]: निश्चित कर लिया और कहने लग
+  RapidOCR           [0.97]: निश्चित कर लिया और कहने लंगे
+  Tesseract (best)   [0.95]: निश्चित कर लिया और कहने लगे
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: निश्चित कर लिया और कहने लंगे
 Line 7:
-  Tesseract [0.87]: - उस दिन गीता
-  RapidOCR  [0.95]: 25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)
-  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Tesseract          [0.87]: - उस दिन गीता
+  RapidOCR           [0.95]: 25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)
+  Tesseract (best)   [0.87]: - उस दिन गीता
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: lone result is more complete and contains the majority text (confidence comparable)
   Final: 25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)
 Line 8:
-  Tesseract [0.88]: एवं ईद के तीन त्योहारों का घोग
-  RapidOCR  [0.94]: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.88]: एवं ईद के तीन त्योहारों का घोग
+  RapidOCR           [0.94]: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
+  Tesseract (best)   [0.89]: क्रिसमस एवं ईद के तीन त्योहारों का योग
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
 Line 9:
-  Tesseract [0.00]: 
-  RapidOCR  [0.99]: था!
-  Chosen: rapidocr (only RapidOCR detected this line)
+  Tesseract         : (no line)
+  RapidOCR           [0.99]: था!
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
   Final: था!
 
-[01:29] method=line-wise agreement=0.891
+[01:29] method=majority+heuristic agreement=0.891
 Line 1:
-  Tesseract [0.91]: मैं त्रिकाल में भी शरीर नहीं हैं।
-  RapidOCR  [0.98]: -मैं त्रिकाल में भी शरीर नहीं हू।
-  Chosen: tesseract (comparable/higher confidence (Tesseract preferred on near tie))
-  Final: मैं त्रिकाल में भी शरीर नहीं हैं।
+  Tesseract          [0.91]: मैं त्रिकाल में भी शरीर नहीं हैं।
+  RapidOCR           [0.98]: -मैं त्रिकाल में भी शरीर नहीं हू।
+  Tesseract (best)   [0.94]: मैं त्रिकाल में भी शरीर नहीं हूँ।
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: मैं त्रिकाल में भी शरीर नहीं हूँ।
+Line 2:
+  Tesseract          [0.95]: 'शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत
+  RapidOCR           [0.96]: -शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत
+  Tesseract (best)   [0.90]: के नाश से मुझे दुःख नहीं होगा। मैं बहुत
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: -शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत
 Line 3:
-  Tesseract [0.93]: में
-  RapidOCR  [0.91]: गानन्द में रहूँगा।
-  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Tesseract          [0.93]: में
+  RapidOCR           [0.91]: गानन्द में रहूँगा।
+  Tesseract (best)   [0.92]: में रहूँगा।
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: गानन्द में रहूँगा।
 Line 4:
-  Tesseract [0.95]: 'बीच की यह उपाधि हट जायगी तो और
-  RapidOCR  [0.99]: -बीच की यह उपाधि हट जायगी तो भक्त और
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.95]: 'बीच की यह उपाधि हट जायगी तो और
+  RapidOCR           [0.99]: -बीच की यह उपाधि हट जायगी तो भक्त और
+  Tesseract (best)   [0.92]: की यह उपाधि हट जायगी तो भक्त और
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: -बीच की यह उपाधि हट जायगी तो भक्त और
 Line 6:
-  Tesseract [0.92]: इसलिए शरीर के पर शोक
-  RapidOCR  [0.97]: हेगा। इसलिए इस शरीर के छूटने पर शोक-
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.92]: इसलिए शरीर के पर शोक
+  RapidOCR           [0.97]: हेगा। इसलिए इस शरीर के छूटने पर शोक-
+  Tesseract (best)   [0.88]: इसलिए लए इस शरीर के फटने पर शोक
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: हेगा। इसलिए इस शरीर के छूटने पर शोक-
 Line 7:
-  Tesseract [0.83]: भाएँ नहीं होंगी, सत्मंग-र होंगे।
-  RapidOCR  [0.94]: भाएँ नहीं होंगी, सत्संग-समारोह होंगे।
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.83]: भाएँ नहीं होंगी, सत्मंग-र होंगे।
+  RapidOCR           [0.94]: भाएँ नहीं होंगी, सत्संग-समारोह होंगे।
+  Tesseract (best)   [0.81]: आएँ नहीं होंगी, सत्संग -र होंगे।
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: भाएँ नहीं होंगी, सत्संग-समारोह होंगे।
 
-[01:52] method=line-wise agreement=0.947
+[01:52] method=majority+heuristic agreement=0.888
 Line 1:
-  Tesseract [0.89]: (-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल
-  RapidOCR  [0.99]: ५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल
-  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Tesseract          [0.91]: ५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल
+  RapidOCR           [0.98]: ५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल
+  Tesseract (best)   [0.92]: 4-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
   Final: ५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल
 Line 2:
-  Tesseract [0.82]: चढ़गा ।
-  RapidOCR  [0.94]: नहीं चढ़गा ।
-  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Tesseract          [0.71]: हीं चढ़गा ।
+  RapidOCR           [0.95]: नहीं चढ़गा ।
+  Tesseract (best)   [0.88]: नहीं चढ़गा ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
   Final: नहीं चढ़गा ।
+Line 3:
+  Tesseract          [0.95]: का नाश नहीं होता है। अतः सेवा,
+  RapidOCR           [0.99]: ६-साधना का नाश नहीं होता है। अतः सेवा,
+  Tesseract (best)   [0.89]: का नाश नहीं होता है। अत: सेवा,
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: ६-साधना का नाश नहीं होता है। अतः सेवा,
 Line 4:
-  Tesseract [0.89]: चाग, प्रेम का व्रत विभु होकर जन-समाज में
-  RapidOCR  [0.92]: त्याग, प्रेम का ब्रत विभु होकर जन-समाज में
-  Chosen: rapidocr (longer similar text with comparable confidence)
-  Final: त्याग, प्रेम का ब्रत विभु होकर जन-समाज में
+  Tesseract          [0.91]: याग, प्रेम का व्रत विभु जन-समाज में
+  RapidOCR           [0.95]: त्याग, ्रेम का ब्रत विभु होकर जन-समाज में
+  Tesseract (best)   [0.88]: याग, प्रेम का व्रत होकर जन-समाज में
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: त्याग, ्रेम का ब्रत विभु होकर जन-समाज में
+Line 5:
+  Tesseract         : (no line)
+  RapidOCR           [0.91]: फैलेगा।।
+  Tesseract (best)   [0.72]: फैलेगा हैँ
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: contains the RapidOCR result (more complete)
+  Final: फैलेगा हैँ
 
-[02:22] method=line-wise agreement=0.907
+[02:22] method=majority+heuristic agreement=0.907
 Line 1:
-  Tesseract [0.88]: (-जों उपदेष्टा की जगह प्रर अपने
-  RapidOCR  [0.96]: ९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.88]: (-जों उपदेष्टा की जगह प्रर अपने
+  RapidOCR           [0.96]: ९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने
+  Tesseract (best)   [0.84]: भगवत्‌-विश्ञास की जगह प्र अपने
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: ९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने
 Line 2:
-  Tesseract [0.90]: यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के
-  RapidOCR  [0.95]: ब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के
-  Chosen: rapidocr (longer similar text with comparable confidence)
-  Final: ब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के
+  Tesseract          [0.90]: यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के
+  RapidOCR           [0.95]: ब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के
+  Tesseract (best)   [0.90]: यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के
 Line 3:
-  Tesseract [0.93]: बदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर
-  RapidOCR  [0.97]: बदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर
-  Chosen: tesseract (comparable/higher confidence (Tesseract preferred on near tie))
-  Final: बदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर
+  Tesseract          [0.93]: बदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर
+  RapidOCR           [0.97]: बदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर
+  Tesseract (best)   [0.93]: बदले अपने से सम्बन्ध जोड़ने देते हैं, वे घोर
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: बदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर
 
-[02:36] method=line-wise agreement=0.978
+[02:36] method=heuristic agreement=0.978
 Line 4:
-  Tesseract [0.78]: कह नहीं है।
-  RapidOCR  [0.99]: कछ नहीं है।
-  Chosen: rapidocr (higher confidence (+0.22))
+  Tesseract          [0.78]: कह नहीं है।
+  RapidOCR           [0.99]: कछ नहीं है।
+  Tesseract (best)   [0.90]: करू नहीं
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: कछ नहीं है।
 
-[02:59] method=line-wise agreement=0.574
+[02:44] method=majority agreement=1.000
+Line 4:
+  Tesseract          [0.93]: (क) "कोई गैर नहीं है"
+  RapidOCR           [0.90]: (क) "कोई गैर नहीं है"
+  Tesseract (best)   [0.94]: "कोई गैर नहीं है”
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: (क) "कोई गैर नहीं है"
+
+[02:59] method=majority+heuristic agreement=0.574
 Line 1:
-  Tesseract [0.79]: प्रिय साधकों, इस सत्य को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं
-  RapidOCR  [0.94]: प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं
-  Chosen: rapidocr (higher confidence (+0.16))
+  Tesseract          [0.79]: प्रिय साधकों, इस सत्य को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं
+  RapidOCR           [0.94]: प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं
+  Tesseract (best)   [0.84]: साधकों, इस सत्प को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं
 Line 2:
-  Tesseract [0.92]: उनके होकर रहो, का काम करों। और यह सदगुरु का
-  RapidOCR  [0.96]: उनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का
-  Chosen: rapidocr (much longer text with comparable confidence)
-  Final: उनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का
+  Tesseract          [0.92]: उनके होकर रहो, का काम करों। और यह सदगुरु का
+  RapidOCR           [0.96]: उनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का
+  Tesseract (best)   [0.91]: उनके होकर रहो, उन्हीं का काम करो। और यह सद्गुरु का
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 have near-identical text, similarity >= 0.985)
+  Final: उनके होकर रहो, उन्हीं का काम करो। और यह सद्गुरु का
 Line 3:
-  Tesseract [0.82]: आशीव चन हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। वा!
-  RapidOCR  [0.96]: आशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.82]: आशीव चन हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। वा!
+  RapidOCR           [0.96]: आशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण
+  Tesseract (best)   [0.87]: हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वा!
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: आशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण
 Line 4:
-  Tesseract [0.91]: को सुनाकर, होकर नाशवान शरीर को से
-  RapidOCR  [0.98]: को सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.91]: को सुनाकर, होकर नाशवान शरीर को से
+  RapidOCR           [0.98]: को सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग
+  Tesseract (best)   [0.84]: को सुनाकर, योग-स्पित होकर नाशवान शरीर को से त्याः
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: को सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग
 Line 5:
-  Tesseract [0.88]: करके उन ब्रह्म निह ने जीने की और मरकर अमर होने की
-  RapidOCR  [0.94]: करके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की
-  Chosen: rapidocr (longer similar text with comparable confidence)
+  Tesseract          [0.88]: करके उन ब्रह्म निह ने जीने की और मरकर अमर होने की
+  RapidOCR           [0.94]: करके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की
+  Tesseract (best)   [0.91]: करके उच ब्रह्म निह सन्त ने जीने की और मरकर अमर होने की
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: करके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की
 Line 6:
-  Tesseract [0.87]: कला हमें उन संत-शिरोमणि के घरणों में हमारा शत्‌-श
-  RapidOCR  [0.96]: कला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.87]: कला हमें उन संत-शिरोमणि के घरणों में हमारा शत्‌-श
+  RapidOCR           [0.96]: कला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श
+  Tesseract (best)   [0.94]: कला हमें उन संत-शिरोमणि के चरणों में हमारा
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: कला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श
 Line 7:
-  Tesseract [0.00]: 
-  RapidOCR  [0.98]: नमन ।
-  Chosen: rapidocr (only RapidOCR detected this line)
+  Tesseract         : (no line)
+  RapidOCR           [0.98]: नमन ।
+  Tesseract (best)   [0.64]: समन
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: higher confidence (+0.34)
   Final: नमन ।
 
-[03:43] method=line-wise agreement=0.696
+[03:43] method=majority+heuristic agreement=0.696
 Line 1:
-  Tesseract [0.88]: अब हितकारा प्राधना करे
-  RapidOCR  [0.99]: अब सर्व हितकारी प्रार्थना करे
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.88]: अब हितकारा प्राधना करे
+  RapidOCR           [0.99]: अब सर्व हितकारी प्रार्थना करे
+  Tesseract (best)   [0.75]: अब स्व प्राधना करें
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: अब सर्व हितकारी प्रार्थना करे
+Line 2:
+  Tesseract          [0.78]: मेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,
+  RapidOCR           [0.97]: मेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,
+  Tesseract (best)   [0.89]: मेरे नाथ ! आप अपनी सुधामवी, सर्व-समर्थ, पतितपावनी,
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: मेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,
 Line 3:
-  Tesseract [0.92]: कृषा से, मानव-मात्र को विवेक का आदर तथा बल
-  RapidOCR  [0.98]: अहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.92]: कृषा से, मानव-मात्र को विवेक का आदर तथा बल
+  RapidOCR           [0.98]: अहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल
+  Tesseract (best)   [0.82]: कपा कृषा से, मानव-मात्र को विवेक का आदर तथा बस
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: अहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल
 Line 4:
-  Tesseract [0.92]: का सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा
-  RapidOCR  [0.94]: का सदवपयोग करने की सामथ्य प्रदान करें, एवम् हे करूणा
-  Chosen: tesseract (longer similar text with comparable confidence)
-  Final: का सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा
+  Tesseract          [0.92]: का सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा
+  RapidOCR           [0.94]: का सदवपयोग करने की सामथ्य प्रदान करें, एवम् हे करूणा
+  Tesseract (best)   [0.91]: का सदुपयोग करने की सामर्थ्प प्रदान करें, एवम्‌ हे करुणा
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: का सदुपयोग करने की सामर्थ्प प्रदान करें, एवम्‌ हे करुणा
 Line 5:
-  Tesseract [0.88]: ! अपनी अपार करुणा स्रे रागद्वेष का नाश कर
-  RapidOCR  [0.94]: सागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.88]: ! अपनी अपार करुणा स्रे रागद्वेष का नाश कर
+  RapidOCR           [0.94]: सागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें
+  Tesseract (best)   [0.88]: प्ागर ! अपनी अपार करुणा से ही का नाश करें
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: सागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें
 Line 6:
-  Tesseract [0.89]: जभी का जीवन से परिपूर्ण हो जाय ।
-  RapidOCR  [0.95]: सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.89]: जभी का जीवन से परिपूर्ण हो जाय ।
+  RapidOCR           [0.95]: सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।
+  Tesseract (best)   [0.90]: सभी का जीवन सेवा-स्याग-प्रेंस से परिपूर्ण हो जाय ।
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।
 Line 7:
-  Tesseract [0.00]: 
-  RapidOCR  [0.79]: 3 शान्तिः... शान्ति.. शान्ति
-  Chosen: rapidocr (only RapidOCR detected this line)
+  Tesseract         : (no line)
+  RapidOCR           [0.79]: 3 शान्तिः... शान्ति.. शान्ति
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
   Final: 3 शान्तिः... शान्ति.. शान्ति
 Line 8:
-  Tesseract [0.88]: प्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए
-  RapidOCR  [0.97]: प्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए
-  Chosen: tesseract (comparable/higher confidence (Tesseract preferred on near tie))
-  Final: प्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए
+  Tesseract          [0.88]: प्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए
+  RapidOCR           [0.97]: प्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए
+  Tesseract (best)   [0.85]: " प्रार्थना के एक एुक शब्द की चिलक्षणता जानने के लिए
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 have near-identical text, similarity >= 0.985)
+  Final: प्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए
 Line 9:
-  Tesseract [0.00]: 
-  RapidOCR  [0.87]: "मनवता के मल सिन्दाज" मस्तक टेखविये
-  Chosen: rapidocr (only RapidOCR detected this line)
+  Tesseract         : (no line)
+  RapidOCR           [0.87]: "मनवता के मल सिन्दाज" मस्तक टेखविये
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
   Final: "मनवता के मल सिन्दाज" मस्तक टेखविये
 
-[04:29] method=line-wise agreement=0.871
+[04:29] method=majority+heuristic agreement=0.871
 Line 1:
-  Tesseract [0.90]: मानव सेवा संघ के प्रवर्त्तक सन्त पूज्यपाद
-  RapidOCR  [0.97]: मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.90]: मानव सेवा संघ के प्रवर्त्तक सन्त पूज्यपाद
+  RapidOCR           [0.97]: मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद
+  Tesseract (best)   [0.88]: मानव सेवा संघ के प्रवर्त्तक सन्त ब्रह्मलीन पूज्यपाद
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद
+Line 3:
+  Tesseract          [0.96]: महाराज का प्रवचन
+  RapidOCR           [0.96]: महाराज का प्रवचन
+  Tesseract (best)   [0.94]: महाराज प्रवचन
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: महाराज का प्रवचन
 Line 4:
-  Tesseract [0.89]: संटेश
-  RapidOCR  [0.96]: महाप्रयाण संदेश
-  Chosen: rapidocr (much longer text with comparable confidence)
+  Tesseract          [0.89]: संटेश
+  RapidOCR           [0.96]: महाप्रयाण संदेश
+  Tesseract (best)   [0.59]: न प्रह्माप्रयाण संदेश
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
   Final: महाप्रयाण संदेश

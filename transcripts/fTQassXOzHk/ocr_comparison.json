@@ -3,7 +3,8 @@
   "language": "hin",
   "engines": [
     "tesseract",
-    "rapidocr"
+    "rapidocr",
+    "tesseract_best"
   ],
   "slides": [
     {
@@ -14,32 +15,67 @@
         3.0
       ],
       "final": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nमहाप्रयाण संदेश",
-      "tesseract": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nसंटेश",
-      "rapidocr": "मानव सेवा संघ के प्रवर्तक सन्त ब्रह्लीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nमहाप्रयाण संदेश",
-      "method": "line-wise",
+      "method": "majority+heuristic",
       "agreement": 0.924,
       "disagreements": [
         {
           "line": 1,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद",
+          "candidates": {
+            "tesseract": {
+              "text": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद",
+              "conf": 0.87
+            },
+            "rapidocr": {
+              "text": "मानव सेवा संघ के प्रवर्तक सन्त ब्रह्लीन पूज्यपाद",
+              "conf": 0.974
+            },
+            "tesseract_best": {
+              "text": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद",
+              "conf": 0.859
+            }
+          },
           "tesseract": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद",
           "rapidocr": "मानव सेवा संघ के प्रवर्तक सन्त ब्रह्लीन पूज्यपाद",
+          "tesseract_best": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद",
           "tess_conf": 0.87,
           "rapid_conf": 0.974,
-          "chosen": "tesseract",
-          "reason": "longer similar text with comparable confidence",
-          "final": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद"
+          "tess_best_conf": 0.859
         },
         {
           "line": 4,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "महाप्रयाण संदेश",
+          "candidates": {
+            "tesseract": {
+              "text": "संटेश",
+              "conf": 0.905
+            },
+            "rapidocr": {
+              "text": "महाप्रयाण संदेश",
+              "conf": 0.989
+            },
+            "tesseract_best": {
+              "text": "न महाप्रयाण संटेश",
+              "conf": 0.715
+            }
+          },
           "tesseract": "संटेश",
           "rapidocr": "महाप्रयाण संदेश",
+          "tesseract_best": "न महाप्रयाण संटेश",
           "tess_conf": 0.905,
           "rapid_conf": 0.989,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "महाप्रयाण संदेश"
+          "tess_best_conf": 0.715
         }
-      ]
+      ],
+      "tesseract": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nसंटेश",
+      "rapidocr": "मानव सेवा संघ के प्रवर्तक सन्त ब्रह्लीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nमहाप्रयाण संदेश",
+      "tesseract_best": "मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nन महाप्रयाण संटेश"
     },
     {
       "time": 29.0,
@@ -47,33 +83,68 @@
       "all_times": [
         29.0
       ],
-      "final": "श्री महाराज जी के अनुसार मानव\nजीवन का सुन्दरतम्‌ चित्र यह है कि :.\nशरीर विश्व के काम आ जाय, अहम्‌\nअभिमान-शून्य हो जाय; हृदय परम\nप्रेम से परिपूर्ण हो जाय",
-      "tesseract": "श्री महाराज जी के अनुसार मानव\nजीवन का सुन्दरतम्‌ चित्र यह है कि :.\nशरीर विश्व के काम आ जाय, अहम्‌\nअभिमान-शून्य हो जाय; हृदय परम\nप्रेम से हो जाय ।",
-      "rapidocr": "श्री महाराज जी के अनुसार मानव\nजीवन का सुन्दरतम् चित्र यह है कि:\nशरीर विश्वध के काम आ जाय, अहम्\nअभिमान-शून्य हो जाय; हृदय परम\nप्रेम से परिपूर्ण हो जाय",
-      "method": "line-wise",
+      "final": "श्री महाराज जी के अनुसार मानव\nजीवन का सुन्दरतम् चित्र यह है कि:\nशरीर विश्वध के काम आ जाय, अहम्\nअभिमान-शून्य हो जाय; हृदय परम\nप्रेम से परिपूर्ण हो जाय",
+      "method": "majority+heuristic",
       "agreement": 0.96,
       "disagreements": [
         {
           "line": 3,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "शरीर विश्वध के काम आ जाय, अहम्",
+          "candidates": {
+            "tesseract": {
+              "text": "शरीर विश्व के काम आ जाय, अहम्‌",
+              "conf": 0.938
+            },
+            "rapidocr": {
+              "text": "शरीर विश्वध के काम आ जाय, अहम्",
+              "conf": 0.981
+            },
+            "tesseract_best": {
+              "text": "शरीर विश्व के काम आ जाय,",
+              "conf": 0.949
+            }
+          },
           "tesseract": "शरीर विश्व के काम आ जाय, अहम्‌",
           "rapidocr": "शरीर विश्वध के काम आ जाय, अहम्",
+          "tesseract_best": "शरीर विश्व के काम आ जाय,",
           "tess_conf": 0.938,
           "rapid_conf": 0.981,
-          "chosen": "tesseract",
-          "reason": "comparable/higher confidence (Tesseract preferred on near tie)",
-          "final": "शरीर विश्व के काम आ जाय, अहम्‌"
+          "tess_best_conf": 0.949
         },
         {
           "line": 5,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "प्रेम से परिपूर्ण हो जाय",
+          "candidates": {
+            "tesseract": {
+              "text": "प्रेम से हो जाय ।",
+              "conf": 0.932
+            },
+            "rapidocr": {
+              "text": "प्रेम से परिपूर्ण हो जाय",
+              "conf": 0.974
+            },
+            "tesseract_best": {
+              "text": "प्रेम से परिपूर्ण हो जाय ।",
+              "conf": 0.948
+            }
+          },
           "tesseract": "प्रेम से हो जाय ।",
           "rapidocr": "प्रेम से परिपूर्ण हो जाय",
+          "tesseract_best": "प्रेम से परिपूर्ण हो जाय ।",
           "tess_conf": 0.932,
           "rapid_conf": 0.974,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "प्रेम से परिपूर्ण हो जाय"
+          "tess_best_conf": 0.948
         }
-      ]
+      ],
+      "tesseract": "श्री महाराज जी के अनुसार मानव\nजीवन का सुन्दरतम्‌ चित्र यह है कि :.\nशरीर विश्व के काम आ जाय, अहम्‌\nअभिमान-शून्य हो जाय; हृदय परम\nप्रेम से हो जाय ।",
+      "rapidocr": "श्री महाराज जी के अनुसार मानव\nजीवन का सुन्दरतम् चित्र यह है कि:\nशरीर विश्वध के काम आ जाय, अहम्\nअभिमान-शून्य हो जाय; हृदय परम\nप्रेम से परिपूर्ण हो जाय",
+      "tesseract_best": "श्री महाराज जी के अनुसार मानव\nजीवन का सुन्दरतम्‌ चित्र यह है कि :.\nशरीर विश्व के काम आ जाय,\nअभिमान-शून्य हो जाय; हृदय परम\nप्रेम से परिपूर्ण हो जाय ।"
     },
     {
       "time": 42.0,
@@ -82,92 +153,229 @@
         42.0
       ],
       "final": "इस आद्श को उन्होंने अपने जीवन से हमें दशिया\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जब\nउन्हें यह विदित हो गया कि उनका शरीर अब समाज\nकी सेवा के योग्य नहीं रह गया, तब उस शरीर को\nत्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लंगे\n25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)\nक्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग\nथा!",
-      "tesseract": "इस आदश का अपन जावन स्र हम दशाया\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जब\nउन्हें यह विंदित हो गया कि उनका शरीर अब समाज\nकी सेवा के रह गया, तब उस शरीर को\nत्यागने का समय, ति एवम्‌ विधि भीतर ही भीतर\nनिश्चित कर लिया और\n- उस्र दिन गीता दा\nएवं के तीन त्योहारों का",
-      "rapidocr": "इस आद्श को उन्होंने अपने जीवन से हमें दशिया\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जब\nउन्हें यह विदित हो गया कि उनका शरीर अब समाज\nकी सेवा के योग्य नहीं रह गया, तब उस शरीर को\nत्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लंगे\n25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)\nक्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग\nथा!",
-      "method": "line-wise",
+      "method": "majority+heuristic",
       "agreement": 0.36,
       "disagreements": [
         {
           "line": 1,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "इस आद्श को उन्होंने अपने जीवन से हमें दशिया",
+          "candidates": {
+            "tesseract": {
+              "text": "इस आदश का अपन जावन स्र हम दशाया",
+              "conf": 0.852
+            },
+            "rapidocr": {
+              "text": "इस आद्श को उन्होंने अपने जीवन से हमें दशिया",
+              "conf": 0.916
+            },
+            "tesseract_best": {
+              "text": "इस आदश का उन्हान अपन जावन स हम दशाया",
+              "conf": 0.848
+            }
+          },
           "tesseract": "इस आदश का अपन जावन स्र हम दशाया",
           "rapidocr": "इस आद्श को उन्होंने अपने जीवन से हमें दशिया",
+          "tesseract_best": "इस आदश का उन्हान अपन जावन स हम दशाया",
           "tess_conf": 0.852,
           "rapid_conf": 0.916,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "इस आद्श को उन्होंने अपने जीवन से हमें दशिया"
+          "tess_best_conf": 0.848
         },
         {
-          "line": 3,
-          "tesseract": "उन्हें यह विंदित हो गया कि उनका शरीर अब समाज",
-          "rapidocr": "उन्हें यह विदित हो गया कि उनका शरीर अब समाज",
-          "tess_conf": 0.865,
-          "rapid_conf": 0.976,
+          "line": 2,
           "chosen": "rapidocr",
-          "reason": "higher confidence (+0.11)",
-          "final": "उन्हें यह विदित हो गया कि उनका शरीर अब समाज"
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब",
+          "candidates": {
+            "tesseract": {
+              "text": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब",
+              "conf": 0.882
+            },
+            "rapidocr": {
+              "text": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब",
+              "conf": 0.98
+            },
+            "tesseract_best": {
+              "text": "और अपने से भी यही पाठ पढ़ाया । जब",
+              "conf": 0.905
+            }
+          },
+          "tesseract": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब",
+          "rapidocr": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब",
+          "tesseract_best": "और अपने से भी यही पाठ पढ़ाया । जब",
+          "tess_conf": 0.882,
+          "rapid_conf": 0.98,
+          "tess_best_conf": 0.905
         },
         {
           "line": 4,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "की सेवा के योग्य नहीं रह गया, तब उस शरीर को",
+          "candidates": {
+            "tesseract": {
+              "text": "की सेवा के रह गया, तब उस शरीर को",
+              "conf": 0.926
+            },
+            "rapidocr": {
+              "text": "की सेवा के योग्य नहीं रह गया, तब उस शरीर को",
+              "conf": 0.987
+            },
+            "tesseract_best": {
+              "text": "की सेवा के योग्य नहीं रह गया, तब उस शरीरें को",
+              "conf": 0.922
+            }
+          },
           "tesseract": "की सेवा के रह गया, तब उस शरीर को",
           "rapidocr": "की सेवा के योग्य नहीं रह गया, तब उस शरीर को",
+          "tesseract_best": "की सेवा के योग्य नहीं रह गया, तब उस शरीरें को",
           "tess_conf": 0.926,
           "rapid_conf": 0.987,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "की सेवा के योग्य नहीं रह गया, तब उस शरीर को"
+          "tess_best_conf": 0.922
         },
         {
           "line": 5,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर",
+          "candidates": {
+            "tesseract": {
+              "text": "त्यागने का समय, ति एवम्‌ विधि भीतर ही भीतर",
+              "conf": 0.903
+            },
+            "rapidocr": {
+              "text": "त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर",
+              "conf": 0.988
+            },
+            "tesseract_best": {
+              "text": "त्यागने का समय, ति थे एवम्‌ बिधि भीतर ही भीतर",
+              "conf": 0.864
+            }
+          },
           "tesseract": "त्यागने का समय, ति एवम्‌ विधि भीतर ही भीतर",
           "rapidocr": "त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर",
+          "tesseract_best": "त्यागने का समय, ति थे एवम्‌ बिधि भीतर ही भीतर",
           "tess_conf": 0.903,
           "rapid_conf": 0.988,
-          "chosen": "rapidocr",
-          "reason": "longer similar text with comparable confidence",
-          "final": "त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर"
+          "tess_best_conf": 0.864
         },
         {
           "line": 6,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "निश्चित कर लिया और कहने लंगे",
+          "candidates": {
+            "tesseract": {
+              "text": "निश्चित कर लिया और",
+              "conf": 0.963
+            },
+            "rapidocr": {
+              "text": "निश्चित कर लिया और कहने लंगे",
+              "conf": 0.961
+            },
+            "tesseract_best": {
+              "text": "कर लिया और",
+              "conf": 0.962
+            }
+          },
           "tesseract": "निश्चित कर लिया और",
           "rapidocr": "निश्चित कर लिया और कहने लंगे",
+          "tesseract_best": "कर लिया और",
           "tess_conf": 0.963,
           "rapid_conf": 0.961,
-          "chosen": "rapidocr",
-          "reason": "contains the Tesseract result (more complete)",
-          "final": "निश्चित कर लिया और कहने लंगे"
+          "tess_best_conf": 0.962
         },
         {
           "line": 7,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)",
+          "candidates": {
+            "tesseract": {
+              "text": "- उस्र दिन गीता दा",
+              "conf": 0.854
+            },
+            "rapidocr": {
+              "text": "25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)",
+              "conf": 0.972
+            },
+            "tesseract_best": {
+              "text": "- उस दिन गीता दा",
+              "conf": 0.84
+            }
+          },
           "tesseract": "- उस्र दिन गीता दा",
           "rapidocr": "25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)",
+          "tesseract_best": "- उस दिन गीता दा",
           "tess_conf": 0.854,
           "rapid_conf": 0.972,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)"
+          "tess_best_conf": 0.84
         },
         {
           "line": 8,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग",
+          "candidates": {
+            "tesseract": {
+              "text": "एवं के तीन त्योहारों का",
+              "conf": 0.954
+            },
+            "rapidocr": {
+              "text": "क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग",
+              "conf": 0.94
+            },
+            "tesseract_best": {
+              "text": "क्रिसमस एवं ईद के लीन का",
+              "conf": 0.884
+            }
+          },
           "tesseract": "एवं के तीन त्योहारों का",
           "rapidocr": "क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग",
+          "tesseract_best": "क्रिसमस एवं ईद के लीन का",
           "tess_conf": 0.954,
           "rapid_conf": 0.94,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग"
+          "tess_best_conf": 0.884
         },
         {
           "line": 9,
+          "chosen": "rapidocr",
+          "decision": "single",
+          "reason": "only RapidOCR detected this line",
+          "final": "था!",
+          "candidates": {
+            "tesseract": {
+              "text": "",
+              "conf": null
+            },
+            "rapidocr": {
+              "text": "था!",
+              "conf": 0.994
+            },
+            "tesseract_best": {
+              "text": "",
+              "conf": null
+            }
+          },
           "tesseract": "",
           "rapidocr": "था!",
+          "tesseract_best": "",
           "tess_conf": 0.0,
           "rapid_conf": 0.994,
-          "chosen": "rapidocr",
-          "reason": "only RapidOCR detected this line",
-          "final": "था!"
+          "tess_best_conf": 0.0
         }
-      ]
+      ],
+      "tesseract": "इस आदश का अपन जावन स्र हम दशाया\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जब\nउन्हें यह विंदित हो गया कि उनका शरीर अब समाज\nकी सेवा के रह गया, तब उस शरीर को\nत्यागने का समय, ति एवम्‌ विधि भीतर ही भीतर\nनिश्चित कर लिया और\n- उस्र दिन गीता दा\nएवं के तीन त्योहारों का",
+      "rapidocr": "इस आद्श को उन्होंने अपने जीवन से हमें दशिया\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जब\nउन्हें यह विदित हो गया कि उनका शरीर अब समाज\nकी सेवा के योग्य नहीं रह गया, तब उस शरीर को\nत्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लंगे\n25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)\nक्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग\nथा!",
+      "tesseract_best": "इस आदश का उन्हान अपन जावन स हम दशाया\nऔर अपने से भी यही पाठ पढ़ाया । जब\nउन्हें यह विदित हो गया कि उनका शरीर अब समाज\nकी सेवा के योग्य नहीं रह गया, तब उस शरीरें को\nत्यागने का समय, ति थे एवम्‌ बिधि भीतर ही भीतर\nकर लिया और\n- उस दिन गीता दा\nक्रिसमस एवं ईद के लीन का"
     },
     {
       "time": 66.0,
@@ -175,103 +383,257 @@
       "all_times": [
         66.0
       ],
-      "final": "इस आदश को उन्होंने अपने जीवन से हमें दशिया\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द\nउन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज\nकी सेवा के योग्य नहीं रह गया, तब उस शरीर को\nत्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लंगे\n25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)\nक्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग\nथा!",
-      "tesseract": "इस आदश का उन्हान अपन जावन हम दशापा\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द\nउन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज\nकी सेवा के योग्य रह गंयां, तब उस शरीर को\nत्यागने का समय, ति विधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लग\n- उस दिन गीता\nएवं ईद के तीन त्योहारों का घोग",
-      "rapidocr": "इस आदश को उन्होंने अपने जीवन से हमें दशिया\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जब\nउ्हें यह विदित हो गया कि उनका शरीर अब समाज\nकी सेवा के योग्य नहीं रह गया, तब उस शरीर को\nत्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लंगे\n25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)\nक्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग\nथा!",
-      "method": "line-wise",
+      "final": "इस आदश को उन्होंने अपने जीवन से हमें दशिया\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जब\nउन्हें यह विदित हो गया कि उनका शरीर अब समाज\nकी सेवा के योग्य नहीं रह गया, तब उस शरीर को\nत्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लंगे\n25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)\nक्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग\nथा!",
+      "method": "majority+heuristic",
       "agreement": 0.318,
       "disagreements": [
         {
           "line": 1,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "इस आदश को उन्होंने अपने जीवन से हमें दशिया",
+          "candidates": {
+            "tesseract": {
+              "text": "इस आदश का उन्हान अपन जावन हम दशापा",
+              "conf": 0.846
+            },
+            "rapidocr": {
+              "text": "इस आदश को उन्होंने अपने जीवन से हमें दशिया",
+              "conf": 0.937
+            },
+            "tesseract_best": {
+              "text": "इस आदश का उन्हान अपन जावन स हम दशाया",
+              "conf": 0.88
+            }
+          },
           "tesseract": "इस आदश का उन्हान अपन जावन हम दशापा",
           "rapidocr": "इस आदश को उन्होंने अपने जीवन से हमें दशिया",
+          "tesseract_best": "इस आदश का उन्हान अपन जावन स हम दशाया",
           "tess_conf": 0.846,
           "rapid_conf": 0.937,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "इस आदश को उन्होंने अपने जीवन से हमें दशिया"
+          "tess_best_conf": 0.88
         },
         {
           "line": 2,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब",
+          "candidates": {
+            "tesseract": {
+              "text": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द",
+              "conf": 0.886
+            },
+            "rapidocr": {
+              "text": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब",
+              "conf": 0.977
+            },
+            "tesseract_best": {
+              "text": "औरं अपने महाप्रयाण सें भी यही पाठ पढ़ाया । जब",
+              "conf": 0.877
+            }
+          },
           "tesseract": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द",
           "rapidocr": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब",
+          "tesseract_best": "औरं अपने महाप्रयाण सें भी यही पाठ पढ़ाया । जब",
           "tess_conf": 0.886,
           "rapid_conf": 0.977,
-          "chosen": "tesseract",
-          "reason": "longer similar text with comparable confidence",
-          "final": "और अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द"
+          "tess_best_conf": 0.877
         },
         {
           "line": 3,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 have near-identical text, similarity >= 0.985)",
+          "final": "उन्हें यह विदित हो गया कि उनका शरीर अब समाज",
+          "candidates": {
+            "tesseract": {
+              "text": "उन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज",
+              "conf": 0.893
+            },
+            "rapidocr": {
+              "text": "उ्हें यह विदित हो गया कि उनका शरीर अब समाज",
+              "conf": 0.986
+            },
+            "tesseract_best": {
+              "text": "उन्हें यह विदित हो गया कि उनका शरीर अब समाज",
+              "conf": 0.921
+            }
+          },
           "tesseract": "उन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज",
           "rapidocr": "उ्हें यह विदित हो गया कि उनका शरीर अब समाज",
+          "tesseract_best": "उन्हें यह विदित हो गया कि उनका शरीर अब समाज",
           "tess_conf": 0.893,
           "rapid_conf": 0.986,
-          "chosen": "tesseract",
-          "reason": "much longer text with comparable confidence",
-          "final": "उन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज"
+          "tess_best_conf": 0.921
         },
         {
           "line": 4,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "की सेवा के योग्य नहीं रह गया, तब उस शरीर को",
+          "candidates": {
+            "tesseract": {
+              "text": "की सेवा के योग्य रह गंयां, तब उस शरीर को",
+              "conf": 0.859
+            },
+            "rapidocr": {
+              "text": "की सेवा के योग्य नहीं रह गया, तब उस शरीर को",
+              "conf": 0.984
+            },
+            "tesseract_best": {
+              "text": "की सेवां के योग्य रह तब उस शरीर को",
+              "conf": 0.829
+            }
+          },
           "tesseract": "की सेवा के योग्य रह गंयां, तब उस शरीर को",
           "rapidocr": "की सेवा के योग्य नहीं रह गया, तब उस शरीर को",
+          "tesseract_best": "की सेवां के योग्य रह तब उस शरीर को",
           "tess_conf": 0.859,
           "rapid_conf": 0.984,
-          "chosen": "rapidocr",
-          "reason": "longer similar text with comparable confidence",
-          "final": "की सेवा के योग्य नहीं रह गया, तब उस शरीर को"
+          "tess_best_conf": 0.829
         },
         {
           "line": 5,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर",
+          "candidates": {
+            "tesseract": {
+              "text": "त्यागने का समय, ति विधि भीतर ही भीतर",
+              "conf": 0.856
+            },
+            "rapidocr": {
+              "text": "त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर",
+              "conf": 0.983
+            },
+            "tesseract_best": {
+              "text": "त्यागने का समय, तिं विधि भीतर ही भीतर",
+              "conf": 0.821
+            }
+          },
           "tesseract": "त्यागने का समय, ति विधि भीतर ही भीतर",
           "rapidocr": "त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर",
+          "tesseract_best": "त्यागने का समय, तिं विधि भीतर ही भीतर",
           "tess_conf": 0.856,
           "rapid_conf": 0.983,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर"
+          "tess_best_conf": 0.821
         },
         {
           "line": 6,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "निश्चित कर लिया और कहने लंगे",
+          "candidates": {
+            "tesseract": {
+              "text": "निश्चित कर लिया और कहने लग",
+              "conf": 0.876
+            },
+            "rapidocr": {
+              "text": "निश्चित कर लिया और कहने लंगे",
+              "conf": 0.966
+            },
+            "tesseract_best": {
+              "text": "निश्चित कर लिया और कहने लगे",
+              "conf": 0.95
+            }
+          },
           "tesseract": "निश्चित कर लिया और कहने लग",
           "rapidocr": "निश्चित कर लिया और कहने लंगे",
+          "tesseract_best": "निश्चित कर लिया और कहने लगे",
           "tess_conf": 0.876,
           "rapid_conf": 0.966,
-          "chosen": "rapidocr",
-          "reason": "longer similar text with comparable confidence",
-          "final": "निश्चित कर लिया और कहने लंगे"
+          "tess_best_conf": 0.95
         },
         {
           "line": 7,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "lone result is more complete and contains the majority text (confidence comparable)",
+          "final": "25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)",
+          "candidates": {
+            "tesseract": {
+              "text": "- उस दिन गीता",
+              "conf": 0.867
+            },
+            "rapidocr": {
+              "text": "25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)",
+              "conf": 0.946
+            },
+            "tesseract_best": {
+              "text": "- उस दिन गीता",
+              "conf": 0.869
+            }
+          },
           "tesseract": "- उस दिन गीता",
           "rapidocr": "25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)",
+          "tesseract_best": "- उस दिन गीता",
           "tess_conf": 0.867,
           "rapid_conf": 0.946,
-          "chosen": "rapidocr",
-          "reason": "contains the Tesseract result (more complete)",
-          "final": "25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)"
+          "tess_best_conf": 0.869
         },
         {
           "line": 8,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग",
+          "candidates": {
+            "tesseract": {
+              "text": "एवं ईद के तीन त्योहारों का घोग",
+              "conf": 0.879
+            },
+            "rapidocr": {
+              "text": "क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग",
+              "conf": 0.944
+            },
+            "tesseract_best": {
+              "text": "क्रिसमस एवं ईद के तीन त्योहारों का योग",
+              "conf": 0.894
+            }
+          },
           "tesseract": "एवं ईद के तीन त्योहारों का घोग",
           "rapidocr": "क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग",
+          "tesseract_best": "क्रिसमस एवं ईद के तीन त्योहारों का योग",
           "tess_conf": 0.879,
           "rapid_conf": 0.944,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग"
+          "tess_best_conf": 0.894
         },
         {
           "line": 9,
+          "chosen": "rapidocr",
+          "decision": "single",
+          "reason": "only RapidOCR detected this line",
+          "final": "था!",
+          "candidates": {
+            "tesseract": {
+              "text": "",
+              "conf": null
+            },
+            "rapidocr": {
+              "text": "था!",
+              "conf": 0.994
+            },
+            "tesseract_best": {
+              "text": "",
+              "conf": null
+            }
+          },
           "tesseract": "",
           "rapidocr": "था!",
+          "tesseract_best": "",
           "tess_conf": 0.0,
           "rapid_conf": 0.994,
-          "chosen": "rapidocr",
-          "reason": "only RapidOCR detected this line",
-          "final": "था!"
+          "tess_best_conf": 0.0
         }
-      ]
+      ],
+      "tesseract": "इस आदश का उन्हान अपन जावन हम दशापा\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द\nउन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज\nकी सेवा के योग्य रह गंयां, तब उस शरीर को\nत्यागने का समय, ति विधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लग\n- उस दिन गीता\nएवं ईद के तीन त्योहारों का घोग",
+      "rapidocr": "इस आदश को उन्होंने अपने जीवन से हमें दशिया\nऔर अपने महाप्रयाण से भी यही पाठ पढ़ाया जब\nउ्हें यह विदित हो गया कि उनका शरीर अब समाज\nकी सेवा के योग्य नहीं रह गया, तब उस शरीर को\nत्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लंगे\n25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)\nक्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग\nथा!",
+      "tesseract_best": "इस आदश का उन्हान अपन जावन स हम दशाया\nऔरं अपने महाप्रयाण सें भी यही पाठ पढ़ाया । जब\nउन्हें यह विदित हो गया कि उनका शरीर अब समाज\nकी सेवां के योग्य रह तब उस शरीर को\nत्यागने का समय, तिं विधि भीतर ही भीतर\nनिश्चित कर लिया और कहने लगे\n- उस दिन गीता\nक्रिसमस एवं ईद के तीन त्योहारों का योग"
     },
     {
       "time": 89.0,
@@ -279,63 +641,176 @@
       "all_times": [
         89.0
       ],
-      "final": "मैं त्रिकाल में भी शरीर नहीं हैं।\n'शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत\nगानन्द में रहूँगा।\n-बीच की यह उपाधि हट जायगी तो भक्त और\nगवान के अनन्त मिलन का अनन्त आनन्द\nहेगा। इसलिए इस शरीर के छूटने पर शोक-\nभाएँ नहीं होंगी, सत्संग-समारोह होंगे।",
-      "tesseract": "मैं त्रिकाल में भी शरीर नहीं हैं।\n'शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत\nमें\n'बीच की यह उपाधि हट जायगी तो और\nगवान के अनन्त मिलन का अनन्त आनन्द\nइसलिए शरीर के पर शोक\nभाएँ नहीं होंगी, सत्मंग-र होंगे।",
-      "rapidocr": "-मैं त्रिकाल में भी शरीर नहीं हू।\n-शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत\nगानन्द में रहूँगा।\n-बीच की यह उपाधि हट जायगी तो भक्त और\nगवान के अनन्त मिलन का अनन्त आनन्द\nहेगा। इसलिए इस शरीर के छूटने पर शोक-\nभाएँ नहीं होंगी, सत्संग-समारोह होंगे।",
-      "method": "line-wise",
+      "final": "मैं त्रिकाल में भी शरीर नहीं हूँ।\n-शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत\nगानन्द में रहूँगा।\n-बीच की यह उपाधि हट जायगी तो भक्त और\nगवान के अनन्त मिलन का अनन्त आनन्द\nहेगा। इसलिए इस शरीर के छूटने पर शोक-\nभाएँ नहीं होंगी, सत्संग-समारोह होंगे।",
+      "method": "majority+heuristic",
       "agreement": 0.891,
       "disagreements": [
         {
           "line": 1,
+          "chosen": "tesseract_best",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "मैं त्रिकाल में भी शरीर नहीं हूँ।",
+          "candidates": {
+            "tesseract": {
+              "text": "मैं त्रिकाल में भी शरीर नहीं हैं।",
+              "conf": 0.91
+            },
+            "rapidocr": {
+              "text": "-मैं त्रिकाल में भी शरीर नहीं हू।",
+              "conf": 0.976
+            },
+            "tesseract_best": {
+              "text": "मैं त्रिकाल में भी शरीर नहीं हूँ।",
+              "conf": 0.939
+            }
+          },
           "tesseract": "मैं त्रिकाल में भी शरीर नहीं हैं।",
           "rapidocr": "-मैं त्रिकाल में भी शरीर नहीं हू।",
+          "tesseract_best": "मैं त्रिकाल में भी शरीर नहीं हूँ।",
           "tess_conf": 0.91,
           "rapid_conf": 0.976,
-          "chosen": "tesseract",
-          "reason": "comparable/higher confidence (Tesseract preferred on near tie)",
-          "final": "मैं त्रिकाल में भी शरीर नहीं हैं।"
+          "tess_best_conf": 0.939
+        },
+        {
+          "line": 2,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "-शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत",
+          "candidates": {
+            "tesseract": {
+              "text": "'शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत",
+              "conf": 0.953
+            },
+            "rapidocr": {
+              "text": "-शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत",
+              "conf": 0.963
+            },
+            "tesseract_best": {
+              "text": "के नाश से मुझे दुःख नहीं होगा। मैं बहुत",
+              "conf": 0.898
+            }
+          },
+          "tesseract": "'शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत",
+          "rapidocr": "-शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत",
+          "tesseract_best": "के नाश से मुझे दुःख नहीं होगा। मैं बहुत",
+          "tess_conf": 0.953,
+          "rapid_conf": 0.963,
+          "tess_best_conf": 0.898
         },
         {
           "line": 3,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "गानन्द में रहूँगा।",
+          "candidates": {
+            "tesseract": {
+              "text": "में",
+              "conf": 0.933
+            },
+            "rapidocr": {
+              "text": "गानन्द में रहूँगा।",
+              "conf": 0.913
+            },
+            "tesseract_best": {
+              "text": "में रहूँगा।",
+              "conf": 0.919
+            }
+          },
           "tesseract": "में",
           "rapidocr": "गानन्द में रहूँगा।",
+          "tesseract_best": "में रहूँगा।",
           "tess_conf": 0.933,
           "rapid_conf": 0.913,
-          "chosen": "rapidocr",
-          "reason": "contains the Tesseract result (more complete)",
-          "final": "गानन्द में रहूँगा।"
+          "tess_best_conf": 0.919
         },
         {
           "line": 4,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "-बीच की यह उपाधि हट जायगी तो भक्त और",
+          "candidates": {
+            "tesseract": {
+              "text": "'बीच की यह उपाधि हट जायगी तो और",
+              "conf": 0.947
+            },
+            "rapidocr": {
+              "text": "-बीच की यह उपाधि हट जायगी तो भक्त और",
+              "conf": 0.986
+            },
+            "tesseract_best": {
+              "text": "की यह उपाधि हट जायगी तो भक्त और",
+              "conf": 0.917
+            }
+          },
           "tesseract": "'बीच की यह उपाधि हट जायगी तो और",
           "rapidocr": "-बीच की यह उपाधि हट जायगी तो भक्त और",
+          "tesseract_best": "की यह उपाधि हट जायगी तो भक्त और",
           "tess_conf": 0.947,
           "rapid_conf": 0.986,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "-बीच की यह उपाधि हट जायगी तो भक्त और"
+          "tess_best_conf": 0.917
         },
         {
           "line": 6,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "हेगा। इसलिए इस शरीर के छूटने पर शोक-",
+          "candidates": {
+            "tesseract": {
+              "text": "इसलिए शरीर के पर शोक",
+              "conf": 0.915
+            },
+            "rapidocr": {
+              "text": "हेगा। इसलिए इस शरीर के छूटने पर शोक-",
+              "conf": 0.97
+            },
+            "tesseract_best": {
+              "text": "इसलिए लए इस शरीर के फटने पर शोक",
+              "conf": 0.876
+            }
+          },
           "tesseract": "इसलिए शरीर के पर शोक",
           "rapidocr": "हेगा। इसलिए इस शरीर के छूटने पर शोक-",
+          "tesseract_best": "इसलिए लए इस शरीर के फटने पर शोक",
           "tess_conf": 0.915,
           "rapid_conf": 0.97,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "हेगा। इसलिए इस शरीर के छूटने पर शोक-"
+          "tess_best_conf": 0.876
         },
         {
           "line": 7,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "भाएँ नहीं होंगी, सत्संग-समारोह होंगे।",
+          "candidates": {
+            "tesseract": {
+              "text": "भाएँ नहीं होंगी, सत्मंग-र होंगे।",
+              "conf": 0.829
+            },
+            "rapidocr": {
+              "text": "भाएँ नहीं होंगी, सत्संग-समारोह होंगे।",
+              "conf": 0.942
+            },
+            "tesseract_best": {
+              "text": "आएँ नहीं होंगी, सत्संग -र होंगे।",
+              "conf": 0.811
+            }
+          },
           "tesseract": "भाएँ नहीं होंगी, सत्मंग-र होंगे।",
           "rapidocr": "भाएँ नहीं होंगी, सत्संग-समारोह होंगे।",
+          "tesseract_best": "आएँ नहीं होंगी, सत्संग -र होंगे।",
           "tess_conf": 0.829,
           "rapid_conf": 0.942,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "भाएँ नहीं होंगी, सत्संग-समारोह होंगे।"
+          "tess_best_conf": 0.811
         }
-      ]
+      ],
+      "tesseract": "मैं त्रिकाल में भी शरीर नहीं हैं।\n'शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत\nमें\n'बीच की यह उपाधि हट जायगी तो और\nगवान के अनन्त मिलन का अनन्त आनन्द\nइसलिए शरीर के पर शोक\nभाएँ नहीं होंगी, सत्मंग-र होंगे।",
+      "rapidocr": "-मैं त्रिकाल में भी शरीर नहीं हू।\n-शरीर के नाश से मुझे दुःख नहीं होगा। मैं बहुत\nगानन्द में रहूँगा।\n-बीच की यह उपाधि हट जायगी तो भक्त और\nगवान के अनन्त मिलन का अनन्त आनन्द\nहेगा। इसलिए इस शरीर के छूटने पर शोक-\nभाएँ नहीं होंगी, सत्संग-समारोह होंगे।",
+      "tesseract_best": "मैं त्रिकाल में भी शरीर नहीं हूँ।\nके नाश से मुझे दुःख नहीं होगा। मैं बहुत\nमें रहूँगा।\nकी यह उपाधि हट जायगी तो भक्त और\nगवान के अनन्त मिलन का अनन्त आनन्द\nइसलिए लए इस शरीर के फटने पर शोक\nआएँ नहीं होंगी, सत्संग -र होंगे।"
     },
     {
       "time": 112.0,
@@ -344,43 +819,149 @@
         112.0,
         125.0
       ],
-      "final": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल\nनहीं चढ़गा ।\n६-साधना का नाश नहीं होता है। अतः सेवा,\nत्याग, प्रेम का ब्रत विभु होकर जन-समाज में\nफैलेगा।।",
-      "tesseract": "(-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल\nचढ़गा ।\n६-साधना का नाश नहीं होता है। अतः सेवा,\nचाग, प्रेम का व्रत विभु होकर जन-समाज में\nफैलेगा।।",
-      "rapidocr": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल\nनहीं चढ़गा ।\n६-साधना का नाश नहीं होता है। अतः सेवा,\nत्याग, प्रेम का ब्रत विभु होकर जन-समाज में\nफैलेगा।।",
-      "method": "line-wise",
-      "agreement": 0.947,
+      "final": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल\nनहीं चढ़गा ।\n६-साधना का नाश नहीं होता है। अतः सेवा,\nत्याग, ्रेम का ब्रत विभु होकर जन-समाज में\nफैलेगा हैँ",
+      "method": "majority+heuristic",
+      "agreement": 0.888,
       "disagreements": [
         {
           "line": 1,
-          "tesseract": "(-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल",
-          "rapidocr": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल",
-          "tess_conf": 0.885,
-          "rapid_conf": 0.991,
           "chosen": "rapidocr",
-          "reason": "contains the Tesseract result (more complete)",
-          "final": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल"
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल",
+          "candidates": {
+            "tesseract": {
+              "text": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल",
+              "conf": 0.908
+            },
+            "rapidocr": {
+              "text": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल",
+              "conf": 0.98
+            },
+            "tesseract_best": {
+              "text": "4-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल",
+              "conf": 0.922
+            }
+          },
+          "tesseract": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल",
+          "rapidocr": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल",
+          "tesseract_best": "4-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल",
+          "tess_conf": 0.908,
+          "rapid_conf": 0.98,
+          "tess_best_conf": 0.922
         },
         {
           "line": 2,
-          "tesseract": "चढ़गा ।",
-          "rapidocr": "नहीं चढ़गा ।",
-          "tess_conf": 0.823,
-          "rapid_conf": 0.938,
           "chosen": "rapidocr",
-          "reason": "contains the Tesseract result (more complete)",
-          "final": "नहीं चढ़गा ।"
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "नहीं चढ़गा ।",
+          "candidates": {
+            "tesseract": {
+              "text": "हीं चढ़गा ।",
+              "conf": 0.712
+            },
+            "rapidocr": {
+              "text": "नहीं चढ़गा ।",
+              "conf": 0.951
+            },
+            "tesseract_best": {
+              "text": "नहीं चढ़गा ।",
+              "conf": 0.88
+            }
+          },
+          "tesseract": "हीं चढ़गा ।",
+          "rapidocr": "नहीं चढ़गा ।",
+          "tesseract_best": "नहीं चढ़गा ।",
+          "tess_conf": 0.712,
+          "rapid_conf": 0.951,
+          "tess_best_conf": 0.88
+        },
+        {
+          "line": 3,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "६-साधना का नाश नहीं होता है। अतः सेवा,",
+          "candidates": {
+            "tesseract": {
+              "text": "का नाश नहीं होता है। अतः सेवा,",
+              "conf": 0.95
+            },
+            "rapidocr": {
+              "text": "६-साधना का नाश नहीं होता है। अतः सेवा,",
+              "conf": 0.99
+            },
+            "tesseract_best": {
+              "text": "का नाश नहीं होता है। अत: सेवा,",
+              "conf": 0.894
+            }
+          },
+          "tesseract": "का नाश नहीं होता है। अतः सेवा,",
+          "rapidocr": "६-साधना का नाश नहीं होता है। अतः सेवा,",
+          "tesseract_best": "का नाश नहीं होता है। अत: सेवा,",
+          "tess_conf": 0.95,
+          "rapid_conf": 0.99,
+          "tess_best_conf": 0.894
         },
         {
           "line": 4,
-          "tesseract": "चाग, प्रेम का व्रत विभु होकर जन-समाज में",
-          "rapidocr": "त्याग, प्रेम का ब्रत विभु होकर जन-समाज में",
-          "tess_conf": 0.892,
-          "rapid_conf": 0.92,
           "chosen": "rapidocr",
-          "reason": "longer similar text with comparable confidence",
-          "final": "त्याग, प्रेम का ब्रत विभु होकर जन-समाज में"
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "त्याग, ्रेम का ब्रत विभु होकर जन-समाज में",
+          "candidates": {
+            "tesseract": {
+              "text": "याग, प्रेम का व्रत विभु जन-समाज में",
+              "conf": 0.908
+            },
+            "rapidocr": {
+              "text": "त्याग, ्रेम का ब्रत विभु होकर जन-समाज में",
+              "conf": 0.954
+            },
+            "tesseract_best": {
+              "text": "याग, प्रेम का व्रत होकर जन-समाज में",
+              "conf": 0.879
+            }
+          },
+          "tesseract": "याग, प्रेम का व्रत विभु जन-समाज में",
+          "rapidocr": "त्याग, ्रेम का ब्रत विभु होकर जन-समाज में",
+          "tesseract_best": "याग, प्रेम का व्रत होकर जन-समाज में",
+          "tess_conf": 0.908,
+          "rapid_conf": 0.954,
+          "tess_best_conf": 0.879
+        },
+        {
+          "line": 5,
+          "chosen": "tesseract_best",
+          "decision": "heuristic",
+          "reason": "contains the RapidOCR result (more complete)",
+          "final": "फैलेगा हैँ",
+          "candidates": {
+            "tesseract": {
+              "text": "",
+              "conf": null
+            },
+            "rapidocr": {
+              "text": "फैलेगा।।",
+              "conf": 0.911
+            },
+            "tesseract_best": {
+              "text": "फैलेगा हैँ",
+              "conf": 0.723
+            }
+          },
+          "tesseract": "",
+          "rapidocr": "फैलेगा।।",
+          "tesseract_best": "फैलेगा हैँ",
+          "tess_conf": 0.0,
+          "rapid_conf": 0.911,
+          "tess_best_conf": 0.723
         }
-      ]
+      ],
+      "tesseract": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल\nहीं चढ़गा ।\nका नाश नहीं होता है। अतः सेवा,\nयाग, प्रेम का व्रत विभु जन-समाज में",
+      "rapidocr": "५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल\nनहीं चढ़गा ।\n६-साधना का नाश नहीं होता है। अतः सेवा,\nत्याग, ्रेम का ब्रत विभु होकर जन-समाज में\nफैलेगा।।",
+      "tesseract_best": "4-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल\nनहीं चढ़गा ।\nका नाश नहीं होता है। अत: सेवा,\nयाग, प्रेम का व्रत होकर जन-समाज में\nफैलेगा हैँ"
     },
     {
       "time": 142.0,
@@ -388,43 +969,95 @@
       "all_times": [
         142.0
       ],
-      "final": "९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने\nब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के\nबदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर\nअनर्थ करते हैं।",
-      "tesseract": "(-जों उपदेष्टा की जगह प्रर अपने\nयक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के\nबदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर\nअनर्थ करते हैं।",
-      "rapidocr": "९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने\nब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के\nबदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर\nअनर्थ करते हैं।",
-      "method": "line-wise",
+      "final": "९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने\nयक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के\nबदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर\nअनर्थ करते हैं।",
+      "method": "majority+heuristic",
       "agreement": 0.907,
       "disagreements": [
         {
           "line": 1,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने",
+          "candidates": {
+            "tesseract": {
+              "text": "(-जों उपदेष्टा की जगह प्रर अपने",
+              "conf": 0.877
+            },
+            "rapidocr": {
+              "text": "९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने",
+              "conf": 0.965
+            },
+            "tesseract_best": {
+              "text": "भगवत्‌-विश्ञास की जगह प्र अपने",
+              "conf": 0.837
+            }
+          },
           "tesseract": "(-जों उपदेष्टा की जगह प्रर अपने",
           "rapidocr": "९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने",
+          "tesseract_best": "भगवत्‌-विश्ञास की जगह प्र अपने",
           "tess_conf": 0.877,
           "rapid_conf": 0.965,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने"
+          "tess_best_conf": 0.837
         },
         {
           "line": 2,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के",
+          "candidates": {
+            "tesseract": {
+              "text": "यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के",
+              "conf": 0.899
+            },
+            "rapidocr": {
+              "text": "ब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के",
+              "conf": 0.955
+            },
+            "tesseract_best": {
+              "text": "यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के",
+              "conf": 0.903
+            }
+          },
           "tesseract": "यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के",
           "rapidocr": "ब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के",
+          "tesseract_best": "यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के",
           "tess_conf": 0.899,
           "rapid_conf": 0.955,
-          "chosen": "rapidocr",
-          "reason": "longer similar text with comparable confidence",
-          "final": "ब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के"
+          "tess_best_conf": 0.903
         },
         {
           "line": 3,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "बदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर",
+          "candidates": {
+            "tesseract": {
+              "text": "बदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर",
+              "conf": 0.928
+            },
+            "rapidocr": {
+              "text": "बदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर",
+              "conf": 0.967
+            },
+            "tesseract_best": {
+              "text": "बदले अपने से सम्बन्ध जोड़ने देते हैं, वे घोर",
+              "conf": 0.931
+            }
+          },
           "tesseract": "बदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर",
           "rapidocr": "बदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर",
+          "tesseract_best": "बदले अपने से सम्बन्ध जोड़ने देते हैं, वे घोर",
           "tess_conf": 0.928,
           "rapid_conf": 0.967,
-          "chosen": "tesseract",
-          "reason": "comparable/higher confidence (Tesseract preferred on near tie)",
-          "final": "बदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर"
+          "tess_best_conf": 0.931
         }
-      ]
+      ],
+      "tesseract": "(-जों उपदेष्टा की जगह प्रर अपने\nयक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के\nबदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर\nअनर्थ करते हैं।",
+      "rapidocr": "९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने\nब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के\nबदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर\nअनर्थ करते हैं।",
+      "tesseract_best": "भगवत्‌-विश्ञास की जगह प्र अपने\nयक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के\nबदले अपने से सम्बन्ध जोड़ने देते हैं, वे घोर\nअनर्थ करते हैं।"
     },
     {
       "time": 156.0,
@@ -433,22 +1066,40 @@
         156.0
       ],
       "final": "१०-सिवाय परमात्मा के और\nकुछ नहीं है,\nकुछ नहीं है,\nकछ नहीं है।",
-      "tesseract": "१०-सिवाय परमात्मा के और\nकुछ नहीं है,\nकुछ नहीं है,\nकह नहीं है।",
-      "rapidocr": "१०-सिवाय परमात्मा के और\nकुछ नहीं है,\nकुछ नहीं है,\nकछ नहीं है।",
-      "method": "line-wise",
+      "method": "heuristic",
       "agreement": 0.978,
       "disagreements": [
         {
           "line": 4,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "कछ नहीं है।",
+          "candidates": {
+            "tesseract": {
+              "text": "कह नहीं है।",
+              "conf": 0.778
+            },
+            "rapidocr": {
+              "text": "कछ नहीं है।",
+              "conf": 0.993
+            },
+            "tesseract_best": {
+              "text": "करू नहीं",
+              "conf": 0.903
+            }
+          },
           "tesseract": "कह नहीं है।",
           "rapidocr": "कछ नहीं है।",
+          "tesseract_best": "करू नहीं",
           "tess_conf": 0.778,
           "rapid_conf": 0.993,
-          "chosen": "rapidocr",
-          "reason": "higher confidence (+0.22)",
-          "final": "कछ नहीं है।"
+          "tess_best_conf": 0.903
         }
-      ]
+      ],
+      "tesseract": "१०-सिवाय परमात्मा के और\nकुछ नहीं है,\nकुछ नहीं है,\nकह नहीं है।",
+      "rapidocr": "१०-सिवाय परमात्मा के और\nकुछ नहीं है,\nकुछ नहीं है,\nकछ नहीं है।",
+      "tesseract_best": "१०-सिवाय परमात्मा के और\nकुछ नहीं है,\nकुछ नहीं है,\nकरू नहीं"
     },
     {
       "time": 164.0,
@@ -456,12 +1107,41 @@
       "all_times": [
         164.0
       ],
-      "final": "११-व्यक्त जगत की विविधता के भीतर\nअव्यक्त नित्य प्रेम-तत्व के एकत्व के\nदर्शी संत ने कहा :-\n(क) \"कोई गैर नहीं है\"\n- यह धर्म का मंत्र है\n(ख) \"कोई और नहीं है\"\n- यह प्रेम का मंत्र है।",
+      "final": "११-व्यक्त जगत की विविधता के भीतर\nअव्यक्त नित्य प्रेम-तत्व के एकत्व के\nदर्शी संत ने कहा :-\n(क) \"कोई गैर नहीं है\"\n- यह धर्म का मंत्र है।\n(ख) \"कोई और नहीं है\"\n- यह प्रेम का मंत्र है।",
+      "method": "majority",
+      "agreement": 1.0,
+      "disagreements": [
+        {
+          "line": 4,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "(क) \"कोई गैर नहीं है\"",
+          "candidates": {
+            "tesseract": {
+              "text": "(क) \"कोई गैर नहीं है\"",
+              "conf": 0.926
+            },
+            "rapidocr": {
+              "text": "(क) \"कोई गैर नहीं है\"",
+              "conf": 0.899
+            },
+            "tesseract_best": {
+              "text": "\"कोई गैर नहीं है”",
+              "conf": 0.939
+            }
+          },
+          "tesseract": "(क) \"कोई गैर नहीं है\"",
+          "rapidocr": "(क) \"कोई गैर नहीं है\"",
+          "tesseract_best": "\"कोई गैर नहीं है”",
+          "tess_conf": 0.926,
+          "rapid_conf": 0.899,
+          "tess_best_conf": 0.939
+        }
+      ],
       "tesseract": "११-व्यक्त जगत की विविधता के भीतर\nअव्यक्त नित्य प्रेम-तत्व के एकत्व के\nदर्शी संत ने कहा :-\n(क) \"कोई गैर नहीं है\"\n- यह धर्म का मंत्र है\n(ख) \"कोई और नहीं है\"\n- यह प्रेम का मंत्र है।",
       "rapidocr": "११-व्यक्त जगत की विविधता के भीतर\nअव्यक्त नित्य प्रेम-तत्व के एकत्व के\nदर्शी संत ने कहा :-\n(क) \"कोई गैर नहीं है\"\n- यह धर्म का मंत्र है।\n(ख) \"कोई और नहीं है\"\n- यह प्रेम का मंत्र है।",
-      "method": "identical",
-      "agreement": 1.0,
-      "disagreements": []
+      "tesseract_best": "११-व्यक्त जगत की विविधता के भीतर\nअव्यक्त नित्य प्रेम-तत्व के एकत्व के\nदर्शी संत ने कहा :-\n\"कोई गैर नहीं है”\n- यह धर्म का मंत्र है ।\n(ख) \"कोई और नहीं है”\n- यह प्रेम का मंत्र है।"
     },
     {
       "time": 179.0,
@@ -469,83 +1149,203 @@
       "all_times": [
         179.0
       ],
-      "final": "प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं\nउनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का\nआशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण\nको सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग\nकरके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की\nकला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श\nनमन ।",
-      "tesseract": "प्रिय साधकों, इस सत्य को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं\nउनके होकर रहो, का काम करों। और यह सदगुरु का\nआशीव चन हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। वा!\nको सुनाकर, होकर नाशवान शरीर को से\nकरके उन ब्रह्म निह ने जीने की और मरकर अमर होने की\nकला हमें उन संत-शिरोमणि के घरणों में हमारा शत्‌-श",
-      "rapidocr": "प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं\nउनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का\nआशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण\nको सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग\nकरके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की\nकला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श\nनमन ।",
-      "method": "line-wise",
+      "final": "प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं\nउनके होकर रहो, उन्हीं का काम करो। और यह सद्गुरु का\nआशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण\nको सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग\nकरके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की\nकला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श\nनमन ।",
+      "method": "majority+heuristic",
       "agreement": 0.574,
       "disagreements": [
         {
           "line": 1,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं",
+          "candidates": {
+            "tesseract": {
+              "text": "प्रिय साधकों, इस सत्य को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं",
+              "conf": 0.787
+            },
+            "rapidocr": {
+              "text": "प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं",
+              "conf": 0.945
+            },
+            "tesseract_best": {
+              "text": "साधकों, इस सत्प को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं",
+              "conf": 0.836
+            }
+          },
           "tesseract": "प्रिय साधकों, इस सत्य को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं",
           "rapidocr": "प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं",
+          "tesseract_best": "साधकों, इस सत्प को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं",
           "tess_conf": 0.787,
           "rapid_conf": 0.945,
-          "chosen": "rapidocr",
-          "reason": "higher confidence (+0.16)",
-          "final": "प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं"
+          "tess_best_conf": 0.836
         },
         {
           "line": 2,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 have near-identical text, similarity >= 0.985)",
+          "final": "उनके होकर रहो, उन्हीं का काम करो। और यह सद्गुरु का",
+          "candidates": {
+            "tesseract": {
+              "text": "उनके होकर रहो, का काम करों। और यह सदगुरु का",
+              "conf": 0.917
+            },
+            "rapidocr": {
+              "text": "उनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का",
+              "conf": 0.96
+            },
+            "tesseract_best": {
+              "text": "उनके होकर रहो, उन्हीं का काम करो। और यह सद्गुरु का",
+              "conf": 0.914
+            }
+          },
           "tesseract": "उनके होकर रहो, का काम करों। और यह सदगुरु का",
           "rapidocr": "उनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का",
+          "tesseract_best": "उनके होकर रहो, उन्हीं का काम करो। और यह सद्गुरु का",
           "tess_conf": 0.917,
           "rapid_conf": 0.96,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "उनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का"
+          "tess_best_conf": 0.914
         },
         {
           "line": 3,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "आशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण",
+          "candidates": {
+            "tesseract": {
+              "text": "आशीव चन हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। वा!",
+              "conf": 0.822
+            },
+            "rapidocr": {
+              "text": "आशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण",
+              "conf": 0.96
+            },
+            "tesseract_best": {
+              "text": "हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वा!",
+              "conf": 0.87
+            }
+          },
           "tesseract": "आशीव चन हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। वा!",
           "rapidocr": "आशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण",
+          "tesseract_best": "हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वा!",
           "tess_conf": 0.822,
           "rapid_conf": 0.96,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "आशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण"
+          "tess_best_conf": 0.87
         },
         {
           "line": 4,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "को सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग",
+          "candidates": {
+            "tesseract": {
+              "text": "को सुनाकर, होकर नाशवान शरीर को से",
+              "conf": 0.905
+            },
+            "rapidocr": {
+              "text": "को सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग",
+              "conf": 0.983
+            },
+            "tesseract_best": {
+              "text": "को सुनाकर, योग-स्पित होकर नाशवान शरीर को से त्याः",
+              "conf": 0.836
+            }
+          },
           "tesseract": "को सुनाकर, होकर नाशवान शरीर को से",
           "rapidocr": "को सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग",
+          "tesseract_best": "को सुनाकर, योग-स्पित होकर नाशवान शरीर को से त्याः",
           "tess_conf": 0.905,
           "rapid_conf": 0.983,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "को सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग"
+          "tess_best_conf": 0.836
         },
         {
           "line": 5,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "करके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की",
+          "candidates": {
+            "tesseract": {
+              "text": "करके उन ब्रह्म निह ने जीने की और मरकर अमर होने की",
+              "conf": 0.88
+            },
+            "rapidocr": {
+              "text": "करके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की",
+              "conf": 0.942
+            },
+            "tesseract_best": {
+              "text": "करके उच ब्रह्म निह सन्त ने जीने की और मरकर अमर होने की",
+              "conf": 0.909
+            }
+          },
           "tesseract": "करके उन ब्रह्म निह ने जीने की और मरकर अमर होने की",
           "rapidocr": "करके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की",
+          "tesseract_best": "करके उच ब्रह्म निह सन्त ने जीने की और मरकर अमर होने की",
           "tess_conf": 0.88,
           "rapid_conf": 0.942,
-          "chosen": "rapidocr",
-          "reason": "longer similar text with comparable confidence",
-          "final": "करके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की"
+          "tess_best_conf": 0.909
         },
         {
           "line": 6,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "कला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श",
+          "candidates": {
+            "tesseract": {
+              "text": "कला हमें उन संत-शिरोमणि के घरणों में हमारा शत्‌-श",
+              "conf": 0.871
+            },
+            "rapidocr": {
+              "text": "कला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श",
+              "conf": 0.965
+            },
+            "tesseract_best": {
+              "text": "कला हमें उन संत-शिरोमणि के चरणों में हमारा",
+              "conf": 0.936
+            }
+          },
           "tesseract": "कला हमें उन संत-शिरोमणि के घरणों में हमारा शत्‌-श",
           "rapidocr": "कला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श",
+          "tesseract_best": "कला हमें उन संत-शिरोमणि के चरणों में हमारा",
           "tess_conf": 0.871,
           "rapid_conf": 0.965,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "कला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श"
+          "tess_best_conf": 0.936
         },
         {
           "line": 7,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "higher confidence (+0.34)",
+          "final": "नमन ।",
+          "candidates": {
+            "tesseract": {
+              "text": "",
+              "conf": null
+            },
+            "rapidocr": {
+              "text": "नमन ।",
+              "conf": 0.98
+            },
+            "tesseract_best": {
+              "text": "समन",
+              "conf": 0.641
+            }
+          },
           "tesseract": "",
           "rapidocr": "नमन ।",
+          "tesseract_best": "समन",
           "tess_conf": 0.0,
           "rapid_conf": 0.98,
-          "chosen": "rapidocr",
-          "reason": "only RapidOCR detected this line",
-          "final": "नमन ।"
+          "tess_best_conf": 0.641
         }
-      ]
+      ],
+      "tesseract": "प्रिय साधकों, इस सत्य को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं\nउनके होकर रहो, का काम करों। और यह सदगुरु का\nआशीव चन हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। वा!\nको सुनाकर, होकर नाशवान शरीर को से\nकरके उन ब्रह्म निह ने जीने की और मरकर अमर होने की\nकला हमें उन संत-शिरोमणि के घरणों में हमारा शत्‌-श",
+      "rapidocr": "प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं\nउनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का\nआशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण\nको सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग\nकरके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की\nकला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श\nनमन ।",
+      "tesseract_best": "साधकों, इस सत्प को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं\nउनके होकर रहो, उन्हीं का काम करो। और यह सद्गुरु का\nहैं कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वा!\nको सुनाकर, योग-स्पित होकर नाशवान शरीर को से त्याः\nकरके उच ब्रह्म निह सन्त ने जीने की और मरकर अमर होने की\nकला हमें उन संत-शिरोमणि के चरणों में हमारा\nसमन"
     },
     {
       "time": 223.0,
@@ -553,93 +1353,257 @@
       "all_times": [
         223.0
       ],
-      "final": "अब सर्व हितकारी प्रार्थना करे\nमेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,\nअहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल\nका सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा\nसागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें\nसभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।\n3 शान्तिः... शान्ति.. शान्ति\nप्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए\n\"मनवता के मल सिन्दाज\" मस्तक टेखविये",
-      "tesseract": "अब हितकारा प्राधना करे\nमेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,\nकृषा से, मानव-मात्र को विवेक का आदर तथा बल\nका सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा\n! अपनी अपार करुणा स्रे रागद्वेष का नाश कर\nजभी का जीवन से परिपूर्ण हो जाय ।\nप्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए",
-      "rapidocr": "अब सर्व हितकारी प्रार्थना करे\nमेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,\nअहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल\nका सदवपयोग करने की सामथ्य प्रदान करें, एवम् हे करूणा\nसागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें\nसभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।\n3 शान्तिः... शान्ति.. शान्ति\nप्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए\n\"मनवता के मल सिन्दाज\" मस्तक टेखविये",
-      "method": "line-wise",
+      "final": "अब सर्व हितकारी प्रार्थना करे\nमेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,\nअहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल\nका सदुपयोग करने की सामर्थ्प प्रदान करें, एवम्‌ हे करुणा\nसागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें\nसभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।\n3 शान्तिः... शान्ति.. शान्ति\nप्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए\n\"मनवता के मल सिन्दाज\" मस्तक टेखविये",
+      "method": "majority+heuristic",
       "agreement": 0.696,
       "disagreements": [
         {
           "line": 1,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "अब सर्व हितकारी प्रार्थना करे",
+          "candidates": {
+            "tesseract": {
+              "text": "अब हितकारा प्राधना करे",
+              "conf": 0.879
+            },
+            "rapidocr": {
+              "text": "अब सर्व हितकारी प्रार्थना करे",
+              "conf": 0.991
+            },
+            "tesseract_best": {
+              "text": "अब स्व प्राधना करें",
+              "conf": 0.75
+            }
+          },
           "tesseract": "अब हितकारा प्राधना करे",
           "rapidocr": "अब सर्व हितकारी प्रार्थना करे",
+          "tesseract_best": "अब स्व प्राधना करें",
           "tess_conf": 0.879,
           "rapid_conf": 0.991,
+          "tess_best_conf": 0.75
+        },
+        {
+          "line": 2,
           "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "अब सर्व हितकारी प्रार्थना करे"
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "मेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,",
+          "candidates": {
+            "tesseract": {
+              "text": "मेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,",
+              "conf": 0.782
+            },
+            "rapidocr": {
+              "text": "मेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,",
+              "conf": 0.967
+            },
+            "tesseract_best": {
+              "text": "मेरे नाथ ! आप अपनी सुधामवी, सर्व-समर्थ, पतितपावनी,",
+              "conf": 0.893
+            }
+          },
+          "tesseract": "मेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,",
+          "rapidocr": "मेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,",
+          "tesseract_best": "मेरे नाथ ! आप अपनी सुधामवी, सर्व-समर्थ, पतितपावनी,",
+          "tess_conf": 0.782,
+          "rapid_conf": 0.967,
+          "tess_best_conf": 0.893
         },
         {
           "line": 3,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "अहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल",
+          "candidates": {
+            "tesseract": {
+              "text": "कृषा से, मानव-मात्र को विवेक का आदर तथा बल",
+              "conf": 0.915
+            },
+            "rapidocr": {
+              "text": "अहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल",
+              "conf": 0.98
+            },
+            "tesseract_best": {
+              "text": "कपा कृषा से, मानव-मात्र को विवेक का आदर तथा बस",
+              "conf": 0.822
+            }
+          },
           "tesseract": "कृषा से, मानव-मात्र को विवेक का आदर तथा बल",
           "rapidocr": "अहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल",
+          "tesseract_best": "कपा कृषा से, मानव-मात्र को विवेक का आदर तथा बस",
           "tess_conf": 0.915,
           "rapid_conf": 0.98,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "अहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल"
+          "tess_best_conf": 0.822
         },
         {
           "line": 4,
+          "chosen": "tesseract_best",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "का सदुपयोग करने की सामर्थ्प प्रदान करें, एवम्‌ हे करुणा",
+          "candidates": {
+            "tesseract": {
+              "text": "का सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा",
+              "conf": 0.919
+            },
+            "rapidocr": {
+              "text": "का सदवपयोग करने की सामथ्य प्रदान करें, एवम् हे करूणा",
+              "conf": 0.945
+            },
+            "tesseract_best": {
+              "text": "का सदुपयोग करने की सामर्थ्प प्रदान करें, एवम्‌ हे करुणा",
+              "conf": 0.914
+            }
+          },
           "tesseract": "का सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा",
           "rapidocr": "का सदवपयोग करने की सामथ्य प्रदान करें, एवम् हे करूणा",
+          "tesseract_best": "का सदुपयोग करने की सामर्थ्प प्रदान करें, एवम्‌ हे करुणा",
           "tess_conf": 0.919,
           "rapid_conf": 0.945,
-          "chosen": "tesseract",
-          "reason": "longer similar text with comparable confidence",
-          "final": "का सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा"
+          "tess_best_conf": 0.914
         },
         {
           "line": 5,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "सागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें",
+          "candidates": {
+            "tesseract": {
+              "text": "! अपनी अपार करुणा स्रे रागद्वेष का नाश कर",
+              "conf": 0.879
+            },
+            "rapidocr": {
+              "text": "सागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें",
+              "conf": 0.944
+            },
+            "tesseract_best": {
+              "text": "प्ागर ! अपनी अपार करुणा से ही का नाश करें",
+              "conf": 0.883
+            }
+          },
           "tesseract": "! अपनी अपार करुणा स्रे रागद्वेष का नाश कर",
           "rapidocr": "सागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें",
+          "tesseract_best": "प्ागर ! अपनी अपार करुणा से ही का नाश करें",
           "tess_conf": 0.879,
           "rapid_conf": 0.944,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "सागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें"
+          "tess_best_conf": 0.883
         },
         {
           "line": 6,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।",
+          "candidates": {
+            "tesseract": {
+              "text": "जभी का जीवन से परिपूर्ण हो जाय ।",
+              "conf": 0.89
+            },
+            "rapidocr": {
+              "text": "सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।",
+              "conf": 0.947
+            },
+            "tesseract_best": {
+              "text": "सभी का जीवन सेवा-स्याग-प्रेंस से परिपूर्ण हो जाय ।",
+              "conf": 0.895
+            }
+          },
           "tesseract": "जभी का जीवन से परिपूर्ण हो जाय ।",
           "rapidocr": "सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।",
+          "tesseract_best": "सभी का जीवन सेवा-स्याग-प्रेंस से परिपूर्ण हो जाय ।",
           "tess_conf": 0.89,
           "rapid_conf": 0.947,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।"
+          "tess_best_conf": 0.895
         },
         {
           "line": 7,
+          "chosen": "rapidocr",
+          "decision": "single",
+          "reason": "only RapidOCR detected this line",
+          "final": "3 शान्तिः... शान्ति.. शान्ति",
+          "candidates": {
+            "tesseract": {
+              "text": "",
+              "conf": null
+            },
+            "rapidocr": {
+              "text": "3 शान्तिः... शान्ति.. शान्ति",
+              "conf": 0.79
+            },
+            "tesseract_best": {
+              "text": "",
+              "conf": null
+            }
+          },
           "tesseract": "",
           "rapidocr": "3 शान्तिः... शान्ति.. शान्ति",
+          "tesseract_best": "",
           "tess_conf": 0.0,
           "rapid_conf": 0.79,
-          "chosen": "rapidocr",
-          "reason": "only RapidOCR detected this line",
-          "final": "3 शान्तिः... शान्ति.. शान्ति"
+          "tess_best_conf": 0.0
         },
         {
           "line": 8,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 have near-identical text, similarity >= 0.985)",
+          "final": "प्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए",
+          "candidates": {
+            "tesseract": {
+              "text": "प्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए",
+              "conf": 0.882
+            },
+            "rapidocr": {
+              "text": "प्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए",
+              "conf": 0.967
+            },
+            "tesseract_best": {
+              "text": "\" प्रार्थना के एक एुक शब्द की चिलक्षणता जानने के लिए",
+              "conf": 0.849
+            }
+          },
           "tesseract": "प्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए",
           "rapidocr": "प्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए",
+          "tesseract_best": "\" प्रार्थना के एक एुक शब्द की चिलक्षणता जानने के लिए",
           "tess_conf": 0.882,
           "rapid_conf": 0.967,
-          "chosen": "tesseract",
-          "reason": "comparable/higher confidence (Tesseract preferred on near tie)",
-          "final": "प्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए"
+          "tess_best_conf": 0.849
         },
         {
           "line": 9,
+          "chosen": "rapidocr",
+          "decision": "single",
+          "reason": "only RapidOCR detected this line",
+          "final": "\"मनवता के मल सिन्दाज\" मस्तक टेखविये",
+          "candidates": {
+            "tesseract": {
+              "text": "",
+              "conf": null
+            },
+            "rapidocr": {
+              "text": "\"मनवता के मल सिन्दाज\" मस्तक टेखविये",
+              "conf": 0.867
+            },
+            "tesseract_best": {
+              "text": "",
+              "conf": null
+            }
+          },
           "tesseract": "",
           "rapidocr": "\"मनवता के मल सिन्दाज\" मस्तक टेखविये",
+          "tesseract_best": "",
           "tess_conf": 0.0,
           "rapid_conf": 0.867,
-          "chosen": "rapidocr",
-          "reason": "only RapidOCR detected this line",
-          "final": "\"मनवता के मल सिन्दाज\" मस्तक टेखविये"
+          "tess_best_conf": 0.0
         }
-      ]
+      ],
+      "tesseract": "अब हितकारा प्राधना करे\nमेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,\nकृषा से, मानव-मात्र को विवेक का आदर तथा बल\nका सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा\n! अपनी अपार करुणा स्रे रागद्वेष का नाश कर\nजभी का जीवन से परिपूर्ण हो जाय ।\nप्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए",
+      "rapidocr": "अब सर्व हितकारी प्रार्थना करे\nमेरे नाथ! आप अपनी सुधामयी, सर्व-समर्थ, पतितपावनी,\nअहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल\nका सदवपयोग करने की सामथ्य प्रदान करें, एवम् हे करूणा\nसागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें\nसभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।\n3 शान्तिः... शान्ति.. शान्ति\nप्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए\n\"मनवता के मल सिन्दाज\" मस्तक टेखविये",
+      "tesseract_best": "अब स्व प्राधना करें\nमेरे नाथ ! आप अपनी सुधामवी, सर्व-समर्थ, पतितपावनी,\nकपा कृषा से, मानव-मात्र को विवेक का आदर तथा बस\nका सदुपयोग करने की सामर्थ्प प्रदान करें, एवम्‌ हे करुणा\nप्ागर ! अपनी अपार करुणा से ही का नाश करें\nसभी का जीवन सेवा-स्याग-प्रेंस से परिपूर्ण हो जाय ।\n\" प्रार्थना के एक एुक शब्द की चिलक्षणता जानने के लिए"
     },
     {
       "time": 269.0,
@@ -648,32 +1612,94 @@
         269.0
       ],
       "final": "मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nमहाप्रयाण संदेश",
-      "tesseract": "मानव सेवा संघ के प्रवर्त्तक सन्त पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nसंटेश",
-      "rapidocr": "मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nमहाप्रयाण संदेश",
-      "method": "line-wise",
+      "method": "majority+heuristic",
       "agreement": 0.871,
       "disagreements": [
         {
           "line": 1,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद",
+          "candidates": {
+            "tesseract": {
+              "text": "मानव सेवा संघ के प्रवर्त्तक सन्त पूज्यपाद",
+              "conf": 0.902
+            },
+            "rapidocr": {
+              "text": "मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद",
+              "conf": 0.967
+            },
+            "tesseract_best": {
+              "text": "मानव सेवा संघ के प्रवर्त्तक सन्त ब्रह्मलीन पूज्यपाद",
+              "conf": 0.884
+            }
+          },
           "tesseract": "मानव सेवा संघ के प्रवर्त्तक सन्त पूज्यपाद",
           "rapidocr": "मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद",
+          "tesseract_best": "मानव सेवा संघ के प्रवर्त्तक सन्त ब्रह्मलीन पूज्यपाद",
           "tess_conf": 0.902,
           "rapid_conf": 0.967,
+          "tess_best_conf": 0.884
+        },
+        {
+          "line": 3,
           "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद"
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "महाराज का प्रवचन",
+          "candidates": {
+            "tesseract": {
+              "text": "महाराज का प्रवचन",
+              "conf": 0.957
+            },
+            "rapidocr": {
+              "text": "महाराज का प्रवचन",
+              "conf": 0.961
+            },
+            "tesseract_best": {
+              "text": "महाराज प्रवचन",
+              "conf": 0.941
+            }
+          },
+          "tesseract": "महाराज का प्रवचन",
+          "rapidocr": "महाराज का प्रवचन",
+          "tesseract_best": "महाराज प्रवचन",
+          "tess_conf": 0.957,
+          "rapid_conf": 0.961,
+          "tess_best_conf": 0.941
         },
         {
           "line": 4,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "heuristic pairwise wins: 2/2 pair comparisons",
+          "final": "महाप्रयाण संदेश",
+          "candidates": {
+            "tesseract": {
+              "text": "संटेश",
+              "conf": 0.885
+            },
+            "rapidocr": {
+              "text": "महाप्रयाण संदेश",
+              "conf": 0.959
+            },
+            "tesseract_best": {
+              "text": "न प्रह्माप्रयाण संदेश",
+              "conf": 0.589
+            }
+          },
           "tesseract": "संटेश",
           "rapidocr": "महाप्रयाण संदेश",
+          "tesseract_best": "न प्रह्माप्रयाण संदेश",
           "tess_conf": 0.885,
           "rapid_conf": 0.959,
-          "chosen": "rapidocr",
-          "reason": "much longer text with comparable confidence",
-          "final": "महाप्रयाण संदेश"
+          "tess_best_conf": 0.589
         }
-      ]
+      ],
+      "tesseract": "मानव सेवा संघ के प्रवर्त्तक सन्त पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nसंटेश",
+      "rapidocr": "मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज का प्रवचन\nमहाप्रयाण संदेश",
+      "tesseract_best": "मानव सेवा संघ के प्रवर्त्तक सन्त ब्रह्मलीन पूज्यपाद\nस्वामी श्री शरणानन्द जी\nमहाराज प्रवचन\nन प्रह्माप्रयाण संदेश"
     }
   ]
 }
