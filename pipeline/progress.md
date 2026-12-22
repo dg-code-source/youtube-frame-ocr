@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-22T19:11:33Z
+- Last updated: 2026-12-22T19:35:04Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 1 |
-| Pending (eligible) | 85 |
+| Done | 2 |
+| Pending (eligible) | 84 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -109,4 +109,4 @@
 | pending | 2018-12-04 | 28:13 | [EnRusS1VYGA](https://www.youtube.com/watch?v=EnRusS1VYGA) | हरि: आश्रय और विश्राम 2(ब) Swami Sharnanandji ka pravachan 2B | queued |
 | pending | 2018-12-02 | 28:49 | [s1ugw_rDs1w](https://www.youtube.com/watch?v=s1ugw_rDs1w) | Introduction to Swami Sharnanand Ji Maharaj by Devaki Maa | queued |
 | pending | 2018-12-02 | 26:55 | [fhRDgjQAsvw](https://www.youtube.com/watch?v=fhRDgjQAsvw) | राग-रहित होना-अचाह होना - 1B Swami Sharnanand Ji Maharaj ji ka pravachan | queued |
-| pending | 2018-12-02 | 29:08 | [Y7Yz2C3i3CM](https://www.youtube.com/watch?v=Y7Yz2C3i3CM) | सेवासे अचाह-अप्रयत्न की सामर्थ्य  2(अ) Swami Sharnanand ji ka pravachan | queued |
+| done | 2018-12-02 | 29:08 | [Y7Yz2C3i3CM](https://www.youtube.com/watch?v=Y7Yz2C3i3CM) | सेवासे अचाह-अप्रयत्न की सामर्थ्य  2(अ) Swami Sharnanand ji ka pravachan | 59 slides, processed 2026-12-22T19:35:04Z |

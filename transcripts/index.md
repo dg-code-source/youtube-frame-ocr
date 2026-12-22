@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-22T19:11:33Z
+- Updated: 2026-12-22T19:35:04Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -94,4 +94,4 @@
 | pending | 2018-12-04 | 28:13 | [EnRusS1VYGA](https://www.youtube.com/watch?v=EnRusS1VYGA) | हरि: आश्रय और विश्राम 2(ब) Swami Sharnanandji ka pravachan 2B | - |
 | pending | 2018-12-02 | 28:49 | [s1ugw_rDs1w](https://www.youtube.com/watch?v=s1ugw_rDs1w) | Introduction to Swami Sharnanand Ji Maharaj by Devaki Maa | - |
 | pending | 2018-12-02 | 26:55 | [fhRDgjQAsvw](https://www.youtube.com/watch?v=fhRDgjQAsvw) | राग-रहित होना-अचाह होना - 1B Swami Sharnanand Ji Maharaj ji ka pravachan | - |
-| pending | 2018-12-02 | 29:08 | [Y7Yz2C3i3CM](https://www.youtube.com/watch?v=Y7Yz2C3i3CM) | सेवासे अचाह-अप्रयत्न की सामर्थ्य  2(अ) Swami Sharnanand ji ka pravachan | - |
+| done | 2018-12-02 | 29:08 | [Y7Yz2C3i3CM](https://www.youtube.com/watch?v=Y7Yz2C3i3CM) | सेवासे अचाह-अप्रयत्न की सामर्थ्य  2(अ) Swami Sharnanand ji ka pravachan | [txt](Y7Yz2C3i3CM/transcript.txt) |
