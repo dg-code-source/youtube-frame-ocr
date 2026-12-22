@@ -397,6 +397,8 @@ def build_ocr_command(video_id, outdir, config, args):
         "--lang", str(ocr_cfg.get("lang", "hin")),
         "--text-color", str(ocr_cfg.get("text_color", "auto")),
         "--min-conf", str(ocr_cfg.get("min_conf", 45)),
+        "--second-engine", str(ocr_cfg.get("second_engine", "rapidocr")),
+        "--min-conf-rapid", str(ocr_cfg.get("min_conf_rapid", 0.45)),
         "--scale", str(ocr_cfg.get("scale", 2)),
         "--interval", str(ocr_cfg.get("interval", 1.0)),
         "--change-threshold", str(ocr_cfg.get("change_threshold", 0.01)),

@@ -11,15 +11,19 @@ Typical use case: discourse/lecture/pravachan videos where the speaker's text is
 - Automatic slide/frame change detection (pixel diff sampling)
 - Configurable crop region (pixels or percentages)
 - Text colour masking:
-  - `auto` — detects text as pixels far from the background median colour
+  - `auto` — detects coloured text on dark backgrounds, or dark neutral text on light backgrounds
   - `none` — grayscale/autocontrast fallback
   - explicit colours: `yellow`, `white`, `red`, `green`, `blue`, `orange`, `cyan`, `magenta`, or `#rrggbb`
 - Tesseract OCR with confidence filtering and line cleanup
+- Second offline OCR engine: RapidOCR (PP-OCRv6 detection + Devanagari PP-OCRv5 recognition) on the full frame
+- Automatic line-level adjudication when the engines disagree (with per-slide audit data)
 - Duplicate/consecutive slide merging and repeated title-card removal
 - Outputs:
   - `transcript.txt` — single merged document
   - `transcript_timestamped.txt` — slides with `[MM:SS]` timestamps
   - `slides.json` — per-slide metadata and text
+  - `ocr_comparison.json` — per-slide Tesseract/RapidOCR texts, confidences, choices and reasons
+  - `disagreement_report.txt` — human-readable list of lines where the engines differed
   - `slides/` — extracted key frames
 
 ## Requirements
@@ -30,7 +34,8 @@ System tools:
 - `tesseract` + the language data you need (e.g. `tesseract-ocr-hin` for Hindi)
 - `yt-dlp` (only for YouTube URLs)
 
-Python packages: `numpy`, `Pillow`.
+Python packages: `numpy`, `Pillow`, and for the default second OCR engine:
+`rapidocr` and `onnxruntime` (RapidOCR downloads its ONNX models on first use).
 
 ### Install (Ubuntu/Debian)
 
@@ -93,6 +98,8 @@ Run `python3 yt_frame_ocr.py --help` for all options.
 | `--change-threshold` | `0.01` | Fraction of changed pixels needed to treat a frame as a new slide |
 | `--dedupe-threshold` | `0.9` | Similarity above which consecutive OCR results are merged |
 | `--min-conf` | `45` | Minimum Tesseract word confidence (0–100) |
+| `--second-engine` | `rapidocr` | Second OCR engine (`rapidocr` or `none`); RapidOCR is used for Hindi (`hin`) |
+| `--min-conf-rapid` | `0.45` | Minimum RapidOCR line confidence (0–1) |
 | `--min-letter-ratio` | `0.6` | Drop lines with fewer letters/marks relative to other characters |
 | `--max-height` | `720` | Max download height for YouTube |
 | `--format` | auto | Custom `yt-dlp` format selector |
@@ -106,9 +113,11 @@ Run `python3 yt_frame_ocr.py --help` for all options.
 2. Samples frames every `--interval` seconds, cropped to `--crop`, and selects frames whose pixels changed enough (`--change-threshold`) to indicate new text.
 3. Extracts those frames at full resolution.
 4. Builds a black-text-on-white image using the selected colour mask (`--text-color`), removes a small border margin, and upscales.
-5. Runs Tesseract (`--lang`, `--psm`) and keeps only words above `--min-conf` confidence.
-6. Cleans OCR lines and merges consecutive near-identical slides (`--dedupe-threshold`).
-7. Writes merged and timestamped transcripts.
+5. Runs Tesseract (`--lang`, `--psm`) on the mask and keeps only words above `--min-conf` confidence.
+6. Runs RapidOCR (detection + Devanagari recognition) on the original extracted frame, groups boxes into lines, and keeps lines above `--min-conf-rapid`.
+7. Aligns lines from both engines by vertical position, adjudicates differences (completeness, confidence, containment), and records every decision.
+8. Cleans OCR lines and merges consecutive near-identical slides (`--dedupe-threshold`).
+9. Writes merged/timestamped transcripts plus `ocr_comparison.json` and `disagreement_report.txt`.
 
 ## Tips
 
@@ -160,6 +169,8 @@ Outputs go to `pipeline/config.json` -> `output_dir` (default
 - `<video_id>/transcript.txt`
 - `<video_id>/transcript_timestamped.txt`
 - `<video_id>/slides.json`
+- `<video_id>/ocr_comparison.json`
+- `<video_id>/disagreement_report.txt`
 - `<video_id>/slides/`
 - `master_transcripts.txt` — combined document of all completed videos
 

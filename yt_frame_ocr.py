@@ -2,8 +2,9 @@
 """Extract text from video frames with OCR.
 
 Works with a YouTube URL (via yt-dlp) or a local video file. The script samples
-frames, detects text changes, masks text colours, runs Tesseract OCR, removes
-duplicate slides and writes timestamped and merged transcripts.
+frames, detects text changes, masks text colours, runs Tesseract and RapidOCR,
+adjudicates disagreements, removes duplicate slides and writes timestamped and
+merged transcripts plus comparison and disagreement reports.
 """
 
 import argparse
@@ -259,8 +260,14 @@ def make_ocr_image(frame_path, out_png, args, color_mode, colors):
         a = np.asarray(im).astype(np.int32)
         if color_mode == "auto":
             bg = np.median(a.reshape(-1, 3), axis=0)
-            dist = np.sqrt(((a - bg) ** 2).sum(axis=-1))
-            mask = dist > args.bg_distance
+            luma_bg = 0.299 * bg[0] + 0.587 * bg[1] + 0.114 * bg[2]
+            if luma_bg > 140:
+                luma = 0.299 * a[..., 0] + 0.587 * a[..., 1] + 0.114 * a[..., 2]
+                sat = a.max(axis=-1) - a.min(axis=-1)
+                mask = (luma < 100) & (sat < 70)
+            else:
+                dist = np.sqrt(((a - bg) ** 2).sum(axis=-1))
+                mask = dist > args.bg_distance
         else:
             mask = np.zeros(a.shape[:2], dtype=bool)
             for rgb in colors:
@@ -280,7 +287,7 @@ def make_ocr_image(frame_path, out_png, args, color_mode, colors):
     img.save(out_png)
 
 
-def ocr_image(img_path, lang, psm, extra, min_conf):
+def tesseract_lines(img_path, lang, psm, extra, min_conf, scale=1):
     cmd = ["tesseract", str(img_path), "-", "-l", lang, "--psm", str(psm)]
     cmd += list(extra) + ["tsv"]
     proc = subprocess.run(cmd, capture_output=True, text=True)
@@ -298,18 +305,30 @@ def ocr_image(img_path, lang, psm, extra, min_conf):
             continue
         try:
             conf = float(cols[10])
+            top = float(cols[7])
+            height = float(cols[9])
         except ValueError:
             conf = -1.0
+            top = 0.0
+            height = 1.0
         if key not in lines:
             lines[key] = []
             order.append(key)
         if conf >= min_conf:
-            lines[key].append(word)
+            lines[key].append((word, conf, top, height))
     out = []
     for key in order:
         if lines[key]:
-            out.append(" ".join(lines[key]))
-    return "\n".join(out)
+            words = [w for w, _, _, _ in lines[key]]
+            conf = sum(c for _, c, _, _ in lines[key]) / len(lines[key]) / 100.0
+            top = sum(t for _, _, t, _ in lines[key]) / len(lines[key])
+            height = sum(h for _, _, _, h in lines[key]) / len(lines[key])
+            out.append({
+                "text": " ".join(words), "conf": max(0.0, min(1.0, conf)),
+                "cy": (top + height / 2.0) / max(1, scale),
+                "height": max(1.0, height / max(1, scale)),
+            })
+    return out
 
 
 def is_text_char(c):
@@ -317,25 +336,267 @@ def is_text_char(c):
     return cat.startswith("L") or cat.startswith("M")
 
 
+def clean_line(raw, min_letter_ratio):
+    ln = raw.strip().strip("|").strip()
+    if not ln or ln in ("-", "।", "॥"):
+        return None
+    ln = re.sub(r"\s+", " ", SUSPICIOUS.sub(" ", ln)).strip()
+    if not ln or ln in ("-", "।", "॥"):
+        return None
+    if ".." in ln and len(ln) < 15:
+        return None
+    chars = [c for c in ln if not c.isspace()]
+    text_chars = [c for c in chars if is_text_char(c)]
+    if len(text_chars) < 2:
+        return None
+    if len(text_chars) / len(chars) < min_letter_ratio:
+        return None
+    if ln.endswith("॥") and len(text_chars) < 10:
+        return None
+    return ln
+
+
+def clean_lines(lines, min_letter_ratio):
+    out = []
+    for i, item in enumerate(lines):
+        cleaned = clean_line(item["text"], min_letter_ratio)
+        if cleaned:
+            entry = {"text": cleaned, "conf": item["conf"]}
+            entry["cy"] = item.get("cy", float(i))
+            entry["height"] = item.get("height", 1.0)
+            out.append(entry)
+    return out
+
+
 def clean_text(text, min_letter_ratio):
     out = []
     for raw in text.splitlines():
-        ln = raw.strip().strip("|").strip()
-        if not ln or ln in ("-", "।", "॥"):
-            continue
-        if SUSPICIOUS.search(ln) or ".." in ln and len(ln) < 15:
-            continue
-        chars = [c for c in ln if not c.isspace()]
-        text_chars = [c for c in chars if is_text_char(c)]
-        if not text_chars:
-            continue
-        if len(text_chars) / len(chars) < min_letter_ratio:
-            continue
-        if ln.endswith("॥") and len(text_chars) < 10:
-            continue
-        ln = re.sub(r"\s+", " ", ln)
-        out.append(ln)
+        ln = clean_line(raw, min_letter_ratio)
+        if ln:
+            out.append(ln)
     return "\n".join(out)
+
+
+_RAPID_ENGINE = None
+
+
+def get_rapid_engine():
+    global _RAPID_ENGINE
+    if _RAPID_ENGINE is not None:
+        return _RAPID_ENGINE
+    try:
+        from rapidocr import EngineType, ModelType, OCRVersion, RapidOCR
+        import logging
+        logging.getLogger("RapidOCR").setLevel(logging.ERROR)
+    except ImportError as exc:
+        raise SystemExit(
+            "Missing second OCR engine dependency: %s\nInstall with: pip install -r requirements.txt"
+            % exc.name)
+    _RAPID_ENGINE = RapidOCR(params={
+        "Global.use_cls": False,
+        "Det.engine_type": EngineType.ONNXRUNTIME,
+        "Det.model_type": ModelType.SMALL,
+        "Det.ocr_version": OCRVersion.PPOCRV6,
+        "Rec.engine_type": EngineType.ONNXRUNTIME,
+        "Rec.lang_type": "devanagari",
+        "Rec.model_type": ModelType.MOBILE,
+        "Rec.ocr_version": OCRVersion.PPOCRV5,
+    })
+    return _RAPID_ENGINE
+
+
+def rapid_lines(frame_path, engine, min_conf, min_letter_ratio):
+    res = engine(str(frame_path))
+    txts = getattr(res, "txts", None) if res is not None else None
+    if not txts:
+        return []
+    scores = getattr(res, "scores", None) or [0.0] * len(txts)
+    boxes = getattr(res, "boxes", None)
+    items = []
+    for i, text in enumerate(txts):
+        text = (text or "").strip()
+        if not text:
+            continue
+        try:
+            score = float(scores[i])
+        except (IndexError, TypeError, ValueError):
+            score = 0.0
+        if boxes is not None and len(boxes) == len(txts):
+            box = np.asarray(boxes[i], dtype=float)
+            xs = box[:, 0]
+            ys = box[:, 1]
+            x0 = float(xs.min())
+            cy = float((ys.min() + ys.max()) / 2.0)
+            height = float(max(1.0, ys.max() - ys.min()))
+        else:
+            x0 = float(i)
+            cy = 0.0
+            height = 1.0
+        items.append({"text": text, "conf": score, "x0": x0, "cy": cy, "height": height})
+    if not items:
+        return []
+    items.sort(key=lambda it: it["cy"])
+    rows = []
+    for item in items:
+        placed = None
+        for row in rows:
+            tol = max(6.0, 0.5 * min(item["height"], row["height"]))
+            if abs(item["cy"] - row["cy"]) <= tol:
+                placed = row
+                break
+        if placed is None:
+            rows.append({"cy": item["cy"], "height": item["height"], "items": [item]})
+        else:
+            placed["items"].append(item)
+            n = len(placed["items"])
+            placed["cy"] = (placed["cy"] * (n - 1) + item["cy"]) / n
+            placed["height"] = (placed["height"] * (n - 1) + item["height"]) / n
+    out = []
+    for row in sorted(rows, key=lambda r: r["cy"]):
+        ordered = sorted(row["items"], key=lambda it: it["x0"])
+        text = " ".join(it["text"] for it in ordered)
+        cleaned = clean_line(text, min_letter_ratio)
+        if not cleaned:
+            continue
+        conf = sum(it["conf"] for it in ordered) / len(ordered)
+        conf = max(0.0, min(1.0, conf))
+        if conf >= min_conf:
+            out.append({"text": cleaned, "conf": conf, "cy": row["cy"], "height": row["height"]})
+    return out
+
+
+def avg_conf(lines):
+    if not lines:
+        return 0.0
+    return sum(line["conf"] for line in lines) / len(lines)
+
+
+def judge_pair(t, r):
+    nt = norm_text(t["text"])
+    nr = norm_text(r["text"])
+    if not nt:
+        return "rapidocr", "Tesseract line has no text characters"
+    if not nr:
+        return "tesseract", "RapidOCR line has no text characters"
+    if nt == nr:
+        return "tesseract", "same characters (punctuation/spacing only differs)"
+    if nr in nt and len(nt) > len(nr):
+        return "tesseract", "contains the RapidOCR result (more complete)"
+    if nt in nr and len(nr) > len(nt):
+        return "rapidocr", "contains the Tesseract result (more complete)"
+    lt, lr = len(nt), len(nr)
+    tc, rc = t["conf"], r["conf"]
+    ratio = SequenceMatcher(None, nt, nr).ratio()
+    if lt >= lr + 4 and tc >= rc - 0.15:
+        return "tesseract", "much longer text with comparable confidence"
+    if lr >= lt + 4 and rc >= tc - 0.15:
+        return "rapidocr", "much longer text with comparable confidence"
+    if lt >= lr + 2 and ratio >= 0.7 and tc >= rc - 0.15:
+        return "tesseract", "longer similar text with comparable confidence"
+    if lr >= lt + 2 and ratio >= 0.7 and rc >= tc - 0.15:
+        return "rapidocr", "longer similar text with comparable confidence"
+    if rc - tc > 0.10:
+        return "rapidocr", "higher confidence (+%.2f)" % (rc - tc)
+    return "tesseract", "comparable/higher confidence (Tesseract preferred on near tie)"
+
+
+def adjudicate(t_lines, r_lines):
+    t_all = "\n".join(line["text"] for line in t_lines)
+    r_all = "\n".join(line["text"] for line in r_lines)
+    if not t_lines and not r_lines:
+        return "", {
+            "method": "empty", "agreement": 1.0,
+            "tesseract": "", "rapidocr": "", "final": "", "disagreements": [],
+        }
+    if not r_lines:
+        return t_all, {
+            "method": "tesseract-only", "agreement": 1.0,
+            "tesseract": t_all, "rapidocr": "", "final": t_all,
+            "disagreements": [{
+                "line": None, "tesseract": t_all, "rapidocr": "",
+                "tess_conf": round(avg_conf(t_lines), 3), "rapid_conf": 0.0,
+                "chosen": "tesseract", "reason": "RapidOCR returned no text",
+                "final": t_all,
+            }],
+        }
+    if not t_lines:
+        return r_all, {
+            "method": "rapidocr-only", "agreement": 0.0,
+            "tesseract": "", "rapidocr": r_all, "final": r_all,
+            "disagreements": [{
+                "line": None, "tesseract": "", "rapidocr": r_all,
+                "tess_conf": 0.0, "rapid_conf": round(avg_conf(r_lines), 3),
+                "chosen": "rapidocr", "reason": "Tesseract returned no text",
+                "final": r_all,
+            }],
+        }
+    entries = []
+    for line in t_lines:
+        entries.append({"cy": line.get("cy", 0.0), "height": line.get("height", 1.0),
+                        "source": "tesseract", "line": line})
+    for line in r_lines:
+        entries.append({"cy": line.get("cy", 0.0), "height": line.get("height", 1.0),
+                        "source": "rapidocr", "line": line})
+    entries.sort(key=lambda e: e["cy"])
+    clusters = []
+    for e in entries:
+        if clusters:
+            c = clusters[-1]
+            tol = max(6.0, 0.6 * min(e["height"], c["height"]))
+            same_source = any(x["source"] == e["source"] for x in c["entries"])
+            if abs(e["cy"] - c["cy"]) <= tol and not same_source:
+                c["entries"].append(e)
+                c["cy"] = sum(x["cy"] for x in c["entries"]) / len(c["entries"])
+                c["height"] = sum(x["height"] for x in c["entries"]) / len(c["entries"])
+                continue
+        clusters.append({"cy": e["cy"], "height": e["height"], "entries": [e]})
+    final_lines = []
+    disagreements = []
+    for cnum, c in enumerate(clusters, 1):
+        ts = [x["line"] for x in c["entries"] if x["source"] == "tesseract"]
+        rs = [x["line"] for x in c["entries"] if x["source"] == "rapidocr"]
+        if ts and rs:
+            t, r = ts[0], rs[0]
+            if norm_text(t["text"]) == norm_text(r["text"]):
+                final_lines.append(t["text"])
+                continue
+            choice, reason = judge_pair(t, r)
+            chosen_text = t["text"] if choice == "tesseract" else r["text"]
+            final_lines.append(chosen_text)
+            disagreements.append({
+                "line": cnum, "tesseract": t["text"], "rapidocr": r["text"],
+                "tess_conf": round(t["conf"], 3), "rapid_conf": round(r["conf"], 3),
+                "chosen": choice, "reason": reason, "final": chosen_text,
+            })
+        elif ts:
+            t = ts[0]
+            nt = norm_text(t["text"])
+            if t["conf"] < 0.65 or (len(nt) < 4 and t["conf"] < 0.9):
+                continue
+            final_lines.append(t["text"])
+            disagreements.append({
+                "line": cnum, "tesseract": t["text"], "rapidocr": "",
+                "tess_conf": round(t["conf"], 3), "rapid_conf": 0.0,
+                "chosen": "tesseract", "reason": "only Tesseract detected this line",
+                "final": t["text"],
+            })
+        elif rs:
+            r = rs[0]
+            final_lines.append(r["text"])
+            disagreements.append({
+                "line": cnum, "tesseract": "", "rapidocr": r["text"],
+                "tess_conf": 0.0, "rapid_conf": round(r["conf"], 3),
+                "chosen": "rapidocr", "reason": "only RapidOCR detected this line",
+                "final": r["text"],
+            })
+    final = "\n".join(final_lines)
+    return final, {
+        "method": "line-wise" if disagreements else "identical",
+        "agreement": round(SequenceMatcher(
+            None, norm_text(t_all), norm_text(r_all)).ratio(), 3),
+        "tesseract": t_all, "rapidocr": r_all, "final": final,
+        "disagreements": disagreements,
+    }
 
 
 def norm_text(text):
@@ -344,7 +605,10 @@ def norm_text(text):
 
 def group_slides(results, threshold):
     groups = []
-    for t, text in results:
+    for item in results:
+        t = item["time"]
+        text = item["text"]
+        comp = item.get("comp")
         if not text:
             continue
         n = norm_text(text)
@@ -357,8 +621,9 @@ def group_slides(results, threshold):
                 g["times"].append(t)
                 if len(n) > len(norm_text(g["text"])):
                     g["text"] = text
+                    g["comp"] = comp
                 continue
-        groups.append({"times": [t], "text": text})
+        groups.append({"times": [t], "text": text, "comp": comp})
     return groups
 
 
@@ -368,9 +633,11 @@ def fmt_time(seconds):
 
 
 def write_outputs(outdir, source, args, groups):
+    engine_label = "tesseract + rapidocr" if args.second_engine == "rapidocr" else "tesseract"
     timestamped = [
         "Video: %s" % source,
         "OCR language: %s" % args.lang,
+        "OCR engines: %s" % engine_label,
         "OCR extracted from video frames (%d unique slides)" % len(groups),
         "=" * 60,
     ]
@@ -392,6 +659,7 @@ def write_outputs(outdir, source, args, groups):
     merged = [
         "Video: %s" % source,
         "OCR language: %s" % args.lang,
+        "OCR engines: %s" % engine_label,
         "Text extracted from video frames",
         "=" * 60,
         "",
@@ -401,19 +669,66 @@ def write_outputs(outdir, source, args, groups):
     (outdir / "transcript.txt").write_text(
         "\n".join(merged).rstrip() + "\n", encoding="utf-8")
 
-    slides = [
-        {"time": g["times"][0], "timestamp": fmt_time(g["times"][0]),
-         "all_times": g["times"], "text": g["text"]}
-        for g in groups
-    ]
+    slides = []
+    comparison_slides = []
+    for g in groups:
+        comp = g.get("comp") or {}
+        slides.append({
+            "time": g["times"][0], "timestamp": fmt_time(g["times"][0]),
+            "all_times": g["times"], "text": g["text"],
+        })
+        comparison_slides.append({
+            "time": g["times"][0], "timestamp": fmt_time(g["times"][0]),
+            "all_times": g["times"], "final": g["text"],
+            "tesseract": comp.get("tesseract", ""),
+            "rapidocr": comp.get("rapidocr", ""),
+            "method": comp.get("method", ""),
+            "agreement": comp.get("agreement"),
+            "disagreements": comp.get("disagreements", []),
+        })
     (outdir / "slides.json").write_text(
         json.dumps({"source": source, "language": args.lang, "slides": slides},
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (outdir / "ocr_comparison.json").write_text(
+        json.dumps({
+            "source": source, "language": args.lang,
+            "engines": ["tesseract"] + (["rapidocr"] if args.second_engine == "rapidocr" else []),
+            "slides": comparison_slides,
+        }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    n_disagree = sum(1 for s in comparison_slides if s["disagreements"])
+    report = [
+        "Video: %s" % source,
+        "Engines: %s" % engine_label,
+        "Slides: %d | Slides with disagreements: %d" % (len(comparison_slides), n_disagree),
+        "=" * 60,
+        "",
+    ]
+    for cs in comparison_slides:
+        if not cs["disagreements"]:
+            continue
+        report.append("[%s] method=%s agreement=%.3f" % (
+            cs["timestamp"], cs["method"], cs["agreement"] or 0.0))
+        for d in cs["disagreements"]:
+            if d.get("line") is None:
+                report.append("Tesseract [%.2f]: %s" % (d["tess_conf"], d["tesseract"]))
+                report.append("RapidOCR  [%.2f]: %s" % (d["rapid_conf"], d["rapidocr"]))
+                report.append("Chosen: %s (%s)" % (d["chosen"], d["reason"]))
+                report.append("Final: %s" % d["final"])
+            else:
+                report.append("Line %s:" % d["line"])
+                report.append("  Tesseract [%.2f]: %s" % (d["tess_conf"], d["tesseract"]))
+                report.append("  RapidOCR  [%.2f]: %s" % (d["rapid_conf"], d["rapidocr"]))
+                report.append("  Chosen: %s (%s)" % (d["chosen"], d["reason"]))
+                report.append("  Final: %s" % d["final"])
+        report.append("")
+    (outdir / "disagreement_report.txt").write_text(
+        "\n".join(report).rstrip() + "\n", encoding="utf-8")
 
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Extract text from video frames using Tesseract OCR.",
+        description="Extract text from video frames using Tesseract and RapidOCR.",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
     parser.add_argument("input", help="YouTube URL or local video file")
@@ -424,6 +739,10 @@ def main():
                         help="Extra argument passed to tesseract (repeatable)")
     parser.add_argument("--min-conf", type=float, default=45,
                         help="Minimum Tesseract word confidence (0-100) to keep")
+    parser.add_argument("--second-engine", choices=("rapidocr", "none"), default="rapidocr",
+                        help="Second offline OCR engine for cross-checking (RapidOCR currently supports Hindi)")
+    parser.add_argument("--min-conf-rapid", type=float, default=0.45,
+                        help="Minimum RapidOCR line confidence (0-1) to keep")
     parser.add_argument("--crop", default=None,
                         help="Text region X:Y:W:H in pixels or percentages, or 'auto' to detect it")
     parser.add_argument("--text-color", default="auto",
@@ -464,6 +783,10 @@ def main():
     except ValueError as exc:
         raise SystemExit(str(exc))
 
+    if args.second_engine == "rapidocr" and "hin" not in args.lang.lower():
+        log("RapidOCR second engine currently supports Hindi (hin) only; disabling it")
+        args.second_engine = "none"
+
     outdir = Path(args.output).expanduser().resolve()
     outdir.mkdir(parents=True, exist_ok=True)
     slides_dir = outdir / "slides"
@@ -496,15 +819,28 @@ def main():
         times = detect_change_times(samples, args.interval, args.change_threshold, frac_box)
         log("Detected %d candidate text frames" % len(times))
 
+        rapid_engine = get_rapid_engine() if args.second_engine == "rapidocr" else None
         results = []
         for idx, t in enumerate(times):
             frame_path = slides_dir / ("frame_%05d.png" % idx)
             extract_frame(video, t, crop, frame_path)
             ocr_img = workdir / ("ocr_%05d.png" % idx)
             make_ocr_image(frame_path, ocr_img, args, color_mode, colors)
-            text = ocr_image(ocr_img, args.lang, args.psm, args.tesseract_arg, args.min_conf)
-            cleaned = clean_text(text, args.min_letter_ratio)
-            results.append((t, cleaned))
+            t_lines = clean_lines(
+                tesseract_lines(ocr_img, args.lang, args.psm, args.tesseract_arg, args.min_conf, args.scale),
+                args.min_letter_ratio)
+            if rapid_engine is not None:
+                r_lines = rapid_lines(
+                    frame_path, rapid_engine, args.min_conf_rapid, args.min_letter_ratio)
+                final_text, comp = adjudicate(t_lines, r_lines)
+            else:
+                final_text = "\n".join(line["text"] for line in t_lines)
+                comp = {
+                    "method": "tesseract-only", "agreement": 1.0,
+                    "tesseract": final_text, "rapidocr": "", "final": final_text,
+                    "disagreements": [],
+                }
+            results.append({"time": t, "text": final_text, "comp": comp})
             if (idx + 1) % 10 == 0 or idx + 1 == len(times):
                 log("OCR %d/%d frames" % (idx + 1, len(times)))
 
@@ -514,6 +850,8 @@ def main():
         log("  %s" % (outdir / "transcript.txt"))
         log("  %s" % (outdir / "transcript_timestamped.txt"))
         log("  %s" % (outdir / "slides.json"))
+        log("  %s" % (outdir / "ocr_comparison.json"))
+        log("  %s" % (outdir / "disagreement_report.txt"))
 
         if args.keep_download and is_url(args.input):
             dest = outdir / ("video" + video.suffix)
