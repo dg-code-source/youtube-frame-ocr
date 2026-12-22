@@ -1,0 +1,276 @@
+Video: https://www.youtube.com/watch?v=fTQassXOzHk
+Engines: tesseract + rapidocr
+Slides: 12 | Slides with disagreements: 11
+============================================================
+
+[00:00] method=line-wise agreement=0.924
+Line 1:
+  Tesseract [0.87]: मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद
+  RapidOCR  [0.97]: मानव सेवा संघ के प्रवर्तक सन्त ब्रह्लीन पूज्यपाद
+  Chosen: tesseract (longer similar text with comparable confidence)
+  Final: मानव सेवा संघ के प्रवर््तक सन्त ब्रह्मलीन पूज्यपाद
+Line 4:
+  Tesseract [0.91]: संटेश
+  RapidOCR  [0.99]: महाप्रयाण संदेश
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: महाप्रयाण संदेश
+
+[00:29] method=line-wise agreement=0.960
+Line 3:
+  Tesseract [0.94]: शरीर विश्व के काम आ जाय, अहम्‌
+  RapidOCR  [0.98]: शरीर विश्वध के काम आ जाय, अहम्
+  Chosen: tesseract (comparable/higher confidence (Tesseract preferred on near tie))
+  Final: शरीर विश्व के काम आ जाय, अहम्‌
+Line 5:
+  Tesseract [0.93]: प्रेम से हो जाय ।
+  RapidOCR  [0.97]: प्रेम से परिपूर्ण हो जाय
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: प्रेम से परिपूर्ण हो जाय
+
+[00:42] method=line-wise agreement=0.360
+Line 1:
+  Tesseract [0.85]: इस आदश का अपन जावन स्र हम दशाया
+  RapidOCR  [0.92]: इस आद्श को उन्होंने अपने जीवन से हमें दशिया
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: इस आद्श को उन्होंने अपने जीवन से हमें दशिया
+Line 3:
+  Tesseract [0.86]: उन्हें यह विंदित हो गया कि उनका शरीर अब समाज
+  RapidOCR  [0.98]: उन्हें यह विदित हो गया कि उनका शरीर अब समाज
+  Chosen: rapidocr (higher confidence (+0.11))
+  Final: उन्हें यह विदित हो गया कि उनका शरीर अब समाज
+Line 4:
+  Tesseract [0.93]: की सेवा के रह गया, तब उस शरीर को
+  RapidOCR  [0.99]: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
+Line 5:
+  Tesseract [0.90]: त्यागने का समय, ति एवम्‌ विधि भीतर ही भीतर
+  RapidOCR  [0.99]: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
+  Chosen: rapidocr (longer similar text with comparable confidence)
+  Final: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
+Line 6:
+  Tesseract [0.96]: निश्चित कर लिया और
+  RapidOCR  [0.96]: निश्चित कर लिया और कहने लंगे
+  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Final: निश्चित कर लिया और कहने लंगे
+Line 7:
+  Tesseract [0.85]: - उस्र दिन गीता दा
+  RapidOCR  [0.97]: 25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: 25-Dec-1974 - उसू दिन् गीता जयंती (मोक्षदा एकादशी)
+Line 8:
+  Tesseract [0.95]: एवं के तीन त्योहारों का
+  RapidOCR  [0.94]: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
+Line 9:
+  Tesseract [0.00]: 
+  RapidOCR  [0.99]: था!
+  Chosen: rapidocr (only RapidOCR detected this line)
+  Final: था!
+
+[01:06] method=line-wise agreement=0.318
+Line 1:
+  Tesseract [0.85]: इस आदश का उन्हान अपन जावन हम दशापा
+  RapidOCR  [0.94]: इस आदश को उन्होंने अपने जीवन से हमें दशिया
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: इस आदश को उन्होंने अपने जीवन से हमें दशिया
+Line 2:
+  Tesseract [0.89]: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द
+  RapidOCR  [0.98]: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जब
+  Chosen: tesseract (longer similar text with comparable confidence)
+  Final: और अपने महाप्रयाण से भी यही पाठ पढ़ाया जद्द
+Line 3:
+  Tesseract [0.89]: उन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज
+  RapidOCR  [0.99]: उ्हें यह विदित हो गया कि उनका शरीर अब समाज
+  Chosen: tesseract (much longer text with comparable confidence)
+  Final: उन्हें यह विंदित हो गया कि उनका शरीर अब सप्राज
+Line 4:
+  Tesseract [0.86]: की सेवा के योग्य रह गंयां, तब उस शरीर को
+  RapidOCR  [0.98]: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
+  Chosen: rapidocr (longer similar text with comparable confidence)
+  Final: की सेवा के योग्य नहीं रह गया, तब उस शरीर को
+Line 5:
+  Tesseract [0.86]: त्यागने का समय, ति विधि भीतर ही भीतर
+  RapidOCR  [0.98]: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: त्यागने का समय, तिथि एवम् बिधि भीतर ही भीतर
+Line 6:
+  Tesseract [0.88]: निश्चित कर लिया और कहने लग
+  RapidOCR  [0.97]: निश्चित कर लिया और कहने लंगे
+  Chosen: rapidocr (longer similar text with comparable confidence)
+  Final: निश्चित कर लिया और कहने लंगे
+Line 7:
+  Tesseract [0.87]: - उस दिन गीता
+  RapidOCR  [0.95]: 25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)
+  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Final: 25-Dec-1974 - उस दिन गीता जयंती (मोक्षदा एकादशी)
+Line 8:
+  Tesseract [0.88]: एवं ईद के तीन त्योहारों का घोग
+  RapidOCR  [0.94]: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: क्रिसमस एवं ईंद के तीन त्योहारों का अपूर्व चमत्कारिक योग
+Line 9:
+  Tesseract [0.00]: 
+  RapidOCR  [0.99]: था!
+  Chosen: rapidocr (only RapidOCR detected this line)
+  Final: था!
+
+[01:29] method=line-wise agreement=0.891
+Line 1:
+  Tesseract [0.91]: मैं त्रिकाल में भी शरीर नहीं हैं।
+  RapidOCR  [0.98]: -मैं त्रिकाल में भी शरीर नहीं हू।
+  Chosen: tesseract (comparable/higher confidence (Tesseract preferred on near tie))
+  Final: मैं त्रिकाल में भी शरीर नहीं हैं।
+Line 3:
+  Tesseract [0.93]: में
+  RapidOCR  [0.91]: गानन्द में रहूँगा।
+  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Final: गानन्द में रहूँगा।
+Line 4:
+  Tesseract [0.95]: 'बीच की यह उपाधि हट जायगी तो और
+  RapidOCR  [0.99]: -बीच की यह उपाधि हट जायगी तो भक्त और
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: -बीच की यह उपाधि हट जायगी तो भक्त और
+Line 6:
+  Tesseract [0.92]: इसलिए शरीर के पर शोक
+  RapidOCR  [0.97]: हेगा। इसलिए इस शरीर के छूटने पर शोक-
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: हेगा। इसलिए इस शरीर के छूटने पर शोक-
+Line 7:
+  Tesseract [0.83]: भाएँ नहीं होंगी, सत्मंग-र होंगे।
+  RapidOCR  [0.94]: भाएँ नहीं होंगी, सत्संग-समारोह होंगे।
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: भाएँ नहीं होंगी, सत्संग-समारोह होंगे।
+
+[01:52] method=line-wise agreement=0.947
+Line 1:
+  Tesseract [0.89]: (-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल
+  RapidOCR  [0.99]: ५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल
+  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Final: ५-समाधिस्थल पर कोई चिन्ह नहीं बनेगा, फूल
+Line 2:
+  Tesseract [0.82]: चढ़गा ।
+  RapidOCR  [0.94]: नहीं चढ़गा ।
+  Chosen: rapidocr (contains the Tesseract result (more complete))
+  Final: नहीं चढ़गा ।
+Line 4:
+  Tesseract [0.89]: चाग, प्रेम का व्रत विभु होकर जन-समाज में
+  RapidOCR  [0.92]: त्याग, प्रेम का ब्रत विभु होकर जन-समाज में
+  Chosen: rapidocr (longer similar text with comparable confidence)
+  Final: त्याग, प्रेम का ब्रत विभु होकर जन-समाज में
+
+[02:22] method=line-wise agreement=0.907
+Line 1:
+  Tesseract [0.88]: (-जों उपदेष्टा की जगह प्रर अपने
+  RapidOCR  [0.96]: ९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: ९-जो उपदेश्टा भगवत् विश्षास की जगह पर अपने
+Line 2:
+  Tesseract [0.90]: यक्तित्व का विश्वास दिलाते हैं और भगवत्‌-सम्बन्ध के
+  RapidOCR  [0.95]: ब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के
+  Chosen: rapidocr (longer similar text with comparable confidence)
+  Final: ब्यक्तित्व का विश्षास दिलाते हैं और भगवत् -सम्बन्ध के
+Line 3:
+  Tesseract [0.93]: बदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर
+  RapidOCR  [0.97]: बदले अपने व्यक्तित्व से सम्बन्ध 'जोड़ने देते हैं वे घोर
+  Chosen: tesseract (comparable/higher confidence (Tesseract preferred on near tie))
+  Final: बदले अपने व्यक्तित्व से सम्बन्ध जोड़ने देते हैं, ये घोर
+
+[02:36] method=line-wise agreement=0.978
+Line 4:
+  Tesseract [0.78]: कह नहीं है।
+  RapidOCR  [0.99]: कछ नहीं है।
+  Chosen: rapidocr (higher confidence (+0.22))
+  Final: कछ नहीं है।
+
+[02:59] method=line-wise agreement=0.574
+Line 1:
+  Tesseract [0.79]: प्रिय साधकों, इस सत्य को मानों। सर्व-समर्थ प्रभु तुम्हारे अपने हैं
+  RapidOCR  [0.94]: प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं
+  Chosen: rapidocr (higher confidence (+0.16))
+  Final: प्रिय साधकों, इस सत्य को मानो। सर्व-समरथ प्रभु तुम्हारे अपने हैं
+Line 2:
+  Tesseract [0.92]: उनके होकर रहो, का काम करों। और यह सदगुरु का
+  RapidOCR  [0.96]: उनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: उनके होकर रहो, उन्हीं का काम करो। और यह सदगुरु का
+Line 3:
+  Tesseract [0.82]: आशीव चन हैं कि उन्हीं में तुम्हारा नित्य-वास होगा। वा!
+  RapidOCR  [0.96]: आशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: आशीबंचन है कि उन्हीं में तुम्हारा नित्य-वास होगा। अमृतमयी वाण
+Line 4:
+  Tesseract [0.91]: को सुनाकर, होकर नाशवान शरीर को से
+  RapidOCR  [0.98]: को सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: को सुनाकर, योग-स्थित होकर नाशवान शरीर को स्वेच्छा से त्याग
+Line 5:
+  Tesseract [0.88]: करके उन ब्रह्म निह ने जीने की और मरकर अमर होने की
+  RapidOCR  [0.94]: करके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की
+  Chosen: rapidocr (longer similar text with comparable confidence)
+  Final: करके उन ब्रहा निछ सन्त ने जीने की और मरकर अमर होने की
+Line 6:
+  Tesseract [0.87]: कला हमें उन संत-शिरोमणि के घरणों में हमारा शत्‌-श
+  RapidOCR  [0.96]: कला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: कला हमें सिखायी। उन संत-शिरोमणि के चरणों में हमारा शत्-श
+Line 7:
+  Tesseract [0.00]: 
+  RapidOCR  [0.98]: नमन ।
+  Chosen: rapidocr (only RapidOCR detected this line)
+  Final: नमन ।
+
+[03:43] method=line-wise agreement=0.696
+Line 1:
+  Tesseract [0.88]: अब हितकारा प्राधना करे
+  RapidOCR  [0.99]: अब सर्व हितकारी प्रार्थना करे
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: अब सर्व हितकारी प्रार्थना करे
+Line 3:
+  Tesseract [0.92]: कृषा से, मानव-मात्र को विवेक का आदर तथा बल
+  RapidOCR  [0.98]: अहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: अहेतुकी कृपा से, मानव-मात्र को विवेक का आदर तथा बल
+Line 4:
+  Tesseract [0.92]: का सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा
+  RapidOCR  [0.94]: का सदवपयोग करने की सामथ्य प्रदान करें, एवम् हे करूणा
+  Chosen: tesseract (longer similar text with comparable confidence)
+  Final: का सदुपयोग करने की सामर्थ्य प्रदान करें, एवम्‌ हे करुणा
+Line 5:
+  Tesseract [0.88]: ! अपनी अपार करुणा स्रे रागद्वेष का नाश कर
+  RapidOCR  [0.94]: सागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: सागर ! अपनी अपार करूणा से शीप्र ही रागद्रेष का नाश करें
+Line 6:
+  Tesseract [0.89]: जभी का जीवन से परिपूर्ण हो जाय ।
+  RapidOCR  [0.95]: सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जाय ।
+Line 7:
+  Tesseract [0.00]: 
+  RapidOCR  [0.79]: 3 शान्तिः... शान्ति.. शान्ति
+  Chosen: rapidocr (only RapidOCR detected this line)
+  Final: 3 शान्तिः... शान्ति.. शान्ति
+Line 8:
+  Tesseract [0.88]: प्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए
+  RapidOCR  [0.97]: प्रार्थना के एक एक शब्द की विलक्षणता जानने के लिए
+  Chosen: tesseract (comparable/higher confidence (Tesseract preferred on near tie))
+  Final: प्रार्थना के एक एक शब्दू की विलक्षणता जानने के लिए
+Line 9:
+  Tesseract [0.00]: 
+  RapidOCR  [0.87]: "मनवता के मल सिन्दाज" मस्तक टेखविये
+  Chosen: rapidocr (only RapidOCR detected this line)
+  Final: "मनवता के मल सिन्दाज" मस्तक टेखविये
+
+[04:29] method=line-wise agreement=0.871
+Line 1:
+  Tesseract [0.90]: मानव सेवा संघ के प्रवर्त्तक सन्त पूज्यपाद
+  RapidOCR  [0.97]: मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: मानव सेवा संघ के प्रवर्तक सन्तब्रह्लीन पूज्यपाद
+Line 4:
+  Tesseract [0.89]: संटेश
+  RapidOCR  [0.96]: महाप्रयाण संदेश
+  Chosen: rapidocr (much longer text with comparable confidence)
+  Final: महाप्रयाण संदेश
