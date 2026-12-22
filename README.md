@@ -16,13 +16,14 @@ Typical use case: discourse/lecture/pravachan videos where the speaker's text is
   - explicit colours: `yellow`, `white`, `red`, `green`, `blue`, `orange`, `cyan`, `magenta`, or `#rrggbb`
 - Tesseract OCR with confidence filtering and line cleanup
 - Second offline OCR engine: RapidOCR (PP-OCRv6 detection + Devanagari PP-OCRv5 recognition) on the full frame
-- Automatic line-level adjudication when the engines disagree (with per-slide audit data)
+- Third offline OCR pass: Tesseract with the `tessdata_best` Hindi model, run on every slide
+- Automatic line-level adjudication when the engines disagree: majority vote, then heuristic tie-break (with per-slide audit data)
 - Duplicate/consecutive slide merging and repeated title-card removal
 - Outputs:
   - `transcript.txt` — single merged document
   - `transcript_timestamped.txt` — slides with `[MM:SS]` timestamps
   - `slides.json` — per-slide metadata and text
-  - `ocr_comparison.json` — per-slide Tesseract/RapidOCR texts, confidences, choices and reasons
+  - `ocr_comparison.json` — per-slide Tesseract/RapidOCR/Tesseract-best texts, confidences, decisions and reasons
   - `disagreement_report.txt` — human-readable list of lines where the engines differed
   - `slides/` — extracted key frames
 
@@ -36,6 +37,9 @@ System tools:
 
 Python packages: `numpy`, `Pillow`, and for the default second OCR engine:
 `rapidocr` and `onnxruntime` (RapidOCR downloads its ONNX models on first use).
+
+Third OCR pass model: `models/tessdata_best/hin.traineddata` (Hindi, from Tesseract `tessdata_best`).
+The third pass is disabled automatically when that file is missing, for non-Hindi languages, or with `--third-engine none`.
 
 ### Install (Ubuntu/Debian)
 
@@ -100,6 +104,8 @@ Run `python3 yt_frame_ocr.py --help` for all options.
 | `--min-conf` | `45` | Minimum Tesseract word confidence (0–100) |
 | `--second-engine` | `rapidocr` | Second OCR engine (`rapidocr` or `none`); RapidOCR is used for Hindi (`hin`) |
 | `--min-conf-rapid` | `0.45` | Minimum RapidOCR line confidence (0–1) |
+| `--third-engine` | `tessdata-best` | Third OCR pass (`tessdata-best` or `none`); Tesseract with `tessdata_best` Hindi model, run on every slide |
+| `--third-tessdata-dir` | `models/tessdata_best` | Directory containing `hin.traineddata` for the third pass |
 | `--min-letter-ratio` | `0.6` | Drop lines with fewer letters/marks relative to other characters |
 | `--max-height` | `720` | Max download height for YouTube |
 | `--format` | auto | Custom `yt-dlp` format selector |
@@ -115,9 +121,10 @@ Run `python3 yt_frame_ocr.py --help` for all options.
 4. Builds a black-text-on-white image using the selected colour mask (`--text-color`), removes a small border margin, and upscales.
 5. Runs Tesseract (`--lang`, `--psm`) on the mask and keeps only words above `--min-conf` confidence.
 6. Runs RapidOCR (detection + Devanagari recognition) on the original extracted frame, groups boxes into lines, and keeps lines above `--min-conf-rapid`.
-7. Aligns lines from both engines by vertical position, adjudicates differences (completeness, confidence, containment), and records every decision.
-8. Cleans OCR lines and merges consecutive near-identical slides (`--dedupe-threshold`).
-9. Writes merged/timestamped transcripts plus `ocr_comparison.json` and `disagreement_report.txt`.
+7. Runs a third Tesseract pass with the `tessdata_best` Hindi model on every slide.
+8. Aligns lines from all three OCR results by vertical position, adjudicates differences by majority vote and then heuristic tie-break (completeness, confidence, containment), and records every decision.
+9. Cleans OCR lines and merges consecutive near-identical slides (`--dedupe-threshold`).
+10. Writes merged/timestamped transcripts plus `ocr_comparison.json` and `disagreement_report.txt`.
 
 ## Tips
 

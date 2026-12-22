@@ -39,6 +39,14 @@ NAMED_COLORS = {
 
 SUSPICIOUS = re.compile(r"[_*<>|&~^=\u0951-\u0954]")
 
+ENGINE_ORDER = ("tesseract", "rapidocr", "tesseract_best")
+ENGINE_LABELS = {
+    "tesseract": "Tesseract",
+    "rapidocr": "RapidOCR",
+    "tesseract_best": "Tesseract (best)",
+}
+ENGINE_PREF = {"rapidocr": 0, "tesseract_best": 1, "tesseract": 2}
+
 
 def log(msg):
     print(msg, file=sys.stderr, flush=True)
@@ -287,9 +295,11 @@ def make_ocr_image(frame_path, out_png, args, color_mode, colors):
     img.save(out_png)
 
 
-def tesseract_lines(img_path, lang, psm, extra, min_conf, scale=1):
+def tesseract_lines(img_path, lang, psm, extra, min_conf, scale=1, tessdata_dir=None):
     cmd = ["tesseract", str(img_path), "-", "-l", lang, "--psm", str(psm)]
-    cmd += list(extra) + ["tsv"]
+    if tessdata_dir:
+        cmd += ["--tessdata-dir", str(tessdata_dir)]
+    cmd += list(extra) + ["-c", "tessedit_create_tsv=1"]
     proc = subprocess.run(cmd, capture_output=True, text=True)
     if proc.returncode != 0:
         raise RuntimeError("tesseract failed: %s" % proc.stderr.strip())
@@ -471,72 +481,123 @@ def avg_conf(lines):
     return sum(line["conf"] for line in lines) / len(lines)
 
 
-def judge_pair(t, r):
-    nt = norm_text(t["text"])
-    nr = norm_text(r["text"])
-    if not nt:
-        return "rapidocr", "Tesseract line has no text characters"
-    if not nr:
-        return "tesseract", "RapidOCR line has no text characters"
-    if nt == nr:
-        return "tesseract", "same characters (punctuation/spacing only differs)"
-    if nr in nt and len(nt) > len(nr):
-        return "tesseract", "contains the RapidOCR result (more complete)"
-    if nt in nr and len(nr) > len(nt):
-        return "rapidocr", "contains the Tesseract result (more complete)"
-    lt, lr = len(nt), len(nr)
-    tc, rc = t["conf"], r["conf"]
-    ratio = SequenceMatcher(None, nt, nr).ratio()
-    if lt >= lr + 4 and tc >= rc - 0.15:
-        return "tesseract", "much longer text with comparable confidence"
-    if lr >= lt + 4 and rc >= tc - 0.15:
-        return "rapidocr", "much longer text with comparable confidence"
-    if lt >= lr + 2 and ratio >= 0.7 and tc >= rc - 0.15:
-        return "tesseract", "longer similar text with comparable confidence"
-    if lr >= lt + 2 and ratio >= 0.7 and rc >= tc - 0.15:
-        return "rapidocr", "longer similar text with comparable confidence"
-    if rc - tc > 0.10:
-        return "rapidocr", "higher confidence (+%.2f)" % (rc - tc)
-    return "tesseract", "comparable/higher confidence (Tesseract preferred on near tie)"
+def engine_label(source):
+    return ENGINE_LABELS.get(source, source)
 
 
-def adjudicate(t_lines, r_lines):
-    t_all = "\n".join(line["text"] for line in t_lines)
-    r_all = "\n".join(line["text"] for line in r_lines)
-    if not t_lines and not r_lines:
-        return "", {
-            "method": "empty", "agreement": 1.0,
-            "tesseract": "", "rapidocr": "", "final": "", "disagreements": [],
-        }
-    if not r_lines:
-        return t_all, {
-            "method": "tesseract-only", "agreement": 1.0,
-            "tesseract": t_all, "rapidocr": "", "final": t_all,
-            "disagreements": [{
-                "line": None, "tesseract": t_all, "rapidocr": "",
-                "tess_conf": round(avg_conf(t_lines), 3), "rapid_conf": 0.0,
-                "chosen": "tesseract", "reason": "RapidOCR returned no text",
-                "final": t_all,
-            }],
-        }
-    if not t_lines:
-        return r_all, {
-            "method": "rapidocr-only", "agreement": 0.0,
-            "tesseract": "", "rapidocr": r_all, "final": r_all,
-            "disagreements": [{
-                "line": None, "tesseract": "", "rapidocr": r_all,
-                "tess_conf": 0.0, "rapid_conf": round(avg_conf(r_lines), 3),
-                "chosen": "rapidocr", "reason": "Tesseract returned no text",
-                "final": r_all,
-            }],
-        }
+def active_engine_sources(args):
+    sources = ["tesseract"]
+    if getattr(args, "second_engine", "none") == "rapidocr":
+        sources.append("rapidocr")
+    if getattr(args, "third_engine", "none") == "tessdata-best":
+        sources.append("tesseract_best")
+    return [s for s in ENGINE_ORDER if s in sources]
+
+
+def keep_single_line(source, line):
+    nt = norm_text(line["text"])
+    if source in ("tesseract", "tesseract_best"):
+        return line["conf"] >= 0.65 and not (len(nt) < 4 and line["conf"] < 0.9)
+    return True
+
+
+def judge_between(a, b):
+    na = norm_text(a["text"])
+    nb = norm_text(b["text"])
+    la = engine_label(a.get("source", "A"))
+    lb = engine_label(b.get("source", "B"))
+    if not na:
+        return "b", "%s line has no text characters" % la
+    if not nb:
+        return "a", "%s line has no text characters" % lb
+    if na == nb:
+        if ENGINE_PREF.get(a.get("source"), 9) <= ENGINE_PREF.get(b.get("source"), 9):
+            return "a", "same characters; preferred source"
+        return "b", "same characters; preferred source"
+    if nb in na and len(na) > len(nb):
+        return "a", "contains the %s result (more complete)" % lb
+    if na in nb and len(nb) > len(na):
+        return "b", "contains the %s result (more complete)" % la
+    la_len, lb_len = len(na), len(nb)
+    ca, cb = a["conf"], b["conf"]
+    ratio = SequenceMatcher(None, na, nb).ratio()
+    if la_len >= lb_len + 4 and ca >= cb - 0.05:
+        return "a", "much longer text with comparable confidence"
+    if lb_len >= la_len + 4 and cb >= ca - 0.05:
+        return "b", "much longer text with comparable confidence"
+    if la_len >= lb_len + 2 and ratio >= 0.7 and ca >= cb - 0.05:
+        return "a", "longer similar text with comparable confidence"
+    if lb_len >= la_len + 2 and ratio >= 0.7 and cb >= ca - 0.05:
+        return "b", "longer similar text with comparable confidence"
+    if cb - ca > 0.10:
+        return "b", "higher confidence (+%.2f)" % (cb - ca)
+    if ca - cb > 0.10:
+        return "a", "higher confidence (+%.2f)" % (ca - cb)
+    if ENGINE_PREF.get(a.get("source"), 9) <= ENGINE_PREF.get(b.get("source"), 9):
+        return "a", "near tie; preferred %s" % la
+    return "b", "near tie; preferred %s" % lb
+
+
+def make_disagreement(cnum, cand_by_source, sources, winner, decision, reason):
+    item = {
+        "line": cnum,
+        "chosen": winner["source"],
+        "decision": decision,
+        "reason": reason,
+        "final": winner["text"],
+        "candidates": {},
+    }
+    for src in sources:
+        cand = cand_by_source.get(src)
+        if cand is not None:
+            item["candidates"][src] = {
+                "text": cand["text"], "conf": round(cand["conf"], 3)}
+        else:
+            item["candidates"][src] = {"text": "", "conf": None}
+    for src in ENGINE_ORDER:
+        cand = cand_by_source.get(src)
+        item[src] = cand["text"] if cand is not None else ""
+    item["tess_conf"] = round(cand_by_source["tesseract"]["conf"], 3) if "tesseract" in cand_by_source else 0.0
+    item["rapid_conf"] = round(cand_by_source["rapidocr"]["conf"], 3) if "rapidocr" in cand_by_source else 0.0
+    item["tess_best_conf"] = round(cand_by_source["tesseract_best"]["conf"], 3) if "tesseract_best" in cand_by_source else 0.0
+    return item
+
+
+def adjudicate(engine_lines):
+    by_source = {}
+    for source, lines in engine_lines:
+        by_source[source] = lines or []
+    sources = [s for s in ENGINE_ORDER if s in by_source]
+    for source, _ in engine_lines:
+        if source not in sources:
+            sources.append(source)
+    all_texts = {
+        s: "\n".join(line["text"] for line in by_source[s]) for s in sources}
+    comp = {
+        "method": "empty", "agreement": 1.0,
+        "tesseract": all_texts.get("tesseract", ""),
+        "rapidocr": all_texts.get("rapidocr", ""),
+        "tesseract_best": all_texts.get("tesseract_best", ""),
+        "final": "", "disagreements": [],
+    }
+    nonempty = [s for s in sources if by_source[s]]
+    if not nonempty:
+        return "", comp
+    if len(nonempty) == 1:
+        only = nonempty[0]
+        final = all_texts[only]
+        comp.update({"method": only + "-only", "agreement": 1.0, "final": final})
+        return final, comp
+
     entries = []
-    for line in t_lines:
-        entries.append({"cy": line.get("cy", 0.0), "height": line.get("height", 1.0),
-                        "source": "tesseract", "line": line})
-    for line in r_lines:
-        entries.append({"cy": line.get("cy", 0.0), "height": line.get("height", 1.0),
-                        "source": "rapidocr", "line": line})
+    for source in sources:
+        for line in by_source[source]:
+            item = dict(line)
+            item["source"] = source
+            entries.append({
+                "cy": item.get("cy", 0.0), "height": item.get("height", 1.0),
+                "source": source, "line": item,
+            })
     entries.sort(key=lambda e: e["cy"])
     clusters = []
     for e in entries:
@@ -550,53 +611,127 @@ def adjudicate(t_lines, r_lines):
                 c["height"] = sum(x["height"] for x in c["entries"]) / len(c["entries"])
                 continue
         clusters.append({"cy": e["cy"], "height": e["height"], "entries": [e]})
+
     final_lines = []
     disagreements = []
     for cnum, c in enumerate(clusters, 1):
-        ts = [x["line"] for x in c["entries"] if x["source"] == "tesseract"]
-        rs = [x["line"] for x in c["entries"] if x["source"] == "rapidocr"]
-        if ts and rs:
-            t, r = ts[0], rs[0]
-            if norm_text(t["text"]) == norm_text(r["text"]):
-                final_lines.append(t["text"])
+        cand_by_source = {}
+        for x in c["entries"]:
+            cand_by_source.setdefault(x["source"], x["line"])
+        cands = [cand_by_source[s] for s in sources if s in cand_by_source]
+        if not cands:
+            continue
+        if len(cands) == 1:
+            winner = cands[0]
+            if not keep_single_line(winner["source"], winner):
                 continue
-            choice, reason = judge_pair(t, r)
-            chosen_text = t["text"] if choice == "tesseract" else r["text"]
-            final_lines.append(chosen_text)
-            disagreements.append({
-                "line": cnum, "tesseract": t["text"], "rapidocr": r["text"],
-                "tess_conf": round(t["conf"], 3), "rapid_conf": round(r["conf"], 3),
-                "chosen": choice, "reason": reason, "final": chosen_text,
-            })
-        elif ts:
-            t = ts[0]
-            nt = norm_text(t["text"])
-            if t["conf"] < 0.65 or (len(nt) < 4 and t["conf"] < 0.9):
-                continue
-            final_lines.append(t["text"])
-            disagreements.append({
-                "line": cnum, "tesseract": t["text"], "rapidocr": "",
-                "tess_conf": round(t["conf"], 3), "rapid_conf": 0.0,
-                "chosen": "tesseract", "reason": "only Tesseract detected this line",
-                "final": t["text"],
-            })
-        elif rs:
-            r = rs[0]
-            final_lines.append(r["text"])
-            disagreements.append({
-                "line": cnum, "tesseract": "", "rapidocr": r["text"],
-                "tess_conf": 0.0, "rapid_conf": round(r["conf"], 3),
-                "chosen": "rapidocr", "reason": "only RapidOCR detected this line",
-                "final": r["text"],
-            })
+            final_lines.append(winner["text"])
+            disagreements.append(make_disagreement(
+                cnum, cand_by_source, sources, winner, "single",
+                "only %s detected this line" % engine_label(winner["source"])))
+            continue
+        groups = []
+        for cand in cands:
+            nc = norm_text(cand["text"])
+            placed = None
+            for group in groups:
+                if any(
+                        nc == norm_text(other["text"]) or
+                        SequenceMatcher(None, nc, norm_text(other["text"])).ratio() >= 0.985
+                        for other in group):
+                    placed = group
+                    break
+            if placed is None:
+                groups.append([cand])
+            else:
+                placed.append(cand)
+        if len(groups) == 1:
+            if len(cands) == 1 or len({
+                    norm_text(c["text"]) for c in cands}) == 1:
+                winner = min(cands, key=lambda c: (
+                    ENGINE_PREF.get(c["source"], 9), -c["conf"]))
+            else:
+                top_conf = max(c["conf"] for c in cands)
+                near = [c for c in cands if c["conf"] >= top_conf - 0.08]
+                winner = max(near, key=lambda c: (
+                    len(norm_text(c["text"])), -ENGINE_PREF.get(c["source"], 9), c["conf"]))
+            final_lines.append(winner["text"])
+            continue
+        majority = [g for g in groups if len(g) >= 2]
+        if majority:
+            group = max(majority, key=len)
+            norms = {norm_text(c["text"]) for c in group}
+            if len(norms) == 1:
+                winner = min(group, key=lambda c: (
+                    ENGINE_PREF.get(c["source"], 9), -c["conf"]))
+                reason = "majority (%d/%d agree on normalized text)" % (len(group), len(cands))
+            else:
+                top_conf = max(c["conf"] for c in group)
+                near = [c for c in group if c["conf"] >= top_conf - 0.08]
+                winner = max(near, key=lambda c: (
+                    len(norm_text(c["text"])), -ENGINE_PREF.get(c["source"], 9), c["conf"]))
+                reason = "majority (%d/%d have near-identical text, similarity >= 0.985)" % (
+                    len(group), len(cands))
+            member_ids = {id(c) for c in group}
+            minority = [c for c in cands if id(c) not in member_ids]
+            decision = "majority"
+            if len(minority) == 1:
+                m = minority[0]
+                wn = norm_text(winner["text"])
+                mn = norm_text(m["text"])
+                if wn and wn in mn and len(mn) >= len(wn) + 4 and m["conf"] >= winner["conf"] - 0.15:
+                    winner = m
+                    decision = "heuristic"
+                    reason = "lone result is more complete and contains the majority text (confidence comparable)"
+            final_lines.append(winner["text"])
+            disagreements.append(make_disagreement(
+                cnum, cand_by_source, sources, winner, decision, reason))
+            continue
+        if len(cands) == 2:
+            which, reason = judge_between(cands[0], cands[1])
+            winner = cands[0] if which == "a" else cands[1]
+        else:
+            wins = [0] * len(cands)
+            for i in range(len(cands)):
+                for j in range(i + 1, len(cands)):
+                    which, _ = judge_between(cands[i], cands[j])
+                    wins[i if which == "a" else j] += 1
+            best = max(wins)
+            top = [i for i, w in enumerate(wins) if w == best]
+            if len(top) == 1:
+                winner = cands[top[0]]
+                reason = "heuristic pairwise wins: %d/%d pair comparisons" % (
+                    best, len(cands) - 1)
+            else:
+                tied = [cands[i] for i in top]
+                winner = min(tied, key=lambda c: (
+                    -c["conf"], ENGINE_PREF.get(c["source"], 9)))
+                reason = "heuristic pairwise tie (%d pair wins each); chose highest confidence/preferred source" % best
+        final_lines.append(winner["text"])
+        disagreements.append(make_disagreement(
+            cnum, cand_by_source, sources, winner, "heuristic", reason))
+
     final = "\n".join(final_lines)
-    return final, {
-        "method": "line-wise" if disagreements else "identical",
-        "agreement": round(SequenceMatcher(
-            None, norm_text(t_all), norm_text(r_all)).ratio(), 3),
-        "tesseract": t_all, "rapidocr": r_all, "final": final,
-        "disagreements": disagreements,
-    }
+    had_majority = any(d["decision"] == "majority" for d in disagreements)
+    had_heuristic = any(d["decision"] == "heuristic" for d in disagreements)
+    if not disagreements:
+        method = "identical"
+    elif had_majority and had_heuristic:
+        method = "majority+heuristic"
+    elif had_majority:
+        method = "majority"
+    elif had_heuristic:
+        method = "heuristic"
+    else:
+        method = "single-engine"
+    pair = [s for s in ("tesseract", "rapidocr") if by_source.get(s)]
+    if len(pair) < 2:
+        pair = nonempty[:2]
+    agreement = round(SequenceMatcher(
+        None, norm_text(all_texts[pair[0]]), norm_text(all_texts[pair[1]])).ratio(), 3) if len(pair) >= 2 else 1.0
+    comp.update({"method": method, "agreement": agreement, "final": final,
+                 "disagreements": disagreements})
+    return final, comp
 
 
 def norm_text(text):
@@ -633,11 +768,12 @@ def fmt_time(seconds):
 
 
 def write_outputs(outdir, source, args, groups):
-    engine_label = "tesseract + rapidocr" if args.second_engine == "rapidocr" else "tesseract"
+    sources = active_engine_sources(args)
+    engine_label_text = " + ".join(engine_label(s) for s in sources)
     timestamped = [
         "Video: %s" % source,
         "OCR language: %s" % args.lang,
-        "OCR engines: %s" % engine_label,
+        "OCR engines: %s" % engine_label_text,
         "OCR extracted from video frames (%d unique slides)" % len(groups),
         "=" * 60,
     ]
@@ -659,7 +795,7 @@ def write_outputs(outdir, source, args, groups):
     merged = [
         "Video: %s" % source,
         "OCR language: %s" % args.lang,
-        "OCR engines: %s" % engine_label,
+        "OCR engines: %s" % engine_label_text,
         "Text extracted from video frames",
         "=" * 60,
         "",
@@ -677,30 +813,35 @@ def write_outputs(outdir, source, args, groups):
             "time": g["times"][0], "timestamp": fmt_time(g["times"][0]),
             "all_times": g["times"], "text": g["text"],
         })
-        comparison_slides.append({
+        entry = {
             "time": g["times"][0], "timestamp": fmt_time(g["times"][0]),
             "all_times": g["times"], "final": g["text"],
-            "tesseract": comp.get("tesseract", ""),
-            "rapidocr": comp.get("rapidocr", ""),
             "method": comp.get("method", ""),
             "agreement": comp.get("agreement"),
             "disagreements": comp.get("disagreements", []),
-        })
+        }
+        for src in ENGINE_ORDER:
+            entry[src] = comp.get(src, "")
+        comparison_slides.append(entry)
     (outdir / "slides.json").write_text(
         json.dumps({"source": source, "language": args.lang, "slides": slides},
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (outdir / "ocr_comparison.json").write_text(
         json.dumps({
-            "source": source, "language": args.lang,
-            "engines": ["tesseract"] + (["rapidocr"] if args.second_engine == "rapidocr" else []),
+            "source": source, "language": args.lang, "engines": sources,
             "slides": comparison_slides,
         }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     n_disagree = sum(1 for s in comparison_slides if s["disagreements"])
+    n_major = sum(1 for s in comparison_slides if any(
+        d["decision"] == "majority" for d in s["disagreements"]))
+    n_heur = sum(1 for s in comparison_slides if any(
+        d["decision"] == "heuristic" for d in s["disagreements"]))
     report = [
         "Video: %s" % source,
-        "Engines: %s" % engine_label,
-        "Slides: %d | Slides with disagreements: %d" % (len(comparison_slides), n_disagree),
+        "Engines: %s" % engine_label_text,
+        "Slides: %d | with disagreements: %d | majority-resolved slides: %d | heuristic tie-break slides: %d" % (
+            len(comparison_slides), n_disagree, n_major, n_heur),
         "=" * 60,
         "",
     ]
@@ -711,16 +852,23 @@ def write_outputs(outdir, source, args, groups):
             cs["timestamp"], cs["method"], cs["agreement"] or 0.0))
         for d in cs["disagreements"]:
             if d.get("line") is None:
-                report.append("Tesseract [%.2f]: %s" % (d["tess_conf"], d["tesseract"]))
-                report.append("RapidOCR  [%.2f]: %s" % (d["rapid_conf"], d["rapidocr"]))
-                report.append("Chosen: %s (%s)" % (d["chosen"], d["reason"]))
-                report.append("Final: %s" % d["final"])
+                report.append("Whole slide:")
             else:
                 report.append("Line %s:" % d["line"])
-                report.append("  Tesseract [%.2f]: %s" % (d["tess_conf"], d["tesseract"]))
-                report.append("  RapidOCR  [%.2f]: %s" % (d["rapid_conf"], d["rapidocr"]))
-                report.append("  Chosen: %s (%s)" % (d["chosen"], d["reason"]))
-                report.append("  Final: %s" % d["final"])
+            for src in sources:
+                cand = (d.get("candidates") or {}).get(src)
+                label = engine_label(src).ljust(18)
+                if cand and cand.get("text"):
+                    report.append("  %s [%.2f]: %s" % (label, cand["conf"], cand["text"]))
+                else:
+                    report.append("  %s: (no line)" % label)
+            decision = d.get("decision", "")
+            if decision == "heuristic":
+                decision = "heuristic tie-break"
+            report.append("  Decision: %s" % decision)
+            report.append("  Chosen: %s" % engine_label(d["chosen"]))
+            report.append("  Reason: %s" % d["reason"])
+            report.append("  Final: %s" % d["final"])
         report.append("")
     (outdir / "disagreement_report.txt").write_text(
         "\n".join(report).rstrip() + "\n", encoding="utf-8")
@@ -743,6 +891,10 @@ def main():
                         help="Second offline OCR engine for cross-checking (RapidOCR currently supports Hindi)")
     parser.add_argument("--min-conf-rapid", type=float, default=0.45,
                         help="Minimum RapidOCR line confidence (0-1) to keep")
+    parser.add_argument("--third-engine", choices=("tessdata-best", "none"), default="tessdata-best",
+                        help="Third OCR pass: Tesseract using the tessdata_best Hindi model (currently Hindi only)")
+    parser.add_argument("--third-tessdata-dir", default=None,
+                        help="Directory containing hin.traineddata for the third OCR pass (default: models/tessdata_best beside the script)")
     parser.add_argument("--crop", default=None,
                         help="Text region X:Y:W:H in pixels or percentages, or 'auto' to detect it")
     parser.add_argument("--text-color", default="auto",
@@ -786,6 +938,17 @@ def main():
     if args.second_engine == "rapidocr" and "hin" not in args.lang.lower():
         log("RapidOCR second engine currently supports Hindi (hin) only; disabling it")
         args.second_engine = "none"
+    if args.third_engine == "tessdata-best":
+        if "hin" not in args.lang.lower():
+            log("Third OCR pass currently supports Hindi (hin) only; disabling it")
+            args.third_engine = "none"
+        else:
+            if not args.third_tessdata_dir:
+                args.third_tessdata_dir = str(
+                    Path(__file__).resolve().parent / "models" / "tessdata_best")
+            if not (Path(args.third_tessdata_dir) / "hin.traineddata").is_file():
+                log("Third OCR model not found in %s; disabling third pass" % args.third_tessdata_dir)
+                args.third_engine = "none"
 
     outdir = Path(args.output).expanduser().resolve()
     outdir.mkdir(parents=True, exist_ok=True)
@@ -829,17 +992,18 @@ def main():
             t_lines = clean_lines(
                 tesseract_lines(ocr_img, args.lang, args.psm, args.tesseract_arg, args.min_conf, args.scale),
                 args.min_letter_ratio)
+            engine_lines = [("tesseract", t_lines)]
             if rapid_engine is not None:
                 r_lines = rapid_lines(
                     frame_path, rapid_engine, args.min_conf_rapid, args.min_letter_ratio)
-                final_text, comp = adjudicate(t_lines, r_lines)
-            else:
-                final_text = "\n".join(line["text"] for line in t_lines)
-                comp = {
-                    "method": "tesseract-only", "agreement": 1.0,
-                    "tesseract": final_text, "rapidocr": "", "final": final_text,
-                    "disagreements": [],
-                }
+                engine_lines.append(("rapidocr", r_lines))
+            if args.third_engine == "tessdata-best":
+                b_lines = clean_lines(
+                    tesseract_lines(ocr_img, args.lang, args.psm, args.tesseract_arg,
+                                    args.min_conf, args.scale, args.third_tessdata_dir),
+                    args.min_letter_ratio)
+                engine_lines.append(("tesseract_best", b_lines))
+            final_text, comp = adjudicate(engine_lines)
             results.append({"time": t, "text": final_text, "comp": comp})
             if (idx + 1) % 10 == 0 or idx + 1 == len(times):
                 log("OCR %d/%d frames" % (idx + 1, len(times)))

@@ -488,6 +488,7 @@ def build_ocr_command(video_id, outdir, config, args):
         "--min-conf", str(ocr_cfg.get("min_conf", 45)),
         "--second-engine", str(ocr_cfg.get("second_engine", "rapidocr")),
         "--min-conf-rapid", str(ocr_cfg.get("min_conf_rapid", 0.45)),
+        "--third-engine", str(ocr_cfg.get("third_engine", "tessdata-best")),
         "--scale", str(ocr_cfg.get("scale", 2)),
         "--interval", str(ocr_cfg.get("interval", 1.0)),
         "--change-threshold", str(ocr_cfg.get("change_threshold", 0.01)),
@@ -496,6 +497,8 @@ def build_ocr_command(video_id, outdir, config, args):
     crop = ocr_cfg.get("crop")
     if crop:
         cmd += ["--crop", str(crop)]
+    if ocr_cfg.get("third_tessdata_dir"):
+        cmd += ["--third-tessdata-dir", str(ocr_cfg["third_tessdata_dir"])]
     return cmd
 
 
