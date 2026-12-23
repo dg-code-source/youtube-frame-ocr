@@ -1,0 +1,51 @@
+{
+  "n": 100,
+  "post_correct": "lexicon",
+  "engines": {
+    "rapidocr": {
+      "count": 100,
+      "cer": 0.044
+    },
+    "tesseract": {
+      "count": 100,
+      "cer": 0.1878
+    },
+    "tesseract_best": {
+      "count": 100,
+      "cer": 0.1838
+    }
+  },
+  "final": {
+    "count": 100,
+    "cer": 0.0301
+  },
+  "by_decision": {
+    "heuristic": {
+      "count": 53,
+      "cer": 0.0509
+    },
+    "majority": {
+      "count": 42,
+      "cer": 0.0074
+    },
+    "single": {
+      "count": 5,
+      "cer": 0.0
+    }
+  },
+  "by_video": {
+    "Y7Yz2C3i3CM": {
+      "count": 33,
+      "cer": 0.0335
+    },
+    "fTQassXOzHk": {
+      "count": 34,
+      "cer": 0.0348
+    },
+    "fhRDgjQAsvw": {
+      "count": 33,
+      "cer": 0.0218
+    }
+  },
+  "oracle_engine": 0.0163
+}

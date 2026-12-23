@@ -9,12 +9,19 @@
     "crop": "auto",
     "text_color": "auto",
     "min_conf": 45,
-    "scale": 2,
+    "scale": 3,
     "interval": 1.0,
     "change_threshold": 0.01,
     "second_engine": "rapidocr",
     "min_conf_rapid": 0.45,
-    "third_engine": "tessdata-best"
+    "third_engine": "tessdata-best",
+    "preprocess_variant": "mask",
+    "tight_crop": true,
+    "deskew": true,
+    "psms": "4,6",
+    "low_agreement_threshold": 0.72,
+    "retry_variant": "gray",
+    "post_correct": "lexicon"
   },
   "git": {
     "auto_commit": true,

@@ -489,7 +489,7 @@ def build_ocr_command(video_id, outdir, config, args):
         "--second-engine", str(ocr_cfg.get("second_engine", "rapidocr")),
         "--min-conf-rapid", str(ocr_cfg.get("min_conf_rapid", 0.45)),
         "--third-engine", str(ocr_cfg.get("third_engine", "tessdata-best")),
-        "--scale", str(ocr_cfg.get("scale", 2)),
+        "--scale", str(ocr_cfg.get("scale", 3)),
         "--interval", str(ocr_cfg.get("interval", 1.0)),
         "--change-threshold", str(ocr_cfg.get("change_threshold", 0.01)),
         "--max-height", str(config.get("max_height", 720)),
@@ -499,6 +499,24 @@ def build_ocr_command(video_id, outdir, config, args):
         cmd += ["--crop", str(crop)]
     if ocr_cfg.get("third_tessdata_dir"):
         cmd += ["--third-tessdata-dir", str(ocr_cfg["third_tessdata_dir"])]
+    if ocr_cfg.get("preprocess_variant"):
+        cmd += ["--preprocess-variant", str(ocr_cfg["preprocess_variant"])]
+    if ocr_cfg.get("tight_crop") is False:
+        cmd += ["--no-tight-crop"]
+    if ocr_cfg.get("deskew") is False:
+        cmd += ["--no-deskew"]
+    if ocr_cfg.get("psm"):
+        cmd += ["--psm", str(ocr_cfg["psm"])]
+    if ocr_cfg.get("psms"):
+        cmd += ["--psms", str(ocr_cfg["psms"])]
+    if "low_agreement_threshold" in ocr_cfg:
+        cmd += ["--low-agreement-threshold", str(ocr_cfg["low_agreement_threshold"])]
+    if ocr_cfg.get("retry_variant"):
+        cmd += ["--retry-variant", str(ocr_cfg["retry_variant"])]
+    if ocr_cfg.get("post_correct"):
+        cmd += ["--post-correct", str(ocr_cfg["post_correct"])]
+    if ocr_cfg.get("hindi_dict"):
+        cmd += ["--hindi-dict", str(ocr_cfg["hindi_dict"])]
     return cmd
 
 

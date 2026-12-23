@@ -14,11 +14,15 @@ Typical use case: discourse/lecture/pravachan videos where the speaker's text is
   - `auto` — detects coloured text on dark backgrounds, or dark neutral text on light backgrounds
   - `none` — grayscale/autocontrast fallback
   - explicit colours: `yellow`, `white`, `red`, `green`, `blue`, `orange`, `cyan`, `magenta`, or `#rrggbb`
-- Tesseract OCR with confidence filtering and line cleanup
-- Second offline OCR engine: RapidOCR (PP-OCRv6 detection + Devanagari PP-OCRv5 recognition) on the full frame
+- Tesseract OCR with confidence filtering, punctuation-safe cleanup, and word/line boxes
+- Automatic tight text crop, deskew, CLAHE/adaptive/gray preprocessing, and Lanczos upscaling
+- Optional comparison/merging of multiple Tesseract PSM modes (`--psms`)
+- Second offline OCR engine: RapidOCR (PP-OCRv6 detection + Devanagari PP-OCRv5 recognition) on the tight text frame
 - Third offline OCR pass: Tesseract with the `tessdata_best` Hindi model, run on every slide
-- Automatic line-level adjudication when the engines disagree: majority vote, then heuristic tie-break (with per-slide audit data)
-- Duplicate/consecutive slide merging and repeated title-card removal
+- Geometry-aware line alignment and line-level adjudication: majority vote, weighted character consensus, and calibrated heuristic tie-break
+- Low-agreement retry using an alternate preprocessing variant
+- Conservative Devanagari post-correction using a bundled Hindi lexicon (`models/hindi_dict/hi_IN.dic`)
+- Cross-slide deduplication and repeated title-card removal
 - Outputs:
   - `transcript.txt` — single merged document
   - `transcript_timestamped.txt` — slides with `[MM:SS]` timestamps
@@ -35,8 +39,10 @@ System tools:
 - `tesseract` + the language data you need (e.g. `tesseract-ocr-hin` for Hindi)
 - `yt-dlp` (only for YouTube URLs)
 
-Python packages: `numpy`, `Pillow`, and for the default second OCR engine:
+Python packages: `numpy`, `Pillow`, `opencv-python-headless` (for tight crop/deskew/adaptive threshold), and for the default second OCR engine:
 `rapidocr` and `onnxruntime` (RapidOCR downloads its ONNX models on first use).
+
+Hindi post-correction uses `models/hindi_dict/hi_IN.dic` (from the LibreOffice Hindi Hunspell dictionary).
 
 Third OCR pass model: `models/tessdata_best/hin.traineddata` (Hindi, from Tesseract `tessdata_best`).
 The third pass is disabled automatically when that file is missing, for non-Hindi languages, or with `--third-engine none`.
@@ -97,7 +103,15 @@ Run `python3 yt_frame_ocr.py --help` for all options.
 | `--color-tol` | `100` | RGB distance tolerance for explicit colours |
 | `--bg-distance` | `90` | Distance from background median for `auto` |
 | `--mask-margin` | `1.5` | Percent border of crop ignored while masking |
-| `--scale` | `2` | Upscale factor before OCR |
+| `--scale` | `3` | Upscale factor before OCR (Lanczos) |
+| `--preprocess-variant` | `mask` | Tesseract preprocessing: `mask`, `gray`, or `adaptive` |
+| `--no-tight-crop` | off | Disable automatic tight crop around text |
+| `--no-deskew` | off | Disable automatic skew correction |
+| `--psms` | single `--psm` | Comma-separated Tesseract PSMs to run and merge (e.g. `4,6`) |
+| `--low-agreement-threshold` | `0.72` | Retry Tesseract with an alternate preprocessing variant below this engine agreement |
+| `--retry-variant` | `gray` | Alternate variant for low-agreement retry (`none`, `mask`, `gray`, `adaptive`) |
+| `--post-correct` | `lexicon` | Devanagari correction: `off`, `patterns`, or `lexicon` (restricted confusion-pair repair) |
+| `--hindi-dict` | `models/hindi_dict/hi_IN.dic` | Hindi Hunspell `.dic` file for post-correction |
 | `--interval` | `1.0` | Seconds between sampled frames for change detection |
 | `--change-threshold` | `0.01` | Fraction of changed pixels needed to treat a frame as a new slide |
 | `--dedupe-threshold` | `0.9` | Similarity above which consecutive OCR results are merged |
@@ -118,21 +132,33 @@ Run `python3 yt_frame_ocr.py --help` for all options.
 1. Downloads the video (video-only stream, up to `--max-height`) or opens a local file.
 2. Samples frames every `--interval` seconds, cropped to `--crop`, and selects frames whose pixels changed enough (`--change-threshold`) to indicate new text.
 3. Extracts those frames at full resolution.
-4. Builds a black-text-on-white image using the selected colour mask (`--text-color`), removes a small border margin, and upscales.
-5. Runs Tesseract (`--lang`, `--psm`) on the mask and keeps only words above `--min-conf` confidence.
-6. Runs RapidOCR (detection + Devanagari recognition) on the original extracted frame, groups boxes into lines, and keeps lines above `--min-conf-rapid`.
+4. Tight-crops to the text region (unless `--no-tight-crop`), deskews (unless `--no-deskew`), builds the selected preprocessing variant (`--preprocess-variant`), removes a small border margin, and upscales.
+5. Runs Tesseract (`--lang`, `--psm`/`--psms`) on the processed image and keeps words above `--min-conf`; line/word boxes are preserved and multiple PSM runs are merged per line.
+6. Runs RapidOCR (detection + Devanagari recognition) on the tight text frame, groups boxes into lines, and keeps lines above `--min-conf-rapid`.
 7. Runs a third Tesseract pass with the `tessdata_best` Hindi model on every slide.
-8. Aligns lines from all three OCR results by vertical position, adjudicates differences by majority vote and then heuristic tie-break (completeness, confidence, containment), and records every decision.
-9. Cleans OCR lines and merges consecutive near-identical slides (`--dedupe-threshold`).
-10. Writes merged/timestamped transcripts plus `ocr_comparison.json` and `disagreement_report.txt`.
+8. Aligns lines from all OCR passes by geometry and text using sequence alignment, adjudicates differences by majority vote, weighted character consensus, or calibrated heuristic tie-break, and records every decision.
+9. Retries Tesseract with an alternate preprocessing variant when cross-engine agreement is low, keeping the retry if agreement improves.
+10. Applies conservative Hindi post-correction (pattern cleanup plus restricted lexicon confusion-pair repair), cleans OCR lines, and merges consecutive/near-duplicate slides (`--dedupe-threshold`).
+11. Writes merged/timestamped transcripts plus `ocr_comparison.json` and `disagreement_report.txt`.
 
 ## Tips
 
 - Cropping to just the text box gives much cleaner OCR than full-frame, especially when the video also shows a speaker, logos, or moving backgrounds.
 - `--text-color yellow,white` is usually cleaner than `auto` when your slides use known colours. Use `auto` when colours vary.
 - If slides change slowly with fades, increase `--interval` or lower `--change-threshold` slightly.
-- If a slide's text is missed, try `--scale 3`, `--psm 6` (default), or a tighter `--crop`.
+- If a slide's text is missed, try `--preprocess-variant gray` or `--adaptive`, `--psms 4,6`, or a tighter `--crop`.
+- Use `--post-correct patterns` if lexicon repair ever over-corrects; use `--post-correct off` for raw adjudicated text.
 - OCR is not perfect; expect occasional spelling errors or stray short lines.
+
+## Benchmark
+
+`benchmark/labeled_lines.jsonl` contains 100 manually corrected lines (Tesseract/RapidOCR/Tesseract-best candidates and final output).
+Evaluate CER for engines, adjudication decisions, and per-video results:
+
+```bash
+python3 benchmark/evaluate.py --output benchmark/metrics.json
+python3 benchmark/evaluate.py --post-correct lexicon --output benchmark/postcorrect_metrics.json
+```
 
 ## Limitations
 
