@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-23T07:40:08Z
+- Updated: 2026-12-23T07:56:57Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -91,7 +91,7 @@
 | pending | 2018-12-07 | 35:47 | [SHutf4-AKXY](https://www.youtube.com/watch?v=SHutf4-AKXY) | प्रभु मेरे अपने हैं- सबकुछ प्रभु का है (4अ) - Swami Sharnanandji ka pravachan 4a | - |
 | pending | 2018-12-07 | 30:04 | [MitElhCLMhM](https://www.youtube.com/watch?v=MitElhCLMhM) | काम आ जाओ- कुछ न चाहो 3(b) - Swami Sharnanandji ka pravachan 3B | - |
 | pending | 2018-12-06 | 30:01 | [WxDe-6UR1m4](https://www.youtube.com/watch?v=WxDe-6UR1m4) | मेरा कुछ नहीं है- मुझे कुछ नहीं चाहिये - Swami Sharnanandji ka pravachan 3a | - |
-| pending | 2018-12-04 | 28:13 | [EnRusS1VYGA](https://www.youtube.com/watch?v=EnRusS1VYGA) | हरि: आश्रय और विश्राम 2(ब) Swami Sharnanandji ka pravachan 2B | - |
+| done | 2018-12-04 | 28:13 | [EnRusS1VYGA](https://www.youtube.com/watch?v=EnRusS1VYGA) | हरि: आश्रय और विश्राम 2(ब) Swami Sharnanandji ka pravachan 2B | [txt](EnRusS1VYGA/transcript.txt) |
 | done | 2018-12-02 | 28:49 | [s1ugw_rDs1w](https://www.youtube.com/watch?v=s1ugw_rDs1w) | स्वामी श्रीशरणानन्दजी महाराजी का परिचय-देवकीमाँ Swami Sharnanand Ji Maharaj introduction by Devakiji | [txt](s1ugw_rDs1w/transcript.txt) |
 | done | 2018-12-02 | 26:55 | [fhRDgjQAsvw](https://www.youtube.com/watch?v=fhRDgjQAsvw) | राग-रहित होना-अचाह होना - 1B Swami Sharnanand Ji Maharaj ji ka pravachan | [txt](fhRDgjQAsvw/transcript.txt) |
 | done | 2018-12-02 | 29:08 | [Y7Yz2C3i3CM](https://www.youtube.com/watch?v=Y7Yz2C3i3CM) | सेवासे अचाह-अप्रयत्न की सामर्थ्य  2(अ) Swami Sharnanand ji ka pravachan | [txt](Y7Yz2C3i3CM/transcript.txt) |

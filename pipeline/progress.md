@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-23T07:40:08Z
+- Last updated: 2026-12-23T07:56:57Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 4 |
-| Pending (eligible) | 82 |
+| Done | 5 |
+| Pending (eligible) | 81 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -106,7 +106,7 @@
 | pending | 2018-12-07 | 35:47 | [SHutf4-AKXY](https://www.youtube.com/watch?v=SHutf4-AKXY) | प्रभु मेरे अपने हैं- सबकुछ प्रभु का है (4अ) - Swami Sharnanandji ka pravachan 4a | queued |
 | pending | 2018-12-07 | 30:04 | [MitElhCLMhM](https://www.youtube.com/watch?v=MitElhCLMhM) | काम आ जाओ- कुछ न चाहो 3(b) - Swami Sharnanandji ka pravachan 3B | queued |
 | pending | 2018-12-06 | 30:01 | [WxDe-6UR1m4](https://www.youtube.com/watch?v=WxDe-6UR1m4) | मेरा कुछ नहीं है- मुझे कुछ नहीं चाहिये - Swami Sharnanandji ka pravachan 3a | queued |
-| pending | 2018-12-04 | 28:13 | [EnRusS1VYGA](https://www.youtube.com/watch?v=EnRusS1VYGA) | हरि: आश्रय और विश्राम 2(ब) Swami Sharnanandji ka pravachan 2B | queued |
+| done | 2018-12-04 | 28:13 | [EnRusS1VYGA](https://www.youtube.com/watch?v=EnRusS1VYGA) | हरि: आश्रय और विश्राम 2(ब) Swami Sharnanandji ka pravachan 2B | 82 slides, processed 2026-12-23T07:56:57Z |
 | done | 2018-12-02 | 28:49 | [s1ugw_rDs1w](https://www.youtube.com/watch?v=s1ugw_rDs1w) | स्वामी श्रीशरणानन्दजी महाराजी का परिचय-देवकीमाँ Swami Sharnanand Ji Maharaj introduction by Devakiji | 59 slides, processed 2026-12-23T06:43:33Z |
 | done | 2018-12-02 | 26:55 | [fhRDgjQAsvw](https://www.youtube.com/watch?v=fhRDgjQAsvw) | राग-रहित होना-अचाह होना - 1B Swami Sharnanand Ji Maharaj ji ka pravachan | 45 slides, processed 2026-12-22T20:40:48Z |
 | done | 2018-12-02 | 29:08 | [Y7Yz2C3i3CM](https://www.youtube.com/watch?v=Y7Yz2C3i3CM) | सेवासे अचाह-अप्रयत्न की सामर्थ्य  2(अ) Swami Sharnanand ji ka pravachan | 57 slides, processed 2026-12-22T20:21:39Z |
