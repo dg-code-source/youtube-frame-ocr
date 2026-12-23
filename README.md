@@ -23,8 +23,10 @@ Typical use case: discourse/lecture/pravachan videos where the speaker's text is
 - Low-agreement retry using an alternate preprocessing variant
 - Conservative Devanagari post-correction using a bundled Hindi lexicon (`models/hindi_dict/hi_IN.dic`)
 - Cross-slide deduplication and repeated title-card removal
+- Gemini OCR feedback import/overlay: corrected discourse text is applied while raw OCR is preserved
 - Outputs:
-  - `transcript.txt` — single merged document
+  - `transcript.txt` — single merged document (corrected version when Gemini feedback exists)
+  - `transcript_ocr.txt` — original OCR transcript retained when feedback is applied
   - `transcript_timestamped.txt` — slides with `[MM:SS]` timestamps
   - `slides.json` — per-slide metadata and text
   - `ocr_comparison.json` — per-slide Tesseract/RapidOCR/Tesseract-best texts, confidences, decisions and reasons
@@ -159,6 +161,24 @@ Evaluate CER for engines, adjudication decisions, and per-video results:
 python3 benchmark/evaluate.py --output benchmark/metrics.json
 python3 benchmark/evaluate.py --post-correct lexicon --output benchmark/postcorrect_metrics.json
 ```
+
+## Gemini OCR feedback
+
+Import a shared Gemini chat that corrects an OCR transcript:
+
+```bash
+python3 gemini_feedback.py apply --video-id Y7Yz2C3i3CM --url "https://share.gemini.google/..."
+```
+
+The command extracts the embedded Gemini conversation, detects the target video when `--video-id` is omitted,
+stores the full feedback (corrected text, notes, source URL) in `feedback/<video_id>.json` plus a short
+`feedback/<video_id>.md`, and overlays the corrected text onto `transcripts/<video_id>/transcript.txt`.
+The raw OCR text is preserved as `transcript_ocr.txt`; `videos.json`, the index, and
+`master_transcripts.txt` are refreshed automatically. Existing feedback is reapplied whenever the pipeline
+re-syncs transcript artifacts, so a later pipeline run will not overwrite corrections.
+
+Saved share HTML or plain corrected text files are also accepted with `--file` (or as the positional source).
+Use `--turn` to select a specific Gemini conversation turn and `--no-sync` to only save feedback.
 
 ## Limitations
 

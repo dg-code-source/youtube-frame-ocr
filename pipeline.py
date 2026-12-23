@@ -16,6 +16,8 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
+import gemini_feedback
+
 REPO_DIR = Path(__file__).resolve().parent
 DEFAULT_CONFIG = REPO_DIR / "pipeline" / "config.json"
 DEFAULT_STATE = REPO_DIR / "pipeline" / "state.json"
@@ -332,6 +334,9 @@ def rebuild_master(output_root, state, current_year):
             log("Warning: missing transcript for completed video %s: %s" % (v["id"], transcript_path))
             continue
         text = transcript_path.read_text(encoding="utf-8")
+        feedback = gemini_feedback.load_feedback(v["id"])
+        if feedback:
+            text = gemini_feedback.build_corrected_transcript(text, feedback)
         body = text
         marker = "=" * 60
         if marker in text:
@@ -384,16 +389,31 @@ def sync_text_artifacts(output_root, state, config, current_year, enabled=True):
             "slides": v.get("slides") if st == "done" else None,
             "processed_at": v.get("processed_at") if st == "done" else None,
             "ocr_language": v.get("ocr_language") if st == "done" else None,
+            "ocr_corrected": False,
         }
+        feedback = gemini_feedback.load_feedback(vid) if st == "done" else None
+        if feedback:
+            rec["ocr_corrected"] = True
+            rec["correction_source"] = feedback.get("url") or feedback.get("source")
+            if feedback.get("conversation_title"):
+                rec["correction_title"] = feedback["conversation_title"]
         for key, filename in names.items():
             target = REPO_DIR / rel_dir / filename
             if st == "done":
                 src = output_root / vid / filename
-                if src.is_file():
-                    dst = target
-                    dst.parent.mkdir(parents=True, exist_ok=True)
-                    write_text_atomic(dst, src.read_text(encoding="utf-8"))
-                    exported.append(dst)
+                if key == "transcript" and feedback and src.is_file():
+                    raw_text = src.read_text(encoding="utf-8")
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    write_text_atomic(target, gemini_feedback.build_corrected_transcript(raw_text, feedback))
+                    exported.append(target)
+                    raw_target = REPO_DIR / rel_dir / "transcript_ocr.txt"
+                    write_text_atomic(raw_target, raw_text)
+                    exported.append(raw_target)
+                    rec["transcript_ocr"] = (rel_dir / "transcript_ocr.txt").as_posix()
+                elif src.is_file():
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    write_text_atomic(target, src.read_text(encoding="utf-8"))
+                    exported.append(target)
                 if target.is_file():
                     rec[key] = (rel_dir / filename).as_posix()
                 else:
