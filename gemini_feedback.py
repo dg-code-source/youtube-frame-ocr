@@ -117,7 +117,7 @@ def parse_gemini_html(html, turn_index=-1):
     notes_nodes = []
     for i, text in enumerate(body_nodes):
         if re.match(
-            r"^(notes?|corrections?|changes?|ocr notes?|notable fixes|fixes?|items to verify|verification notes)\b",
+            r"^(notes?|corrections?|changes?|ocr notes?|notable fixes|fixes?|items to verify|verification notes|key corrections|verified against|timestamp notes|missing frames)\b",
             text.strip(), re.I,
         ) or "Notes on OCR" in text:
             notes_nodes = body_nodes[i:]
@@ -125,7 +125,7 @@ def parse_gemini_html(html, turn_index=-1):
             break
     corrected = "\n\n".join(body_nodes).strip()
     corrected = re.sub(
-        r"^(?:corrected|cleaned|proofread|revised)\s+(?:transcript|text|version)\s*\n+",
+        r"^(?:corrected|cleaned|proofread|revised)[^\n]{0,40}(?:transcript|text|version)\s*\n+",
         "", corrected, flags=re.I,
     ).strip()
     if not corrected:
