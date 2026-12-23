@@ -176,6 +176,8 @@ stores the full feedback (corrected text, notes, source URL) in `feedback/<video
 The raw OCR text is preserved as `transcript_ocr.txt`; `videos.json`, the index, and
 `master_transcripts.txt` are refreshed automatically. Existing feedback is reapplied whenever the pipeline
 re-syncs transcript artifacts, so a later pipeline run will not overwrite corrections.
+If Gemini reports a retrieval cutoff or returns a substantially shorter correction, the uncorrected raw
+tail is appended automatically and the transcript header marks the correction as partial.
 
 Saved share HTML or plain corrected text files are also accepted with `--file` (or as the positional source).
 Use `--turn` to select a specific Gemini conversation turn and `--no-sync` to only save feedback.

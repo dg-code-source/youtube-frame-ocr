@@ -116,12 +116,18 @@ def parse_gemini_html(html, turn_index=-1):
         intro = body_nodes.pop(0)
     notes_nodes = []
     for i, text in enumerate(body_nodes):
-        if re.match(r"^(notes?|corrections?|changes?|ocr notes?)\b", text.strip(), re.I) \
-                or "Notes on OCR" in text:
+        if re.match(
+            r"^(notes?|corrections?|changes?|ocr notes?|notable fixes|fixes?|items to verify|verification notes)\b",
+            text.strip(), re.I,
+        ) or "Notes on OCR" in text:
             notes_nodes = body_nodes[i:]
             body_nodes = body_nodes[:i]
             break
     corrected = "\n\n".join(body_nodes).strip()
+    corrected = re.sub(
+        r"^(?:corrected|cleaned|proofread|revised)\s+(?:transcript|text|version)\s*\n+",
+        "", corrected, flags=re.I,
+    ).strip()
     if not corrected:
         raise ValueError("No corrected transcript text found in the Gemini response")
     return {
@@ -247,6 +253,56 @@ def save_feedback(video_id, feedback):
     return path
 
 
+def _raw_body(raw_text):
+    marker = "=" * 60
+    if marker in raw_text:
+        return raw_text.split(marker, 1)[1].strip()
+    return raw_text.strip()
+
+
+def _partial_correction_tail(raw_text, corrected, notes):
+    raw_body = _raw_body(raw_text)
+    if not raw_body:
+        return ""
+    notes_lower = (notes or "").lower()
+    cutoff_hint = any(
+        phrase in notes_lower
+        for phrase in ("length cutoff", "paste the remaining", "more text after",
+                       "truncated", "cut off", "cutoff")
+    )
+    length_ratio = len(norm_text(corrected)) / max(1, len(norm_text(raw_body)))
+    if not cutoff_hint and length_ratio >= 0.85:
+        return ""
+    paragraphs = [p.strip() for p in re.split(r"\n\s*\n", corrected) if p.strip()]
+    if not paragraphs:
+        return ""
+    anchor = paragraphs[-1]
+    if len(norm_text(anchor)) < 30 and len(paragraphs) > 1:
+        anchor = paragraphs[-2] + " " + anchor
+    anchor_norm = norm_text(anchor)
+    if not anchor_norm:
+        return ""
+    raw_lines = raw_body.splitlines()
+    best_idx = -1
+    best_ratio = 0.0
+    for i, line in enumerate(raw_lines):
+        line_norm = norm_text(line)
+        if not line_norm:
+            continue
+        ratio = SequenceMatcher(None, anchor_norm, line_norm, autojunk=False).ratio()
+        if ratio > best_ratio:
+            best_ratio = ratio
+            best_idx = i
+    if best_idx < 0 or best_ratio < 0.55:
+        return ""
+    tail = "\n".join(raw_lines[best_idx + 1:]).strip()
+    if not tail:
+        return ""
+    if norm_text(tail)[:120] in norm_text(corrected):
+        return ""
+    return tail
+
+
 def build_corrected_transcript(raw_text, feedback):
     marker = "=" * 60
     title = feedback.get("conversation_title") or ""
@@ -260,12 +316,16 @@ def build_corrected_transcript(raw_text, feedback):
         header = "\n".join(header_lines).rstrip()
     else:
         header = raw_text.rstrip()
+    body = (feedback.get("corrected_text") or "").strip()
+    tail = _partial_correction_tail(raw_text, body, feedback.get("notes") or "")
     correction_lines = ["Correction: Gemini OCR feedback"]
     if title:
         correction_lines.append("Feedback title: " + title)
     if url:
         correction_lines.append("Correction source: " + url)
-    body = (feedback.get("corrected_text") or "").strip()
+    if tail:
+        correction_lines.append("Correction scope: partial; remaining raw OCR appended")
+        body = body.rstrip() + "\n\n" + tail.lstrip()
     return header + "\n" + "\n".join(correction_lines) + "\n" + marker + "\n\n" + body + "\n"
 
 
