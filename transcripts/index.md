@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T07:41:51Z
+- Updated: 2026-12-24T07:58:32Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -79,7 +79,7 @@
 | pending | 2018-12-23 | 29:05 | [cGpwuj0UUnc](https://www.youtube.com/watch?v=cGpwuj0UUnc) | Become Desireless - Do Not Fear Death 10(A) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2018-12-22 | 29:51 | [hJXSiwy7IDE](https://www.youtube.com/watch?v=hJXSiwy7IDE) | निरसता कैसे मिटे? 9(ब)  - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2018-12-21 | 30:32 | [umuEi_DPLwE](https://www.youtube.com/watch?v=umuEi_DPLwE) | उदारता-स्वाधीनता-प्रेम  9 (अ) - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2018-12-21 | 28:16 | [niReUOQXJBU](https://www.youtube.com/watch?v=niReUOQXJBU) | प्राप्त परिस्थिति के सदुपयोग से अविनाशी स्वाधीन जीवन 8(ब) - Swami Sri Sharnanand  Ji Maharaj | - |
+| done | 2018-12-21 | 28:16 | [niReUOQXJBU](https://www.youtube.com/watch?v=niReUOQXJBU) | प्राप्त परिस्थिति के सदुपयोग से अविनाशी स्वाधीन जीवन 8(ब) - Swami Sri Sharnanand  Ji Maharaj | [txt](niReUOQXJBU/transcript.txt) |
 | done | 2018-12-20 | 26:59 | [yPURF9mnpdw](https://www.youtube.com/watch?v=yPURF9mnpdw) | बल, ज्ञान तथा विश्वास कि महात्म्य 8(अ) - Swami Sri Sharnanand Ji Maharaj | [txt](yPURF9mnpdw/transcript.txt) |
 | done | 2018-12-20 | 28:14 | [9GY9ahr2lmg](https://www.youtube.com/watch?v=9GY9ahr2lmg) | श्रीकृष्ण ब्रजलीला तथा तात्पर्य  - 7(ब) Swami Sharnanand Ji Maharaj ji | [txt](9GY9ahr2lmg/transcript.txt) |
 | done | 2018-12-19 | 29:57 | [MUh64jM-i7U](https://www.youtube.com/watch?v=MUh64jM-i7U) | प्रेमियोंमें अपना संकल्प नहीं होता 7 (अ) - Swami Sharnanand Ji Maharaj ji | [txt](MUh64jM-i7U/transcript.txt) |
