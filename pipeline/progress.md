@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-24T04:48:19Z
+- Last updated: 2026-12-24T05:13:37Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 7 |
-| Pending (eligible) | 79 |
+| Done | 8 |
+| Pending (eligible) | 78 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -103,7 +103,7 @@
 | pending | 2018-12-11 | 24:44 | [jlVC20JYH7s](https://www.youtube.com/watch?v=jlVC20JYH7s) | हमें जो चाहिए वह सृष्टि के आश्रित नहीं है (5ब) - Swami Sharnanand Ji Maharaj ji ka pravachan | queued |
 | pending | 2018-12-10 | 35:14 | [0-IN_0_YeqU](https://www.youtube.com/watch?v=0-IN_0_YeqU) | काल्पनिक ममता तोड़के वास्तविक आत्मीयता अपनायें (5अ)  - Swami Sharnanandji ka pravachan 5a | queued |
 | pending | 2018-12-08 | 23:50 | [XDeNE4FyHhc](https://www.youtube.com/watch?v=XDeNE4FyHhc) | दृश्य से विमुख होते ही भूलजनित भिन्नताका नाश।(4b) - Swami Sharnanandji ka pravachan 4b | queued |
-| pending | 2018-12-07 | 35:47 | [SHutf4-AKXY](https://www.youtube.com/watch?v=SHutf4-AKXY) | प्रभु मेरे अपने हैं- सबकुछ प्रभु का है (4अ) - Swami Sharnanandji ka pravachan 4a | queued |
+| done | 2018-12-07 | 35:47 | [SHutf4-AKXY](https://www.youtube.com/watch?v=SHutf4-AKXY) | प्रभु मेरे अपने हैं- सबकुछ प्रभु का है (4अ) - Swami Sharnanandji ka pravachan 4a | 60 slides, processed 2026-12-24T05:13:37Z |
 | done | 2018-12-07 | 30:04 | [MitElhCLMhM](https://www.youtube.com/watch?v=MitElhCLMhM) | काम आ जाओ- कुछ न चाहो 3(b) - Swami Sharnanandji ka pravachan 3B | 73 slides, processed 2026-12-24T04:48:19Z |
 | done | 2018-12-06 | 30:01 | [WxDe-6UR1m4](https://www.youtube.com/watch?v=WxDe-6UR1m4) | मेरा कुछ नहीं है- मुझे कुछ नहीं चाहिये - Swami Sharnanandji ka pravachan 3a | 88 slides, processed 2026-12-24T04:30:24Z |
 | done | 2018-12-04 | 28:13 | [EnRusS1VYGA](https://www.youtube.com/watch?v=EnRusS1VYGA) | हरि: आश्रय और विश्राम 2(ब) Swami Sharnanandji ka pravachan 2B | 82 slides, processed 2026-12-23T07:56:57Z |
