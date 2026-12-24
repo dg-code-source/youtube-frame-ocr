@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T10:47:22Z
+- Updated: 2026-12-24T11:02:34Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -67,7 +67,7 @@
 | pending | 2019-01-16 | 27:35 | [AHHYqFLWCqI](https://www.youtube.com/watch?v=AHHYqFLWCqI) | Yoga-Enlightenment-Love 17 (B) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-15 | 25:48 | [Izz8yaJ2ul4](https://www.youtube.com/watch?v=Izz8yaJ2ul4) | We Should Not Say Things We Wouldn't Want Said to Ourselves (16b) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-13 | 27:31 | [GMWo2W9fxcM](https://www.youtube.com/watch?v=GMWo2W9fxcM) | इन्द्रियज्ञान-बुद्धिज्ञानका प्रभाव 16 (अ) - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2019-01-07 | 28:14 | [66ojwTehdUU](https://www.youtube.com/watch?v=66ojwTehdUU) | अपने सुख-दु:ख का कारण दूसरों को न मानें 15 (ब)    - Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2019-01-07 | 28:14 | [66ojwTehdUU](https://www.youtube.com/watch?v=66ojwTehdUU) | अपने सुख-दु:ख का कारण दूसरों को न मानें 15 (ब)    - Swami Sri Sharnanand Ji Maharaj | [txt](66ojwTehdUU/transcript.txt) |
 | done | 2019-01-02 | 27:43 | [VqNQBdXIMis](https://www.youtube.com/watch?v=VqNQBdXIMis) | सुख-दु:ख मंगलमय विधानसे निर्मित परिस्थिति है 15(अ)  - Swami Sri Sharnanand Ji Maharaj | [txt](VqNQBdXIMis/transcript.txt) |
 | done | 2018-12-27 | 27:55 | [bbpPG6pcXHQ](https://www.youtube.com/watch?v=bbpPG6pcXHQ) | प्रवृति-निवृति-शरणागति द्वारा चिरविश्राम 14(ब)  - Swami Sri Sharnanand Ji Maharaj | [txt](bbpPG6pcXHQ/transcript.txt) |
 | done | 2018-12-26 | 21:00 | [qesL8y_7pLg](https://www.youtube.com/watch?v=qesL8y_7pLg) | The need for service, Mahaprayan message 12(b) - Swami Sri Sharnanand Ji Maharaj | [txt](qesL8y_7pLg/transcript.txt) |
