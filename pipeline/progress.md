@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-24T09:09:36Z
+- Last updated: 2026-12-24T09:33:43Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 22 |
-| Pending (eligible) | 64 |
+| Done | 23 |
+| Pending (eligible) | 63 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -88,7 +88,7 @@
 | pending | 2018-12-26 | 21:00 | [qesL8y_7pLg](https://www.youtube.com/watch?v=qesL8y_7pLg) | The need for service, Mahaprayan message 12(b) - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2018-12-26 | 28:47 | [V7mDWZePbyE](https://www.youtube.com/watch?v=V7mDWZePbyE) | शान्ति का सम्पादन करें- मूक सत्संग करें 14 (अ) - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2018-12-26 | 25:37 | [-DKw34cOF0s](https://www.youtube.com/watch?v=-DKw34cOF0s) | मिला हुआ अपने लिए नहीं 12(अ) - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2018-12-25 | 27:55 | [av3vhQxXY2I](https://www.youtube.com/watch?v=av3vhQxXY2I) | सुख-दु:ख के सदुपयोग से रसरुप जीवन 10(ब) - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2018-12-25 | 27:55 | [av3vhQxXY2I](https://www.youtube.com/watch?v=av3vhQxXY2I) | सुख-दु:ख के सदुपयोग से रसरुप जीवन 10(ब) - Swami Sri Sharnanand Ji Maharaj | 57 slides, processed 2026-12-24T09:33:43Z |
 | done | 2018-12-25 | 30:14 | [9rvRhPzF9_o](https://www.youtube.com/watch?v=9rvRhPzF9_o) | काम का नाश 11a  - Swami Sri Sharnanand Ji Maharaj | 48 slides, processed 2026-12-24T09:09:36Z |
 | done | 2018-12-25 | 25:14 | [3Wsf3XJ-3Bc](https://www.youtube.com/watch?v=3Wsf3XJ-3Bc) | स्वधर्म-शरीरधर्म (11ब) - Swami Sri Sharnanand Ji Maharaj | 44 slides, processed 2026-12-24T08:58:39Z |
 | done | 2018-12-23 | 29:05 | [cGpwuj0UUnc](https://www.youtube.com/watch?v=cGpwuj0UUnc) | Become Desireless - Do Not Fear Death 10(A) - Swami Sri Sharnanand Ji Maharaj | 60 slides, processed 2026-12-24T08:44:42Z |
