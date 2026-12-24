@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T06:17:29Z
+- Updated: 2026-12-24T06:37:04Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -83,7 +83,7 @@
 | pending | 2018-12-20 | 26:59 | [yPURF9mnpdw](https://www.youtube.com/watch?v=yPURF9mnpdw) | बल, ज्ञान तथा विश्वास कि महात्म्य 8(अ) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2018-12-20 | 28:14 | [9GY9ahr2lmg](https://www.youtube.com/watch?v=9GY9ahr2lmg) | श्रीकृष्ण ब्रजलीला तथा तात्पर्य  - 7(ब) Swami Sharnanand Ji Maharaj ji | - |
 | pending | 2018-12-19 | 29:57 | [MUh64jM-i7U](https://www.youtube.com/watch?v=MUh64jM-i7U) | प्रेमियोंमें अपना संकल्प नहीं होता 7 (अ) - Swami Sharnanand Ji Maharaj ji | - |
-| pending | 2018-12-18 | 27:23 | [aH100kbvqpk](https://www.youtube.com/watch?v=aH100kbvqpk) | हम अपनी दृष्टि में कैसे है?(6ब ) - Swami Sharnanand Ji Maharaj ji ka pravachan | - |
+| done | 2018-12-18 | 27:23 | [aH100kbvqpk](https://www.youtube.com/watch?v=aH100kbvqpk) | हम अपनी दृष्टि में कैसे है?(6ब ) - Swami Sharnanand Ji Maharaj ji ka pravachan | [txt](aH100kbvqpk/transcript.txt) |
 | done | 2018-12-18 | 27:14 | [82hIae9aLUk](https://www.youtube.com/watch?v=82hIae9aLUk) | सत्तारुपसे परमात्मा ही परमात्मा है (6अ ) - Swami Sharnanand Ji Maharaj ji ka pravachan | [txt](82hIae9aLUk/transcript.txt) |
 | done | 2018-12-11 | 24:44 | [jlVC20JYH7s](https://www.youtube.com/watch?v=jlVC20JYH7s) | हमें जो चाहिए वह सृष्टि के आश्रित नहीं है (5ब) - Swami Sharnanand Ji Maharaj ji ka pravachan | [txt](jlVC20JYH7s/transcript.txt) |
 | done | 2018-12-10 | 35:14 | [0-IN_0_YeqU](https://www.youtube.com/watch?v=0-IN_0_YeqU) | काल्पनिक ममता तोड़के वास्तविक आत्मीयता अपनायें (5अ)  - Swami Sharnanandji ka pravachan 5a | [txt](0-IN_0_YeqU/transcript.txt) |
