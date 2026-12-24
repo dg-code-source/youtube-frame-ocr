@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T10:08:17Z
+- Updated: 2026-12-24T10:19:02Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -70,7 +70,7 @@
 | pending | 2019-01-07 | 28:14 | [66ojwTehdUU](https://www.youtube.com/watch?v=66ojwTehdUU) | अपने सुख-दु:ख का कारण दूसरों को न मानें 15 (ब)    - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-02 | 27:43 | [VqNQBdXIMis](https://www.youtube.com/watch?v=VqNQBdXIMis) | सुख-दु:ख मंगलमय विधानसे निर्मित परिस्थिति है 15(अ)  - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2018-12-27 | 27:55 | [bbpPG6pcXHQ](https://www.youtube.com/watch?v=bbpPG6pcXHQ) | प्रवृति-निवृति-शरणागति द्वारा चिरविश्राम 14(ब)  - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2018-12-26 | 21:00 | [qesL8y_7pLg](https://www.youtube.com/watch?v=qesL8y_7pLg) | The need for service, Mahaprayan message 12(b) - Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2018-12-26 | 21:00 | [qesL8y_7pLg](https://www.youtube.com/watch?v=qesL8y_7pLg) | The need for service, Mahaprayan message 12(b) - Swami Sri Sharnanand Ji Maharaj | [txt](qesL8y_7pLg/transcript.txt) |
 | done | 2018-12-26 | 28:47 | [V7mDWZePbyE](https://www.youtube.com/watch?v=V7mDWZePbyE) | शान्ति का सम्पादन करें- मूक सत्संग करें 14 (अ) - Swami Sri Sharnanand Ji Maharaj | [txt](V7mDWZePbyE/transcript.txt) |
 | done | 2018-12-26 | 25:37 | [-DKw34cOF0s](https://www.youtube.com/watch?v=-DKw34cOF0s) | मिला हुआ अपने लिए नहीं 12(अ) - Swami Sri Sharnanand Ji Maharaj | [txt](-DKw34cOF0s/transcript.txt) |
 | done | 2018-12-25 | 27:55 | [av3vhQxXY2I](https://www.youtube.com/watch?v=av3vhQxXY2I) | सुख-दु:ख के सदुपयोग से रसरुप जीवन 10(ब) - Swami Sri Sharnanand Ji Maharaj | [txt](av3vhQxXY2I/transcript.txt) |
