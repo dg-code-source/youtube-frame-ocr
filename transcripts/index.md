@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T08:14:51Z
+- Updated: 2026-12-24T08:29:19Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -77,7 +77,7 @@
 | pending | 2018-12-25 | 30:14 | [9rvRhPzF9_o](https://www.youtube.com/watch?v=9rvRhPzF9_o) | काम का नाश 11a  - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2018-12-25 | 25:14 | [3Wsf3XJ-3Bc](https://www.youtube.com/watch?v=3Wsf3XJ-3Bc) | स्वधर्म-शरीरधर्म (11ब) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2018-12-23 | 29:05 | [cGpwuj0UUnc](https://www.youtube.com/watch?v=cGpwuj0UUnc) | Become Desireless - Do Not Fear Death 10(A) - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2018-12-22 | 29:51 | [hJXSiwy7IDE](https://www.youtube.com/watch?v=hJXSiwy7IDE) | निरसता कैसे मिटे? 9(ब)  - Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2018-12-22 | 29:51 | [hJXSiwy7IDE](https://www.youtube.com/watch?v=hJXSiwy7IDE) | निरसता कैसे मिटे? 9(ब)  - Swami Sri Sharnanand Ji Maharaj | [txt](hJXSiwy7IDE/transcript.txt) |
 | done | 2018-12-21 | 30:32 | [umuEi_DPLwE](https://www.youtube.com/watch?v=umuEi_DPLwE) | उदारता-स्वाधीनता-प्रेम  9 (अ) - Swami Sri Sharnanand Ji Maharaj | [txt](umuEi_DPLwE/transcript.txt) |
 | done | 2018-12-21 | 28:16 | [niReUOQXJBU](https://www.youtube.com/watch?v=niReUOQXJBU) | प्राप्त परिस्थिति के सदुपयोग से अविनाशी स्वाधीन जीवन 8(ब) - Swami Sri Sharnanand  Ji Maharaj | [txt](niReUOQXJBU/transcript.txt) |
 | done | 2018-12-20 | 26:59 | [yPURF9mnpdw](https://www.youtube.com/watch?v=yPURF9mnpdw) | बल, ज्ञान तथा विश्वास कि महात्म्य 8(अ) - Swami Sri Sharnanand Ji Maharaj | [txt](yPURF9mnpdw/transcript.txt) |

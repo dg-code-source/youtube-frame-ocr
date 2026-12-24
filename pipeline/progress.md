@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-24T08:14:51Z
+- Last updated: 2026-12-24T08:29:19Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 18 |
-| Pending (eligible) | 68 |
+| Done | 19 |
+| Pending (eligible) | 67 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -92,7 +92,7 @@
 | pending | 2018-12-25 | 30:14 | [9rvRhPzF9_o](https://www.youtube.com/watch?v=9rvRhPzF9_o) | काम का नाश 11a  - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2018-12-25 | 25:14 | [3Wsf3XJ-3Bc](https://www.youtube.com/watch?v=3Wsf3XJ-3Bc) | स्वधर्म-शरीरधर्म (11ब) - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2018-12-23 | 29:05 | [cGpwuj0UUnc](https://www.youtube.com/watch?v=cGpwuj0UUnc) | Become Desireless - Do Not Fear Death 10(A) - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2018-12-22 | 29:51 | [hJXSiwy7IDE](https://www.youtube.com/watch?v=hJXSiwy7IDE) | निरसता कैसे मिटे? 9(ब)  - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2018-12-22 | 29:51 | [hJXSiwy7IDE](https://www.youtube.com/watch?v=hJXSiwy7IDE) | निरसता कैसे मिटे? 9(ब)  - Swami Sri Sharnanand Ji Maharaj | 40 slides, processed 2026-12-24T08:29:19Z |
 | done | 2018-12-21 | 30:32 | [umuEi_DPLwE](https://www.youtube.com/watch?v=umuEi_DPLwE) | उदारता-स्वाधीनता-प्रेम  9 (अ) - Swami Sri Sharnanand Ji Maharaj | 40 slides, processed 2026-12-24T08:14:51Z |
 | done | 2018-12-21 | 28:16 | [niReUOQXJBU](https://www.youtube.com/watch?v=niReUOQXJBU) | प्राप्त परिस्थिति के सदुपयोग से अविनाशी स्वाधीन जीवन 8(ब) - Swami Sri Sharnanand  Ji Maharaj | 48 slides, processed 2026-12-24T07:58:32Z |
 | done | 2018-12-20 | 26:59 | [yPURF9mnpdw](https://www.youtube.com/watch?v=yPURF9mnpdw) | बल, ज्ञान तथा विश्वास कि महात्म्य 8(अ) - Swami Sri Sharnanand Ji Maharaj | 52 slides, processed 2026-12-24T07:41:51Z |
