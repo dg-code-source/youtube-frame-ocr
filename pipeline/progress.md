@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-24T23:29:25Z
+- Last updated: 2026-12-24T23:37:17Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 41 |
-| Pending (eligible) | 45 |
+| Done | 42 |
+| Pending (eligible) | 44 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -69,7 +69,7 @@
 | pending | 2019-01-24 | 29:33 | [mnje25wxYbY](https://www.youtube.com/watch?v=mnje25wxYbY) | जाने हुए असत्‌ को प्रकट करें - 22 (ब)  - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-01-24 | 22:11 | [_5AmbRgeUbc](https://www.youtube.com/watch?v=_5AmbRgeUbc) | किये हुएकी आसक्ति हमें विश्राम नहीं देती। 23(अ)  - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-01-24 | 31:44 | [LLq3iMZoYYM](https://www.youtube.com/watch?v=LLq3iMZoYYM) | There Is No Intelligence in "Is"—There Is Intelligence in "Not". 23(B) - Swami Sri Sharnanand Ji ... | queued |
-| pending | 2019-01-23 | 23:32 | [z-3LuvP0dns](https://www.youtube.com/watch?v=z-3LuvP0dns) | Preaching service should be minimized 21(b) - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2019-01-23 | 23:32 | [z-3LuvP0dns](https://www.youtube.com/watch?v=z-3LuvP0dns) | Preaching service should be minimized 21(b) - Swami Sri Sharnanand Ji Maharaj | 34 slides, processed 2026-12-24T23:37:17Z |
 | done | 2019-01-23 | 30:30 | [gw2949Ekjf0](https://www.youtube.com/watch?v=gw2949Ekjf0) | Knowing the impossible is the ultimate means. 22(a) - Swami Sri Sharnanand Ji Maharaj | 46 slides, processed 2026-12-24T23:29:25Z |
 | done | 2019-01-23 | 28:20 | [grxAtyaF2QA](https://www.youtube.com/watch?v=grxAtyaF2QA) | All desires (Kama) are to be eradicated, not fulfilled 21 (A) - Swami Sri Sharnanand Ji Maharaj | 46 slides, processed 2026-12-24T23:16:46Z |
 | done | 2019-01-20 | 29:39 | [O8-5GMzim7U](https://www.youtube.com/watch?v=O8-5GMzim7U) | सेवाका अर्थ किसीका दु:ख मिटाना नहीं है, अपना सुख बाँटना है  20 (ब) | 46 slides, processed 2026-12-24T23:05:39Z |
