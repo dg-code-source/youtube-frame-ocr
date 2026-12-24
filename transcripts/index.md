@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T22:16:02Z
+- Updated: 2026-12-24T22:31:49Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -59,7 +59,7 @@
 | pending | 2019-01-23 | 28:20 | [grxAtyaF2QA](https://www.youtube.com/watch?v=grxAtyaF2QA) | All desires (Kama) are to be eradicated, not fulfilled 21 (A) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-20 | 29:39 | [O8-5GMzim7U](https://www.youtube.com/watch?v=O8-5GMzim7U) | सेवाका अर्थ किसीका दु:ख मिटाना नहीं है, अपना सुख बाँटना है  20 (ब) | - |
 | pending | 2019-01-19 | 29:16 | [CIUOh_Yc_gM](https://www.youtube.com/watch?v=CIUOh_Yc_gM) | Truth Is Found By Not Considering Material Things As One's Own 19 (B) - Swami Sri Sharnanand Ji M... | - |
-| pending | 2019-01-19 | 30:05 | [BZxEf_qdUrs](https://www.youtube.com/watch?v=BZxEf_qdUrs) | प्राप्त-परिस्थिति साधन-सामग्री है। 20 (अ) -   Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2019-01-19 | 30:05 | [BZxEf_qdUrs](https://www.youtube.com/watch?v=BZxEf_qdUrs) | प्राप्त-परिस्थिति साधन-सामग्री है। 20 (अ) -   Swami Sri Sharnanand Ji Maharaj | [txt](BZxEf_qdUrs/transcript.txt) |
 | done | 2019-01-18 | 29:45 | [ylo3QdoXqkU](https://www.youtube.com/watch?v=ylo3QdoXqkU) | संकल्प पूर्ति और निवृति के  अतीत भी जीवन है (18 b)  -  Swami Sri Sharnanand Ji Maharaj | [txt](ylo3QdoXqkU/transcript.txt) |
 | done | 2019-01-18 | 28:06 | [GDjds5Q1jhg](https://www.youtube.com/watch?v=GDjds5Q1jhg) | अपने जाने हुए असत्‌ के त्यागसे वर्तमानमें सिद्धि (19a) -   Swami Sri Sharnanand Ji Maharaj | [txt](GDjds5Q1jhg/transcript.txt) |
 | done | 2019-01-17 | 29:56 | [rAGTdmkFIN0](https://www.youtube.com/watch?v=rAGTdmkFIN0) | Surrender All Your Resolves to Your Confidant (18a) - Swami Sri Sharnanand Ji Maharaj | [txt](rAGTdmkFIN0/transcript.txt) |
