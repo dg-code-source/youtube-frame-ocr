@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-24T22:00:06Z
+- Last updated: 2026-12-24T22:16:02Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 35 |
-| Pending (eligible) | 51 |
+| Done | 36 |
+| Pending (eligible) | 50 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -75,7 +75,7 @@
 | pending | 2019-01-20 | 29:39 | [O8-5GMzim7U](https://www.youtube.com/watch?v=O8-5GMzim7U) | सेवाका अर्थ किसीका दु:ख मिटाना नहीं है, अपना सुख बाँटना है  20 (ब) | queued |
 | pending | 2019-01-19 | 29:16 | [CIUOh_Yc_gM](https://www.youtube.com/watch?v=CIUOh_Yc_gM) | Truth Is Found By Not Considering Material Things As One's Own 19 (B) - Swami Sri Sharnanand Ji M... | queued |
 | pending | 2019-01-19 | 30:05 | [BZxEf_qdUrs](https://www.youtube.com/watch?v=BZxEf_qdUrs) | प्राप्त-परिस्थिति साधन-सामग्री है। 20 (अ) -   Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2019-01-18 | 29:45 | [ylo3QdoXqkU](https://www.youtube.com/watch?v=ylo3QdoXqkU) | संकल्प पूर्ति और निवृति के  अतीत भी जीवन है (18 b)  -  Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2019-01-18 | 29:45 | [ylo3QdoXqkU](https://www.youtube.com/watch?v=ylo3QdoXqkU) | संकल्प पूर्ति और निवृति के  अतीत भी जीवन है (18 b)  -  Swami Sri Sharnanand Ji Maharaj | 47 slides, processed 2026-12-24T22:16:02Z |
 | done | 2019-01-18 | 28:06 | [GDjds5Q1jhg](https://www.youtube.com/watch?v=GDjds5Q1jhg) | अपने जाने हुए असत्‌ के त्यागसे वर्तमानमें सिद्धि (19a) -   Swami Sri Sharnanand Ji Maharaj | 41 slides, processed 2026-12-24T22:00:06Z |
 | done | 2019-01-17 | 29:56 | [rAGTdmkFIN0](https://www.youtube.com/watch?v=rAGTdmkFIN0) | Surrender All Your Resolves to Your Confidant (18a) - Swami Sri Sharnanand Ji Maharaj | 50 slides, processed 2026-12-24T21:45:01Z |
 | done | 2019-01-16 | 28:22 | [hBsY7BzO6XY](https://www.youtube.com/watch?v=hBsY7BzO6XY) | Circumstances Are Not Life (17a) - Swami Sri Sharnanand Ji Maharaj | 40 slides, processed 2026-12-24T21:13:11Z |
