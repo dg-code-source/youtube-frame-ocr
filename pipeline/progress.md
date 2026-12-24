@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-24T10:19:02Z
+- Last updated: 2026-12-24T10:34:18Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 26 |
-| Pending (eligible) | 60 |
+| Done | 27 |
+| Pending (eligible) | 59 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -84,7 +84,7 @@
 | pending | 2019-01-13 | 27:31 | [GMWo2W9fxcM](https://www.youtube.com/watch?v=GMWo2W9fxcM) | इन्द्रियज्ञान-बुद्धिज्ञानका प्रभाव 16 (अ) - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-01-07 | 28:14 | [66ojwTehdUU](https://www.youtube.com/watch?v=66ojwTehdUU) | अपने सुख-दु:ख का कारण दूसरों को न मानें 15 (ब)    - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-01-02 | 27:43 | [VqNQBdXIMis](https://www.youtube.com/watch?v=VqNQBdXIMis) | सुख-दु:ख मंगलमय विधानसे निर्मित परिस्थिति है 15(अ)  - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2018-12-27 | 27:55 | [bbpPG6pcXHQ](https://www.youtube.com/watch?v=bbpPG6pcXHQ) | प्रवृति-निवृति-शरणागति द्वारा चिरविश्राम 14(ब)  - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2018-12-27 | 27:55 | [bbpPG6pcXHQ](https://www.youtube.com/watch?v=bbpPG6pcXHQ) | प्रवृति-निवृति-शरणागति द्वारा चिरविश्राम 14(ब)  - Swami Sri Sharnanand Ji Maharaj | 48 slides, processed 2026-12-24T10:34:18Z |
 | done | 2018-12-26 | 21:00 | [qesL8y_7pLg](https://www.youtube.com/watch?v=qesL8y_7pLg) | The need for service, Mahaprayan message 12(b) - Swami Sri Sharnanand Ji Maharaj | 35 slides, processed 2026-12-24T10:19:02Z |
 | done | 2018-12-26 | 28:47 | [V7mDWZePbyE](https://www.youtube.com/watch?v=V7mDWZePbyE) | शान्ति का सम्पादन करें- मूक सत्संग करें 14 (अ) - Swami Sri Sharnanand Ji Maharaj | 43 slides, processed 2026-12-24T10:08:17Z |
 | done | 2018-12-26 | 25:37 | [-DKw34cOF0s](https://www.youtube.com/watch?v=-DKw34cOF0s) | मिला हुआ अपने लिए नहीं 12(अ) - Swami Sri Sharnanand Ji Maharaj | 41 slides, processed 2026-12-24T09:52:18Z |
