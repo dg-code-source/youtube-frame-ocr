@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T21:45:01Z
+- Updated: 2026-12-24T22:00:06Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -61,7 +61,7 @@
 | pending | 2019-01-19 | 29:16 | [CIUOh_Yc_gM](https://www.youtube.com/watch?v=CIUOh_Yc_gM) | Truth Is Found By Not Considering Material Things As One's Own 19 (B) - Swami Sri Sharnanand Ji M... | - |
 | pending | 2019-01-19 | 30:05 | [BZxEf_qdUrs](https://www.youtube.com/watch?v=BZxEf_qdUrs) | प्राप्त-परिस्थिति साधन-सामग्री है। 20 (अ) -   Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-18 | 29:45 | [ylo3QdoXqkU](https://www.youtube.com/watch?v=ylo3QdoXqkU) | संकल्प पूर्ति और निवृति के  अतीत भी जीवन है (18 b)  -  Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2019-01-18 | 28:06 | [GDjds5Q1jhg](https://www.youtube.com/watch?v=GDjds5Q1jhg) | अपने जाने हुए असत्‌ के त्यागसे वर्तमानमें सिद्धि (19a) -   Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2019-01-18 | 28:06 | [GDjds5Q1jhg](https://www.youtube.com/watch?v=GDjds5Q1jhg) | अपने जाने हुए असत्‌ के त्यागसे वर्तमानमें सिद्धि (19a) -   Swami Sri Sharnanand Ji Maharaj | [txt](GDjds5Q1jhg/transcript.txt) |
 | done | 2019-01-17 | 29:56 | [rAGTdmkFIN0](https://www.youtube.com/watch?v=rAGTdmkFIN0) | Surrender All Your Resolves to Your Confidant (18a) - Swami Sri Sharnanand Ji Maharaj | [txt](rAGTdmkFIN0/transcript.txt) |
 | done | 2019-01-16 | 28:22 | [hBsY7BzO6XY](https://www.youtube.com/watch?v=hBsY7BzO6XY) | Circumstances Are Not Life (17a) - Swami Sri Sharnanand Ji Maharaj | [txt](hBsY7BzO6XY/transcript.txt) |
 | done | 2019-01-16 | 27:35 | [AHHYqFLWCqI](https://www.youtube.com/watch?v=AHHYqFLWCqI) | Yoga-Enlightenment-Love 17 (B) - Swami Sri Sharnanand Ji Maharaj | [txt](AHHYqFLWCqI/transcript.txt) |
