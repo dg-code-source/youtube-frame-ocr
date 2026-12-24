@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T04:09:59Z
+- Updated: 2026-12-24T04:30:24Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -90,7 +90,7 @@
 | pending | 2018-12-08 | 23:50 | [XDeNE4FyHhc](https://www.youtube.com/watch?v=XDeNE4FyHhc) | दृश्य से विमुख होते ही भूलजनित भिन्नताका नाश।(4b) - Swami Sharnanandji ka pravachan 4b | - |
 | pending | 2018-12-07 | 35:47 | [SHutf4-AKXY](https://www.youtube.com/watch?v=SHutf4-AKXY) | प्रभु मेरे अपने हैं- सबकुछ प्रभु का है (4अ) - Swami Sharnanandji ka pravachan 4a | - |
 | pending | 2018-12-07 | 30:04 | [MitElhCLMhM](https://www.youtube.com/watch?v=MitElhCLMhM) | काम आ जाओ- कुछ न चाहो 3(b) - Swami Sharnanandji ka pravachan 3B | - |
-| pending | 2018-12-06 | 30:01 | [WxDe-6UR1m4](https://www.youtube.com/watch?v=WxDe-6UR1m4) | मेरा कुछ नहीं है- मुझे कुछ नहीं चाहिये - Swami Sharnanandji ka pravachan 3a | - |
+| done | 2018-12-06 | 30:01 | [WxDe-6UR1m4](https://www.youtube.com/watch?v=WxDe-6UR1m4) | मेरा कुछ नहीं है- मुझे कुछ नहीं चाहिये - Swami Sharnanandji ka pravachan 3a | [txt](WxDe-6UR1m4/transcript.txt) |
 | done | 2018-12-04 | 28:13 | [EnRusS1VYGA](https://www.youtube.com/watch?v=EnRusS1VYGA) | हरि: आश्रय और विश्राम 2(ब) Swami Sharnanandji ka pravachan 2B | [txt](EnRusS1VYGA/transcript.txt) |
 | done | 2018-12-02 | 28:49 | [s1ugw_rDs1w](https://www.youtube.com/watch?v=s1ugw_rDs1w) | Introduction to Swami Sharnanand Ji Maharaj by Devaki Maa | [txt](s1ugw_rDs1w/transcript.txt) |
 | done | 2018-12-02 | 26:55 | [fhRDgjQAsvw](https://www.youtube.com/watch?v=fhRDgjQAsvw) | राग-रहित होना-अचाह होना - 1B Swami Sharnanand Ji Maharaj ji ka pravachan | [txt](fhRDgjQAsvw/transcript.txt) |

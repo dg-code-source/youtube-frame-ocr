@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-24T04:09:59Z
+- Last updated: 2026-12-24T04:30:24Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 5 |
-| Pending (eligible) | 81 |
+| Done | 6 |
+| Pending (eligible) | 80 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -105,7 +105,7 @@
 | pending | 2018-12-08 | 23:50 | [XDeNE4FyHhc](https://www.youtube.com/watch?v=XDeNE4FyHhc) | दृश्य से विमुख होते ही भूलजनित भिन्नताका नाश।(4b) - Swami Sharnanandji ka pravachan 4b | queued |
 | pending | 2018-12-07 | 35:47 | [SHutf4-AKXY](https://www.youtube.com/watch?v=SHutf4-AKXY) | प्रभु मेरे अपने हैं- सबकुछ प्रभु का है (4अ) - Swami Sharnanandji ka pravachan 4a | queued |
 | pending | 2018-12-07 | 30:04 | [MitElhCLMhM](https://www.youtube.com/watch?v=MitElhCLMhM) | काम आ जाओ- कुछ न चाहो 3(b) - Swami Sharnanandji ka pravachan 3B | queued |
-| pending | 2018-12-06 | 30:01 | [WxDe-6UR1m4](https://www.youtube.com/watch?v=WxDe-6UR1m4) | मेरा कुछ नहीं है- मुझे कुछ नहीं चाहिये - Swami Sharnanandji ka pravachan 3a | queued |
+| done | 2018-12-06 | 30:01 | [WxDe-6UR1m4](https://www.youtube.com/watch?v=WxDe-6UR1m4) | मेरा कुछ नहीं है- मुझे कुछ नहीं चाहिये - Swami Sharnanandji ka pravachan 3a | 88 slides, processed 2026-12-24T04:30:24Z |
 | done | 2018-12-04 | 28:13 | [EnRusS1VYGA](https://www.youtube.com/watch?v=EnRusS1VYGA) | हरि: आश्रय और विश्राम 2(ब) Swami Sharnanandji ka pravachan 2B | 82 slides, processed 2026-12-23T07:56:57Z |
 | done | 2018-12-02 | 28:49 | [s1ugw_rDs1w](https://www.youtube.com/watch?v=s1ugw_rDs1w) | Introduction to Swami Sharnanand Ji Maharaj by Devaki Maa | 59 slides, processed 2026-12-23T06:43:33Z |
 | done | 2018-12-02 | 26:55 | [fhRDgjQAsvw](https://www.youtube.com/watch?v=fhRDgjQAsvw) | राग-रहित होना-अचाह होना - 1B Swami Sharnanand Ji Maharaj ji ka pravachan | 45 slides, processed 2026-12-22T20:40:48Z |
