@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T06:52:21Z
+- Updated: 2026-12-24T07:22:49Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -81,7 +81,7 @@
 | pending | 2018-12-21 | 30:32 | [umuEi_DPLwE](https://www.youtube.com/watch?v=umuEi_DPLwE) | उदारता-स्वाधीनता-प्रेम  9 (अ) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2018-12-21 | 28:16 | [niReUOQXJBU](https://www.youtube.com/watch?v=niReUOQXJBU) | प्राप्त परिस्थिति के सदुपयोग से अविनाशी स्वाधीन जीवन 8(ब) - Swami Sri Sharnanand  Ji Maharaj | - |
 | pending | 2018-12-20 | 26:59 | [yPURF9mnpdw](https://www.youtube.com/watch?v=yPURF9mnpdw) | बल, ज्ञान तथा विश्वास कि महात्म्य 8(अ) - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2018-12-20 | 28:14 | [9GY9ahr2lmg](https://www.youtube.com/watch?v=9GY9ahr2lmg) | श्रीकृष्ण ब्रजलीला तथा तात्पर्य  - 7(ब) Swami Sharnanand Ji Maharaj ji | - |
+| done | 2018-12-20 | 28:14 | [9GY9ahr2lmg](https://www.youtube.com/watch?v=9GY9ahr2lmg) | श्रीकृष्ण ब्रजलीला तथा तात्पर्य  - 7(ब) Swami Sharnanand Ji Maharaj ji | [txt](9GY9ahr2lmg/transcript.txt) |
 | done | 2018-12-19 | 29:57 | [MUh64jM-i7U](https://www.youtube.com/watch?v=MUh64jM-i7U) | प्रेमियोंमें अपना संकल्प नहीं होता 7 (अ) - Swami Sharnanand Ji Maharaj ji | [txt](MUh64jM-i7U/transcript.txt) |
 | done | 2018-12-18 | 27:23 | [aH100kbvqpk](https://www.youtube.com/watch?v=aH100kbvqpk) | हम अपनी दृष्टि में कैसे है?(6ब ) - Swami Sharnanand Ji Maharaj ji ka pravachan | [txt](aH100kbvqpk/transcript.txt) |
 | done | 2018-12-18 | 27:14 | [82hIae9aLUk](https://www.youtube.com/watch?v=82hIae9aLUk) | सत्तारुपसे परमात्मा ही परमात्मा है (6अ ) - Swami Sharnanand Ji Maharaj ji ka pravachan | [txt](82hIae9aLUk/transcript.txt) |
