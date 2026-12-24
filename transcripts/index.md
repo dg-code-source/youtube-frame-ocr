@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T05:24:58Z
+- Updated: 2026-12-24T05:45:16Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -86,7 +86,7 @@
 | pending | 2018-12-18 | 27:23 | [aH100kbvqpk](https://www.youtube.com/watch?v=aH100kbvqpk) | हम अपनी दृष्टि में कैसे है?(6ब ) - Swami Sharnanand Ji Maharaj ji ka pravachan | - |
 | pending | 2018-12-18 | 27:14 | [82hIae9aLUk](https://www.youtube.com/watch?v=82hIae9aLUk) | सत्तारुपसे परमात्मा ही परमात्मा है (6अ ) - Swami Sharnanand Ji Maharaj ji ka pravachan | - |
 | pending | 2018-12-11 | 24:44 | [jlVC20JYH7s](https://www.youtube.com/watch?v=jlVC20JYH7s) | हमें जो चाहिए वह सृष्टि के आश्रित नहीं है (5ब) - Swami Sharnanand Ji Maharaj ji ka pravachan | - |
-| pending | 2018-12-10 | 35:14 | [0-IN_0_YeqU](https://www.youtube.com/watch?v=0-IN_0_YeqU) | काल्पनिक ममता तोड़के वास्तविक आत्मीयता अपनायें (5अ)  - Swami Sharnanandji ka pravachan 5a | - |
+| done | 2018-12-10 | 35:14 | [0-IN_0_YeqU](https://www.youtube.com/watch?v=0-IN_0_YeqU) | काल्पनिक ममता तोड़के वास्तविक आत्मीयता अपनायें (5अ)  - Swami Sharnanandji ka pravachan 5a | [txt](0-IN_0_YeqU/transcript.txt) |
 | done | 2018-12-08 | 23:50 | [XDeNE4FyHhc](https://www.youtube.com/watch?v=XDeNE4FyHhc) | दृश्य से विमुख होते ही भूलजनित भिन्नताका नाश।(4b) - Swami Sharnanandji ka pravachan 4b | [txt](XDeNE4FyHhc/transcript.txt) |
 | done | 2018-12-07 | 35:47 | [SHutf4-AKXY](https://www.youtube.com/watch?v=SHutf4-AKXY) | प्रभु मेरे अपने हैं- सबकुछ प्रभु का है (4अ) - Swami Sharnanandji ka pravachan 4a | [txt](SHutf4-AKXY/transcript.txt) |
 | done | 2018-12-07 | 30:04 | [MitElhCLMhM](https://www.youtube.com/watch?v=MitElhCLMhM) | काम आ जाओ- कुछ न चाहो 3(b) - Swami Sharnanandji ka pravachan 3B | [txt](MitElhCLMhM/transcript.txt) |
