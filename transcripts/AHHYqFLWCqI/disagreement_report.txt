@@ -1,0 +1,1830 @@
+Video: https://www.youtube.com/watch?v=AHHYqFLWCqI
+Engines: Tesseract + RapidOCR + Tesseract (best)
+Slides: 49 | with disagreements: 49 | majority-resolved slides: 48 | consensus slides: 42 | heuristic tie-break slides: 5
+============================================================
+
+[00:00] method=majority+consensus agreement=0.902
+Line 1:
+  Tesseract         : (no line)
+  RapidOCR           [0.95]: प्रेम
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
+  Final: प्रेम
+Line 2:
+  Tesseract          [0.84]: मानव सेवा संघ के प्रवर्त्तक सन्त ब्रह्मलीन पूज्यपाद
+  RapidOCR           [0.94]: मानव सेवा संघ के प्र्तक सन्त ब्रह्लीन पूज्यपाद
+  Tesseract (best)   [0.89]: मानव सेवा संघ के सन्त ब्रह्मलीन पूज्यपाद
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: मानव सेवा संघ के प्र्तक सन्त ब्रह्मलीन पूज्यपाद
+Line 3:
+  Tesseract          [0.88]: स्वामी श्री शरणानन्दु जी
+  RapidOCR           [0.99]: स्वामी श्री शरणानन्द जी
+  Tesseract (best)   [0.83]: स्वामी श्री शरणानन्दु जी
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: स्वामी श्री शरणानन्दु जी
+Line 4:
+  Tesseract          [0.95]: महाराज का
+  RapidOCR           [0.96]: महाराज का प्रवचन
+  Tesseract (best)   [0.94]: महाराज का प्रवचन
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: महाराज का प्रवचन
+
+[00:10] method=majority agreement=0.983
+Line 1:
+  Tesseract          [0.96]: वर्णन करने वाली शक्ति जिसके एक अंश में है, आप
+  RapidOCR           [0.97]: वर्णन करने वाली शक्ति जिसके एक अंश में में है, आप
+  Tesseract (best)   [0.96]: वर्णन करने वाली शक्ति जिसके एक अंश में है, आप
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: वर्णन करने वाली शक्ति जिसके एक अंश में है, आप
+Line 3:
+  Tesseract          [0.95]: भाई! जो सबसे अच्छा लगता है, उसको सदैव रहने दो।
+  RapidOCR           [0.98]: भाई! जो र सबसे अच्छा ंलगता है, उसको सदैव रहने दो।
+  Tesseract (best)   [0.90]: भाई! जो सबसे अच्छा लगता है, उसको सदैव रहने दो ।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: भाई! जो सबसे अच्छा लगता है, उसको सदैव रहने दो।
+Line 4:
+  Tesseract          [0.96]: देखिए, एक-एक चीज के रस का वर्णन कोई नहीं कर
+  RapidOCR           [0.95]: देखिए, , एक-एक चीज के रस व का वर्णन कोई नहीं कर
+  Tesseract (best)   [0.96]: देखिए, एक-एक चीज के रस का वर्णन कोई नहीं कर
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: देखिए, एक-एक चीज के रस का वर्णन कोई नहीं कर
+
+[00:27] method=majority+consensus agreement=0.880
+Line 1:
+  Tesseract          [0.96]: एक स्मृति ऐसी होती है कि चिंतन का रूप धारण करके
+  RapidOCR           [0.98]: एक स्मृति ऐसी ह होती हैकि चिंतन का रूप धारण करके
+  Tesseract (best)   [0.95]: एक स्मृति ऐसी होती है कि चिंतन का रुप धारण करके
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: एक स्मृति ऐसी ह होती हैकि चिंतन का रूप धारण करके
+Line 2:
+  Tesseract          [0.94]: कर देती है।
+  RapidOCR           [0.97]: तन्मय कर देती है।
+  Tesseract (best)   [0.84]: तन्मय कर देती है।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: तन्मय कर देती है।
+Line 3:
+  Tesseract          [0.95]: और स्मृति मालूम है कैसी है? कि एक बार-एक बार हाय
+  RapidOCR           [0.95]: और स्मृति म मालूम है कैसी है? कि एक बार-एक बार हाय
+  Tesseract (best)   [0.95]: और स्मृति मालूम है कैसी है? कि एक बार-एक बार हाय
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: और स्मृति म मालूम है कैसी है? कि एक बार-एक बार हाय
+Line 4:
+  Tesseract          [0.93]: निकल जाये , एक बार तो महाराज! शरीर, इंद्रिय, मन,
+  RapidOCR           [0.95]: निकल जाये , एक बार तो महाराज! शरीर, इंद्िय, मन,
+  Tesseract (best)   [0.94]: निकल जाये , एक बार तो महाराज! शरीर, इंद्रिय, मन,
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: निकल जाये , एक बार तो महाराज! शरीर, इंद्य, मन,
+Line 6:
+  Tesseract          [0.93]: वह भी तो एक स्मृति है और यह भी स्मृति है कि तोते के
+  RapidOCR           [0.95]: वह भी तो एक समृति है और यह भी स्ृति है कि तोते की
+  Tesseract (best)   [0.94]: वह भी तो एक स्मृति है और यह भी स्मृति है कि तोते क
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: वह भी तो एक स्मृति है और यह भी स्मृति है कि तोते क
+Line 7:
+  Tesseract          [0.91]: तरह रठते रहें। क्रिया के वेग बहत
+  RapidOCR           [0.97]: तरह रटते रहें। क्रिया के वेग बहुत अधिक।
+  Tesseract (best)   [0.82]: तरह क्रिया के वेग बहत अधिक ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.87)
+  Final: तरह रटते रहें। क्रिया के वेग बहत अधिक।
+
+[01:06] method=majority+consensus agreement=0.954
+Line 3:
+  Tesseract          [0.95]: और एक ऐसा कि भाव का बढ़ता जाता है, अहं गलता
+  RapidOCR           [0.96]: और एक ऐसा कि भाव का बढ़ता जाता है, अह गलता
+  Tesseract (best)   [0.91]: और एक ऐसा कि भाव का बढ़ता जाता है, अहं गलता
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: और एक ऐसा कि भाव का बढ़ता जाता है, अहं गलता
+Line 5:
+  Tesseract          [0.92]: जब तक भाव का रस इतना न बढ़ जाये कि अहं व
+  RapidOCR           [0.94]: भैया! जब तक भाव का रस इतना न बढ़ जाये कि अह कें
+  Tesseract (best)   [0.94]: पिया! जब तक भाव का रस इतना न बढ़ जाये कि व
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.89)
+  Final: भैया! जब तक भाव का रस इतना न बढ़ जाये कि अह कें
+Line 7:
+  Tesseract          [0.92]: जब तक प्रीति इतनी न ढ़ो जाये कि को खा जाये ।
+  RapidOCR           [0.97]: जब तक प्रीति इतनी न हो जाये कि अहुं को खा जाये ।
+  Tesseract (best)   [0.93]: जब तक प्रीति इतनी न हो जाये कि को खा जाये ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.95)
+  Final: जब तक प्रीति इतनी न हो जाये कि अहुं को खा जाये ।
+
+[02:02] method=majority+consensus+heuristic agreement=0.802
+Line 1:
+  Tesseract          [0.96]: तो जहां सिद्ध प्रेम है वहां सिद्ध बोध है, वहां सिद्ध योग है
+  RapidOCR           [0.90]: तो जहां सिद्रप्ेम है वहां सिद्व बोध है, वहां सिद्र योग है।
+  Tesseract (best)   [0.96]: तो जहां सिद्ध प्रेम है वहां सिद्ध बोध है, वहां सिद्ध योग है
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो जहां सिद्ध प्रेम है वहां सिद्ध बोध है, वहां सिद्ध योग है
+Line 3:
+  Tesseract          [0.93]: विभाजन नहीं होता ? अगर आप बोध में से योग औ
+  RapidOCR           [0.97]: क्यों विभाजन नहीं होता? अगर आप बोध में से योग औ
+  Tesseract (best)   [0.90]: विभाजन नहीं होता ? अगर आप बोध में से योग औ
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: lone result is more complete and contains the majority text (confidence comparable)
+  Final: क्यों विभाजन नहीं होता? अगर आप बोध में से योग औ
+Line 4:
+  Tesseract          [0.95]: को निकाल दें तो असमर्थता और अभाव आ जायेगा
+  RapidOCR           [0.96]: ्रम को निकाल दें तो असमर्थता और अभाव आ जायेगा
+  Tesseract (best)   [0.90]: मम को निकाल दें तो असमर्थता और अभाव आ जायेगा
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: ्रम को निकाल दें तो असमर्थता और अभाव आ जायेगा
+Line 5:
+  Tesseract          [0.89]: अभाव कहो या शून्यवाद आ जायेगा।
+  RapidOCR           [0.89]: अभाव क कहो या शून्यवाद आ जायेगा।
+  Tesseract (best)   [0.88]: अभाव कहो या शून्यवाद आ जायेगा।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: अभाव कहो या शून्यवाद आ जायेगा।
+Line 6:
+  Tesseract          [0.94]: बोध में से, ज्ञान में से प्रेम को निकाल दीजिए तो शून्य अ
+  RapidOCR           [0.95]: बोध में से, ज्ञान में से ्रेम को निकाल दवीजिए तो शून्य आ
+  Tesseract (best)   [0.95]: बोध में से, ज्ञान में से प्रेम को निकाल दीजिए तो शून्य अ
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: बोध में से, ज्ञान में से प्रेम को निकाल दीजिए तो शून्य अ
+Line 7:
+  Tesseract          [0.69]: जायेगा अशभ्रात शा जायेगा।
+  RapidOCR           [0.96]: जायेगा, अभाव आ जायेगा ।
+  Tesseract (best)   [0.51]: उप
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.79)
+  Final: जायेगा, अभाव आ जायेगा ।
+
+[03:00] method=majority agreement=0.979
+Line 5:
+  Tesseract          [0.93]: भाई! न तो ज्ञान में से प्रेम का विभाजन हो सकत
+  RapidOCR           [0.98]: इसलिए भाई! न तो ज्ञान में से प्रेम का विभाजन हो सकत
+  Tesseract (best)   [0.91]: सलिए भाई! न तो ज्ञान में से प्रेम का विभाजन हो सकत
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: इसलिए भाई! न तो ज्ञान में से प्रेम का विभाजन हो सकत
+Line 6:
+  Tesseract          [0.96]: है और न प्रेम में से ज्ञान का विभाजन हो सकता है।
+  RapidOCR           [0.94]: है और न प्रेम में से जञान का विभाजन हो ं सकता है।
+  Tesseract (best)   [0.95]: है और न प्रेम में से ज्ञान का विभाजन हो सकता है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: है और न प्रेम में से ज्ञान का विभाजन हो सकता है।
+
+[03:21] method=majority+consensus agreement=0.850
+Line 1:
+  Tesseract          [0.87]: भैया! फिर-' मैं प्रेमी -कैसे हो सकता है? तो योग के रस
+  RapidOCR           [0.95]: भैया! फिर-'मैं प्रमी'-कैसे हो सकता है? तो योग के रस
+  Tesseract (best)   [0.90]: भैया! फिर-' मैं हो सकता है? तो योग के रस
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: भैया! फिर-'मैं प्रमी'-कैसे हो सकता है? तो योग के रस
+Line 3:
+  Tesseract          [0.96]: करना है, प्रेम के रस का भी भोग नहीं करना है।
+  RapidOCR           [0.96]: करना है, प्रम के रस का भी भोग नहीं करना है।
+  Tesseract (best)   [0.96]: करना है, प्रेम के रस का भी भोग नहीं करना है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: करना है, प्रेम के रस का भी भोग नहीं करना है।
+Line 4:
+  Tesseract          [0.92]: तो भाई! प्रेम से क्या करना है? कि भाई! प्रेम तो प्रेमास्पट
+  RapidOCR           [0.96]: तो भाई! प्रे से क्या करना है? कि भाई! प्रम तो प्रेमास्प
+  Tesseract (best)   [0.93]: तो भाई! प्रेम से क्या करना है? कि भाई! प्रेम तो प्रेमास्पट
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो भाई! प्रेम से क्या करना है? कि भाई! प्रेम तो प्रेमास्पट
+Line 6:
+  Tesseract          [0.90]: प्रेम है प्रेमास्पदु को रस देने के लिए।
+  RapidOCR           [0.97]: प्रम है प्रेमास्पद को रस देने के लिए।
+  Tesseract (best)   [0.88]: प्रेम है प्रेमास्पद को रस देने के लिए ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: प्रेम है प्रेमास्पद को रस देने के लिए।
+
+[04:25] method=majority+consensus agreement=0.988
+Line 2:
+  Tesseract          [0.94]: योग के बिना असमर्थता का नाश नहीं होगा।
+  RapidOCR           [0.97]: योग के बिना असमर्थता का नाश ं नहीं होगा।
+  Tesseract (best)   [0.95]: योग के बिना असमर्थता का नाश नहीं
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: योग के बिना असमर्थता का नाश ं नहीं होगा।
+Line 3:
+  Tesseract          [0.94]: बोध के बिना न तो अहं का नाश होगा और न भेदु का
+  RapidOCR           [0.97]: बोध के बिना न तो अहं का नाश होगा और न भेद का
+  Tesseract (best)   [0.93]: बोध के बिना न तो अहं का नाश होगा और न भेद का
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: बोध के बिना न तो अहं का नाश होगा और न भेद का
+Line 4:
+  Tesseract          [0.92]: नाश होगा।
+  RapidOCR           [1.00]: नाश होगा।
+  Tesseract (best)   [0.97]: नाश
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: नाश होगा।
+Line 5:
+  Tesseract          [0.93]: और प्रेम के बिना प्रेमास्पदु को रस नहीं दे पाओगे
+  RapidOCR           [0.97]: और प्रेम के बिना प्रेमास्पद को रस नहीं दे पाओगे।
+  Tesseract (best)   [0.94]: और प्रेम के बिना प्रेमास्पद को रस नहीं दे
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: और प्रेम के बिना प्रेमास्पद को रस नहीं दे पाओगे।
+Line 6:
+  Tesseract          [0.93]: तो प्रेम प्रेमास्पर को रस देने के लिए है।
+  RapidOCR           [0.93]: तो प्रम प्रेमास्पर को रस देने के लिए है।
+  Tesseract (best)   [0.94]: तो प्रेम प्रेमास्पर को रस देने के लिए है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो प्रेम प्रेमास्पर को रस देने के लिए है।
+
+[04:50] method=majority+consensus agreement=0.981
+Line 2:
+  Tesseract          [0.97]: न हमको योग प्राप्त है, न हमको बोध प्राप्त है? इसलिए
+  RapidOCR           [0.98]: न हमको योग प्राप्त है, न हमको बोध प्राप्त है? इसलिए
+  Tesseract (best)   [0.94]: न हमको योग प्राप्त है, न हमको बोथ प्राप्त है? इसलिए
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: न हमको योग प्राप्त है, न हमको बोध प्राप्त है? इसलिए
+Line 3:
+  Tesseract          [0.96]: कि हमने मानव जीवन में जो मानवता बीज रुप से प्राप्त
+  RapidOCR           [0.95]: कि हमने मानव जीवन मेंजोग मानवता बीजर रूप से प्राप्त
+  Tesseract (best)   [0.96]: कि हमने मानव जीवन में जो मानवता बीज रूप से प्राप्त
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: कि हमने मानव जीवन मेंजोग मानवता बीजर रूप से प्राप्त
+Line 6:
+  Tesseract          [0.95]: मानवता तीन रुप से आती है।
+  RapidOCR           [0.97]: मानवता तीन रूप से आती है।
+  Tesseract (best)   [0.95]: मानवता तीन रुप से आती है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: मानवता तीन रुप से आती है।
+
+[05:15] method=majority+consensus agreement=0.962
+Line 1:
+  Tesseract          [0.89]: पहला उसका रूप है-मिले हुए का सदुपयोग, उसक
+  RapidOCR           [0.99]: पहला उसका रूप है-मिले े हुए का ं सदुपयोग, दूसरा उसक
+  Tesseract (best)   [0.88]: पहला उसका रूप है-मिले हुए का सदुपयोग, दुसरा उसव
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.92)
+  Final: पहला उसका रूप है-मिले े हुए का ं सदुपयोग, दूसरा उसक
+Line 2:
+  Tesseract          [0.94]: हप है-जाने हुए का प्रभाव, तीसरा उसका रूप है-सुने हुए
+  RapidOCR           [0.98]: रूप है-जाने हुए का प्रभाव, तीसरा उसका रूप है-सुने हए
+  Tesseract (best)   [0.94]: हप है-जाने हुए का प्रभाव, तीसरा उसका रूप है-सुने हुए
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: हप है-जाने हुए का प्रभाव, तीसरा उसका रूप है-सुने हुए
+Line 4:
+  Tesseract          [0.93]: ये तीन मानव विभूतियां हैं।
+  RapidOCR           [0.95]: ये तीन मानव विभूतियां हैं।
+  Tesseract (best)   [0.90]: ये तीन मानव विभुूतियां हैं।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: ये तीन मानव विभूतियां हैं।
+Line 5:
+  Tesseract          [0.95]: योग-बोध-प्रेम ये अनंत की विभूतियां हैं और ये तीन
+  RapidOCR           [0.97]: योग-बोध-प्रेम ये अनंत की विभूतिया है और ये तीन
+  Tesseract (best)   [0.89]: योग-बोध-प्रेम ये अनंत की विभूतियां हैं और ये तीन
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: योग-बोध-प्रेम ये अनंत की विभूतियां हैं और ये तीन
+
+[06:14] method=majority+consensus agreement=0.886
+Line 1:
+  Tesseract          [0.95]: आज बल का प्रयोग किस पर होता है? हम किसी बड़े रू
+  RapidOCR           [0.96]: आज बल का प्रयोग किस पर होता है? हम किसी बड़े से
+  Tesseract (best)   [0.92]: आज बल का प्रयोग किस पर होता है? हम किसी बड़े र
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: आज बल का प्रयोग किस पर होता है? हम किसी बड़े रू
+Line 2:
+  Tesseract          [0.95]: ब्रड़े नितिज्ञ से बात करें, जो समाज विज्ञान का बड़ा पंडित
+  RapidOCR           [0.93]: बड़ नितिज्त से बात करें, जो समाज विज्ञान का बड़ा पंडित
+  Tesseract (best)   [0.92]: बड़े नितिज्ञ से बात करें, जो समाज विज्ञान का बड़ा पेडिट
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: बड़ नीतिज्ञ से बात करें, जो समाज विज्ञान का बड़ा पंडित
+Line 3:
+  Tesseract          [0.96]: हो उनसे हम पूछें-भैया! तुम जो लड़ाई का सामान
+  RapidOCR           [0.94]: हो उनसे हम पूछे-भैया! तुम जो लड़ाई का सामान इकदरा
+  Tesseract (best)   [0.95]: हो उनसे हम पूछें-भैया! तुम जो लड़ाई का सामान
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: हो उनसे हम पूछें-भैया! तुम जो लड़ाई का सामान
+Line 7:
+  Tesseract          [0.94]: बल के द्वारा कोई समान बल पर विजयी हो सकता है:
+  RapidOCR           [0.95]: या बल के द्वारा कोई समान बल पर विजयी होर ं सकता है?
+  Tesseract (best)   [0.96]: बल के कोई समान बल पर विजयी हो सकता
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: या बल के द्वारा कोई समान बल पर विजयी होर ं सकता है?
+
+[07:06] method=majority agreement=0.983
+Line 1:
+  Tesseract          [0.95]: अधिक बल वाले पर तो प्रश्न ही नहीं आता।
+  RapidOCR           [0.97]: अधिक बल वाले पर तो प्रश्र ही नहीं आता।
+  Tesseract (best)   [0.95]: अधिक बल वाले पर तो प्रश्न ही नहीं आता।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: अधिक बल वाले पर तो प्रश्न ही नहीं आता।
+Line 2:
+  Tesseract          [0.92]: तो जो लोग यह सोचते हैं कि हम बल के द्वारा अपनी रक्ष
+  RapidOCR           [0.97]: तो जो लोग यह सोचते हैं कि हम बल के द्वारा अपनी रक्ष
+  Tesseract (best)   [0.92]: तो जो लोग यह सोचते हैं कि हम बल के द्वारा अपनी रद
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो जो लोग यह सोचते हैं कि हम बल के द्वारा अपनी रक्ष
+Line 3:
+  Tesseract          [0.92]: ऊरेंगे; समाज में, विश्व में शांति की करेंगे तो आप सोचि'
+  RapidOCR           [0.98]: करेंगे; समाज में, विश्व में शांति की करेंगे तो आप सोचिए
+  Tesseract (best)   [0.95]: करेंगे; समाज में, विश्व में शांति की करेंगे तो आप सोचिए
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: करेंगे; समाज में, विश्व में शांति की करेंगे तो आप सोचिए
+
+[07:35] method=majority+consensus agreement=0.983
+Line 3:
+  Tesseract          [0.96]: उपयोग यदि सेवा में होगा तो आप बताइये कि लड़ाई
+  RapidOCR           [0.94]: का उपयोग यदि सेवा रें में होगा तो आप बताइये कि लड़ाई
+  Tesseract (best)   [0.92]: का उपयोग यदि सेवा में होगा तो आप बताइये कि लड़ाइं
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: का उपयोग यदि सेवा रें में होगा तो आप बताइये कि लड़ाई
+Line 4:
+  Tesseract          [0.92]: के सामान की क्‍या जरूरत है भैया! अगर बल का उपयोग
+  RapidOCR           [0.96]: के सामान की क्या जरूरत है भैया! अगर बल का उपयोग
+  Tesseract (best)   [0.92]: के सामान की क्या जरूरत है भैया! अगर बल का उपयोर
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: के सामान की क्या जरूरत है भैया! अगर बल का उपयोग
+Line 5:
+  Tesseract          [0.95]: वा में करना है तो जीवन की रक्षा वाली सामग्री का संग्र
+  RapidOCR           [0.93]: सेवा में करना है तो जीवन की रक्षा वाली सामग्री का संग्रह
+  Tesseract (best)   [0.91]: वा में करना है तो जीवन की रक्षा वाली सामग्री का संग्र
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: वा में करना है तो जीवन की रक्षा वाली सामग्री का संग्र
+
+[07:53] method=majority+consensus agreement=0.991
+Line 2:
+  Tesseract          [0.95]: को प्रकाशित कर रहा है कि मैं निर्बल को खा जाऊंगा।
+  RapidOCR           [0.96]: को प्रकाशित कर रहा हैकिरें मैं निर्बल को खा जाऊंगा।
+  Tesseract (best)   [0.93]: को प्रकाशित कर रहा है कि मैं निर्बल को खा जाऊंगा।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: को प्रकाशित कर रहा है कि मैं निर्बल को खा जाऊंगा।
+Line 3:
+  Tesseract          [0.92]: निर्बल क्या कर रहा है? कि हम अनेक निर्बल एक होकर
+  RapidOCR           [0.95]: निर्बल क्या कर रहा है?कि हम अनेक निर्बल एक होकर
+  Tesseract (best)   [0.91]: निर्बल क्या कर रहा है? कि हम अनेक निर्बल एक
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: निर्बल क्या कर रहा है?कि हम अनेक निर्बल एक होकर
+Line 4:
+  Tesseract          [0.93]: इतने सबल हो जायेंगे कि तुम्हें खा जायंगे।
+  RapidOCR           [0.98]: इतने सबल हो जायेंगे कि तुम्हें खा जायंगे।
+  Tesseract (best)   [0.94]: इतने सबल हो जायेंगे कि तुम्हें खा जायेंगे ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: इतने सबल हो जायेंगे कि तुम्हें खा जायंगे।
+Line 5:
+  Tesseract          [0.92]: यह विकास का साधन है कि हास का?
+  RapidOCR           [0.95]: यह विकास का साधन है कि हास का?
+  Tesseract (best)   [0.93]: यह विकास का साधन है कि का ?
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: यह विकास का साधन है कि हास का?
+
+[08:19] method=majority+consensus agreement=0.936
+Line 1:
+  Tesseract          [0.96]: यानी मजदूर दल का लीडर टेलीफोन से बात करता है,
+  RapidOCR           [0.91]: यानी मजदूर दल का लीडर टे टेलीफोन से बात ंकरता है,
+  Tesseract (best)   [0.92]: यानी मजदुर दल का लीडर टेलीफोन से बात करता है,
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: यानी मजदूर दल का लीडर टे टेलीफोन से बात ंकरता है,
+Line 2:
+  Tesseract          [0.94]: जहाज में सफर करता है, है मजदूर दुल का लीडर
+  RapidOCR           [0.97]: हवाई जहाज में सफर करता है, है मजदूर दल का लीडर ।
+  Tesseract (best)   [0.95]: जहाज में सफर करता है, है मजदुर दुल का लीडर
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: हवाई जहाज में सफर करता है, है मजदूर दुल का लीडर ।
+Line 4:
+  Tesseract          [0.94]: विकास नहीं होगा।
+  RapidOCR           [0.98]: विकास नहीं होगा।
+  Tesseract (best)   [0.96]: विकास नहीं
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: विकास नहीं होगा।
+Line 5:
+  Tesseract          [0.95]: और जब तक आस्तिक समाज में गुरु के जाल में-माफ
+  RapidOCR           [0.95]: और जब तक आस्तिक समाज में गुरु के जाल मे-माफ
+  Tesseract (best)   [0.94]: और जब तक आस्तिक समाज में गुरु के जाल में-माफ
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: और जब तक आस्तिक समाज में गुरु के जाल में-माफ
+Line 6:
+  Tesseract          [0.95]: कीजिए, मैं गुरू का खण्डन नहीं कर रहा हूं।
+  RapidOCR           [0.94]: कीजिए, मैंगुरू का खण्डन नहीं कर रहा हू।
+  Tesseract (best)   [0.94]: कीजिए, मैं गुरू का खण्डन नहीं कर रहा हूँ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: कीजिए, मैंगुरू का खण्डन नहीं कर रहा हू।
+Line 7:
+  Tesseract          [0.94]: गरू का जाल अलग. गरू अलग है।
+  RapidOCR           [0.96]: गुरू का जाल अलग, गुरू अलग है।
+  Tesseract (best)   [0.93]: गरू का जाल अलग. गरू अलग है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: गरू का जाल अलग. गरू अलग है।
+
+[09:08] method=majority+consensus agreement=0.948
+Line 1:
+  Tesseract          [0.95]: कि देखो! ईश्वर को नहीं मानोगे तो तुम्हारा नाम नास्तिव
+  RapidOCR           [0.97]: कि देखो! ईश्र को नहीं मानोगे तो तुम्हारा नाम नास्तिक
+  Tesseract (best)   [0.94]: कि देखो! ईश्वर को नहीं मानोगे तो तुम्हारा नाम नास्तिव
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: कि देखो! ईश्वर को नहीं मानोगे तो तुम्हारा नाम नास्तिव
+Line 4:
+  Tesseract          [0.96]: कोई भाई यह न समझ बैठे कि जितने मत हैं, संप्रदाय है
+  RapidOCR           [0.93]: कोई भाई यह न समझ बैठे कि जितने मत हैं संप्रद़ाय है,
+  Tesseract (best)   [0.96]: कोई भाई यह न समझ बैठे कि जितने मत हैं, संप्रदाय है
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: कोई भाई यह न समझ बैठे कि जितने मत हैं, संप्रदाय है,
+Line 5:
+  Tesseract          [0.92]: उनके साधन में मैं श्रद्धा नहीं रखता हूं।
+  RapidOCR           [0.92]: उनके साधन में मंश्रद्वा नहीं रखता हूं।
+  Tesseract (best)   [0.95]: उनके साधन में मैं श्रद्धा नहीं रखता हूँ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: उनके साधन में मैंश्रद्धा नहीं रखता हूं।
+Line 6:
+  Tesseract          [0.94]: मैं हर एक साधन को सत्य मानता हूं।
+  RapidOCR           [0.93]: मैं हर एक साधन को सत्य म मानता हू।
+  Tesseract (best)   [0.90]: मैं हर एक साधन को सत्य मानता हूं।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: मैं हर एक साधन को सत्य मानता हूं।
+Line 7:
+  Tesseract          [0.88]: किसी को गलत नहीं मानता
+  RapidOCR           [0.98]: किसी साधन को गलत नहीं मानता।
+  Tesseract (best)   [0.93]: किसी साधन को गलत नहीं मानता ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: किसी साधन को गलत नहीं मानता।
+
+[09:28] method=majority+consensus agreement=0.909
+Line 2:
+  Tesseract          [0.96]: मत है सत्य और मत होता है
+  RapidOCR           [0.96]: मत है सत्य और मत होता है पथ ।
+  Tesseract (best)   [0.90]: मत है सत्य और मत होता है पथ ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: मत है सत्य और मत होता है पथ ।
+Line 3:
+  Tesseract          [0.95]: और पथ होता है उद्देश्य तक पहुँचने का साधन।
+  RapidOCR           [0.97]: और पथ होता है उहेश्य तक पहुँचने का साधन ।
+  Tesseract (best)   [0.90]: और पथ होता है उद्देश्य तक पहुँचने का साधन ।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: और पथ होता है उद्देश्य तक पहुँचने का साधन।
+Line 4:
+  Tesseract          [0.94]: आज लोग कया कहते हैं? कि देखो! हमारे स्वामी जी से
+  RapidOCR           [0.94]: आज लोग क्या व कहते हैं? कि देखो! हमारे स्वामी जी से
+  Tesseract (best)   [0.94]: आज लोग क्या कहते हैं? कि देखो! हमारे स्वामी जी से
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: आज लोग क्या कहते हैं? कि देखो! हमारे स्वामी जी से
+Line 5:
+  Tesseract          [0.94]: दीक्षा नहीं लोगे तो तुम्हारा उद्धार नहीं होगा।
+  RapidOCR           [0.94]: दीक्षा नहीं लोगे तो तुम्हारा उद्वार ंनहीं होगा।
+  Tesseract (best)   [0.91]: दीक्षा नहीं लोगे तो तुम्हारा उद्धार नहीं होगा ।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: दीक्षा नहीं लोगे तो तुम्हारा उद्धार नहीं होगा।
+Line 6:
+  Tesseract          [0.95]: अरे भैया! तुम्हारा हो न होपर तुम्हारे स्वामी जी का उद्धा
+  RapidOCR           [0.96]: अरे भैया! ! तुम्हारा हो न होपर तुम्हारे स्वामी जी का उद्वार
+  Tesseract (best)   [0.94]: अरे भैया! तुम्हारा हो न होपर तुम्हारे स्वामी जी का उद्धा
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: अरे भैया! तुम्हारा हो न होपर तुम्हारे स्वामी जी का उद्धा
+Line 7:
+  Tesseract          [0.69]: नहीं
+  RapidOCR           [0.97]: नहीं होगा।
+  Tesseract (best)   [0.79]: ठोगा ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.67)
+  Final: नहीं होगा।
+
+[10:11] method=majority+consensus agreement=0.958
+Line 1:
+  Tesseract          [0.94]: ये बात जब तक आस्तिक समाज में रहेगी।
+  RapidOCR           [0.97]: ये बात जब तक आस्तिक समाज में रहेंगी।
+  Tesseract (best)   [0.93]: ये बात जब तक आस्तिक समाज में रहेगी ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: ये बात जब तक आस्तिक समाज में रहेगी ।
+Line 2:
+  Tesseract          [0.95]: -हां, अपने मत के द्वारा तुम अपना उद्धार कर लो।
+  RapidOCR           [0.95]: -हां, अपने मत के द्वारा तुम अपना उद्वार कर लो।
+  Tesseract (best)   [0.94]: -हां, अपने मत के द्वारा तुम अपना उद्धार कर लो।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: -हां, अपने मत के द्वारा तुम अपना उद्धार कर लो।
+Line 3:
+  Tesseract          [0.94]: बहुत ठीक, बहुत सुंदर बात! जिस साधन म॑ तुम्हारी
+  RapidOCR           [0.94]: बहुत ठीक, बहुत सुंदर ं बात! जिस र साधन मं तुम्हारी
+  Tesseract (best)   [0.93]: बहुत ठीक, बहुत सुंदर बात! जिस साधन में तुम्हारी
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: बहुत ठीक, बहुत सुंदर ं बात! जिस र साधन मं तुम्हारी
+Line 4:
+  Tesseract          [0.94]: आस्था हो उस साधन के द्वारा तुम अपना उद्धार कर लो।
+  RapidOCR           [0.95]: आस्था हो उस र साधन के द्वारा तुम अपना उद्वार कर लो।
+  Tesseract (best)   [0.93]: आस्था हो उस साधन के द्वारा तुम अपना उद्धार कर लो।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: आस्था हो उस साधन के द्वारा तुम अपना उद्धार कर लो।
+Line 5:
+  Tesseract          [0.94]: इसका विरोध नहीं करता।
+  RapidOCR           [0.99]: इसका विरोध नहीं करता।
+  Tesseract (best)   [0.96]: इसका विरोध नहीं
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: इसका विरोध नहीं करता।
+Line 6:
+  Tesseract          [0.96]: लेकिन अगर आप फैलाते हैं मानव समाज में कि
+  RapidOCR           [0.96]: लेकिन अगर आपै फैलाते हैं मानव समाज मेंकि ंनहीं।
+  Tesseract (best)   [0.91]: लेकिन अगर आप फैलाते हैं मानव समाज में कि नहीं ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: लेकिन अगर आप फैलाते हैं मानव समाज मेंकि ंनहीं।
+
+[10:33] method=majority+consensus agreement=0.978
+Line 2:
+  Tesseract          [0.95]: जब बल निर्बल की सेवा के लिए है तो मैं आपसे पूछता :
+  RapidOCR           [0.96]: जब बल निर्बल की सेवा के लिए है तो हैं मैं आपसे पूछता
+  Tesseract (best)   [0.94]: जब बल निर्बल की सेवा के लिए है तो मैं आपसे पूछता '
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: जब बल निर्बल की सेवा के लिए है तो मैं आपसे पूछता '
+Line 4:
+  Tesseract          [0.96]: लेया है कि हम अपने बल का कभी दुरुपयोग नहीं करेंगे
+  RapidOCR           [0.96]: लिया हैकि हम अपने बल का कभी दुरूपयोग नहीं करेंगे,
+  Tesseract (best)   [0.96]: लेया है कि हम अपने बल का कभी दुरुपयोग नहीं करेंगे
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: लेया है कि हम अपने बल का कभी दुरुपयोग नहीं करेंगे
+Line 5:
+  Tesseract          [0.93]: कभी निर्बल को नहीं सतायेंगे तो राष्ट्र की बिल्कुल
+  RapidOCR           [0.97]: कभी निर्बल को नहीं सतायेंग तो राष्ट्र की बिल्कुल
+  Tesseract (best)   [0.93]: कभी निर्बल को नहीं सतायेंगे तो राष्ट्र की बिल्कुल
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: कभी निर्बल को नहीं सतायेंगे तो राष्ट्र की बिल्कुल
+
+[11:17] method=majority+consensus agreement=0.822
+Line 1:
+  Tesseract          [0.97]: आज की जो भयंकर परिस्थिति है उसमें यह बात अत्यंत
+  RapidOCR           [0.97]: आज की जो भयंकर परिस्थिति है उसमें यह बात अत्यंत
+  Tesseract (best)   [0.96]: आज की जो परिस्थिति है उसमें यह बात अत्यंत
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: आज की जो भयंकर परिस्थिति है उसमें यह बात अत्यंत
+Line 2:
+  Tesseract          [0.94]: प्रावश्यक है कि मानव-मात्र इस बात को स्वीकार करे वि
+  RapidOCR           [0.93]: आवश्यक है कि मानव-मात इस बात को स्वीकार करे कि
+  Tesseract (best)   [0.94]: प्रावश्यक है कि मानव-मात्र इस बात को स्वीकार करे दि
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: प्वश्यक है कि मानव-मात् इस बात को स्वीकार करे कि
+Line 3:
+  Tesseract          [0.95]: हम बिना राष्ट्र का समाज का निर्माण करेंगे।
+  RapidOCR           [0.93]: हम बिना राष्टका समाज का नि्माण करेंगे ।
+  Tesseract (best)   [0.96]: हम बिना राष्ट्र का समाज का निर्माण
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.95)
+  Final: हम बिना राष्ट्का समाज का निमाण करेंगे ।
+Line 4:
+  Tesseract          [0.94]: यह बहुत जरुरी है यदि विश्व-शांति चाहते हो तो।
+  RapidOCR           [0.97]: यह बहुत जरूरी है यदि विश्व-शांति चाहते हो तो।
+  Tesseract (best)   [0.91]: यह बहुत जरुरी है यदि विश्व-शांति चाहते हो तो ।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: यह बहुत जरुरी है यदि विश्व-शांति चाहते हो तो।
+Line 5:
+  Tesseract          [0.95]: उसका साधन है-मिले हुए बल का दुरुपयोग मत करो।
+  RapidOCR           [0.97]: उसका साधन है-मिले हुए बल का दुरूपयोग मत करो।
+  Tesseract (best)   [0.92]: उसका साधन है-मिले हुए बल का दुरुपयोग मत करो ।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: उसका साधन है-मिले हुए बल का दुरुपयोग मत करो।
+Line 6:
+  Tesseract          [0.94]: सौ बार गरज हो सदुपयोग करो, मत करो, लेकि
+  RapidOCR           [0.96]: तुम्हारी सौ बार गरज हो सदुपयोग करो, मत करो, लेकिन
+  Tesseract (best)   [0.89]: नुम्हारी सौ बार गरज हो सदुपयोग करो, मत करो, लेकि
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: तुम्हारी सौ बार गरज हो सदुपयोग करो, मत करो, लेकिन
+Line 7:
+  Tesseract          [0.97]: मत
+  RapidOCR           [0.95]: दुरूपयोग मत करो।
+  Tesseract (best)   [0.84]: मत करो
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.57)
+  Final: दुरूपयोग मत करो।
+
+[11:41] method=majority+consensus agreement=0.936
+Line 1:
+  Tesseract          [0.97]: जब बल का दुरुपयोग नहीं होता तो राष्ट्र अपेक्षित नहीं
+  RapidOCR           [0.97]: जब बल का दुरुूपयोग नहीं होता तो राष्टरअपेक्षित नहीं
+  Tesseract (best)   [0.96]: जब बल का दुरुपयोग नहीं होता तो राष्ट्र अपेक्षित नहीं
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: जब बल का दुरुपयोग नहीं होता तो राष्ट्र अपेक्षित नहीं
+Line 3:
+  Tesseract          [0.92]: ऐसे ही दुसरी बात-जाने हुए का अनादर मत करो।
+  RapidOCR           [0.98]: ऐसे ही दूसरी बात-जाने हुए का अनादर मत करो।
+  Tesseract (best)   [0.85]: ऐसे ही दुसरी बात-जाने हुए का अनादुर मत करो ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: ऐसे ही दुसरी बात-जाने हुए का अनादर मत करो।
+Line 4:
+  Tesseract          [0.89]: अगर जाने हुए का नहीं करते तो बाह्य गुरू, ग्रेथ
+  RapidOCR           [0.94]: अगर जाने हुए का अनादर नहीं क करते तो बाह गुरू, ग्रंथ
+  Tesseract (best)   [0.91]: अगर जाने हुए का अनादुर नहीं करते तो बाहा गुरू, ग्रेथ
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: अगर जाने हुए का अनादर नहीं क करते तो बाह गुरू, ग्रेथ
+Line 5:
+  Tesseract          [0.96]: की अपेक्षा नहीं
+  RapidOCR           [0.94]: की अपेक्षा नहीं रहती।
+  Tesseract (best)   [0.88]: की अपेक्षा नहीं रहती ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: की अपेक्षा नहीं रहती।
+Line 6:
+  Tesseract          [0.95]: कोई गुरू, कोई ग्रेथ आपको उससे अधिक नहीं बता
+  RapidOCR           [0.96]: कोई गुरू, कोई ग्रथ आपको उसे अधिक नहीं बता
+  Tesseract (best)   [0.95]: कोई गुरू, कोई ग्रेथ आपको उससे अधिक नहीं बता
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: कोई गुरू, कोई ग्रेथ आपको उससे अधिक नहीं बता
+Line 7:
+  Tesseract          [0.92]: सकता जो तम जानते ।
+  RapidOCR           [0.96]: सकता जो तुम जानते हो।
+  Tesseract (best)   [0.89]: सकता जो तम जानते हो ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: सकता जो तम जानते हो।
+
+[12:05] method=majority+consensus agreement=0.939
+Line 1:
+  Tesseract          [0.94]: क्या तुम नहीं जानते कि उत्पन्न हुई वस्तु से हमारा नित्य
+  RapidOCR           [0.94]: क्या तुम नहीं जानते कि उत्पत्र हुई वस्तु से हमारा नित्य
+  Tesseract (best)   [0.93]: क्या तुम नहीं जानते कि उत्पन्न हुई वस्तु से हमारा नित्य
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: क्या तुम नहीं जानते कि उत्पन्न हुई वस्तु से हमारा नित्य
+Line 2:
+  Tesseract          [0.92]: संबंध नहीं है ? कौन-सा वेदान्त-दुर्शन इससे ज्यादा बता
+  RapidOCR           [0.96]: संबंध नहीं है? कौन-सा वेदान्त-दर्शन इससे ज्यादा बता
+  Tesseract (best)   [0.91]: संबंध नहीं है? कौन-सा वेदान्त-दुर्शन इससे ज्यादा बता
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: संबंध नहीं है? कौन-सा वेदान्त-दुर्शन इससे ज्यादा बता
+Line 3:
+  Tesseract          [0.95]: देगा? मैं पूछता हूं आपसे! आप भी जानते हो कि उत्पन्न
+  RapidOCR           [0.96]: देगा? मैं े पूछता हू आपसे! आप भी जानते हो कि उत्पत्र
+  Tesseract (best)   [0.95]: देगा? मैं पूछता हूं आपसे! आप भी जानते हो कि उत्पन्न
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: देगा? मैं पूछता हूं आपसे! आप भी जानते हो कि उत्पन्न
+Line 4:
+  Tesseract          [0.94]: हुई वस्तु से हमारा नित्य संबंध नहीं है।
+  RapidOCR           [0.94]: हुई वस्तु से हमारा नित्यर संबंध नहीं है।
+  Tesseract (best)   [0.95]: हुई वस्तु से हमारा नित्य संबंध नहीं है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: हुई वस्तु से हमारा नित्य संबंध नहीं है।
+Line 7:
+  Tesseract          [0.92]: फिर में ठेखो. तम्हारे अनभव का समर्थन करेगा
+  RapidOCR           [0.97]: फिर ग्रथ में देखो, वह तम्हारे अनभव का समर्थन करेगा
+  Tesseract (best)   [0.84]: फिर ग्रेथ में ठेखो. तम्द्वारे अनभ्रव का समर्थन करेगा
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.89)
+  Final: फिर ग्रथ में ठेखो. वह तम्हारे अनभव का समर्थन करेगा
+
+[12:28] method=consensus agreement=0.954
+Line 1:
+  Tesseract          [0.92]: इस नाते ग्रेथ की पूजा करो, आदर करो।
+  RapidOCR           [0.97]: इस नाते ग्रथ की पूजा करो, आदर करो।
+  Tesseract (best)   [0.93]: इस नाते ग्रेथ की पूजा करो, आदुर
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: इस नाते ग्रेथ की पूजा करो, आदर करो।
+Line 2:
+  Tesseract          [0.93]: लेकिन ग्रेथ की प्रक्रिया रट ली, सीख़ ली और अपने
+  RapidOCR           [0.98]: लेकिन ग्थ की प्रक्रिया रट ली, सीख ली और अपने जा
+  Tesseract (best)   [0.92]: लेकिन ग्रेथ की प्रक्रिया रट ली, सीख ली और अपने जा
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: लेकिन ग्रेथ की प्रक्रिया रट ली, सीख ली और अपने जा
+Line 3:
+  Tesseract          [0.95]: हुए का किया
+  RapidOCR           [0.98]: हुए का किया अनादर।
+  Tesseract (best)   [0.87]: हुए का किया अनादुर।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: हुए का किया अनादर।
+Line 6:
+  Tesseract          [0.95]: इसलिए जाने हुए का आदर करने पर दुर्शन तुम्हारे जीव
+  RapidOCR           [0.96]: इसलिए जाने हुए का आदर करने पर दर्शन तुम्हारे जीव
+  Tesseract (best)   [0.93]: इसलिए जाने हुए का आदर करने पर दर्शन तुम्हारे जीव
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: इसलिए जाने हुए का आदर करने पर दर्शन तुम्हारे जीव
+Line 7:
+  Tesseract          [0.78]: में अवतरित ढ़ोगा।
+  RapidOCR           [0.96]: में अवतरित होगा ।
+  Tesseract (best)   [0.91]: में अवतरित
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.89)
+  Final: में अवतरित होगा ।
+
+[12:55] method=majority+consensus+heuristic agreement=0.959
+Line 1:
+  Tesseract          [0.94]: बात-हम सबने ईश्वर को नहीं सुना क्या ? अगर सु
+  RapidOCR           [0.98]: तीसरी बात-हम सबने ईश्वर को नहीं सुना क्या? अगर सु
+  Tesseract (best)   [0.92]: बात-हम सबने ईश्वर को नहीं सुना क्या ? अगर सु
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: lone result is more complete and contains the majority text (confidence comparable)
+  Final: तीसरी बात-हम सबने ईश्वर को नहीं सुना क्या? अगर सु
+Line 3:
+  Tesseract          [0.89]: हां आस्था होती है वहां विश्वास आ जाता है और विश्वार
+  RapidOCR           [0.94]: जहां आस्था है होती है वहाँं विश्वास आ जाता है और विश्षास
+  Tesseract (best)   [0.95]: आस्था होती है वहां विश्वास आ जाता है और
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.91)
+  Final: जहां आस्था है होती है वहां विश्वास आ जाता है और विश्वास
+Line 5:
+  Tesseract          [0.93]: और प्रभु-प्राप्ति विश्वास के आधीन है।
+  RapidOCR           [0.94]: और प्रभु-प्रापति विश्वास के आधीन है।
+  Tesseract (best)   [0.91]: और प्रभु-प्राप्ति विश्वास के आधीन है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: और प्रभु-प्राप्ति विश्वास के आधीन है।
+Line 6:
+  Tesseract          [0.85]: आप झगड़ा किस्र बात पर करेंगे ?
+  RapidOCR           [0.97]: आप झगड़ा किस बात पर करेंगे?
+  Tesseract (best)   [0.94]: आप झगड़ा किस बात पर करेंगे?
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: आप झगड़ा किस बात पर करेंगे?
+
+[13:29] method=majority+consensus agreement=0.801
+Line 1:
+  Tesseract          [0.89]: कक नहा! नहा! हम मानग, हम राम का मानग,
+  RapidOCR           [0.96]: कि नहीं! नहीं! हम निराकार मानेंगे, हम राम को मानेंगे,
+  Tesseract (best)   [0.90]: नहा! नहा! हम मानग, हम राम का मानग,
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: कि नहा! नहा! हम निराकार मानग, हम राम का मानग,
+Line 3:
+  Tesseract          [0.91]: अरे भाई क्‍यों लड़ते हो ? तुम चाहे जिसको मानो, सुने हु
+  RapidOCR           [0.96]: अरे भाई क्यों ल लड़ते हो? तुम चाहे जिसको म मानो, सुने हुए
+  Tesseract (best)   [0.89]: भरे भाई क्यों लड़ते हो? तुम चाहे जिसको मानो, सुने हुए
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: अरे भाई क्यों ल लड़ते हो? तुम चाहे जिसको म मानो, सुने हुए
+Line 4:
+  Tesseract          [0.96]: प्रभु में जब तुम्हारी आस्था हो जायेगी जब विश्वास का
+  RapidOCR           [0.98]: प्रभु में जब तुम्हारी आस्था हो जायेगी जब विश्षास का
+  Tesseract (best)   [0.95]: प्रभु में जब तुम्हारी आस्था हो जायेगी जब विश्वास का
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: प्रभु में जब तुम्हारी आस्था हो जायेगी जब विश्वास का
+Line 5:
+  Tesseract          [0.92]: उदय होगा। जब विश्वास उदय होगा तब विश्वास के
+  RapidOCR           [0.97]: उदय होगा। जब विश्षास उदय होगा तब विश्षास के
+  Tesseract (best)   [0.89]: उदय होगा। जब विश्वास उदय होगा तब विश्वास के
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: उदय होगा। जब विश्वास उदय होगा तब विश्वास के
+Line 6:
+  Tesseract          [0.94]: आधीन है 'संबंध' और संबंध के आधीन है और
+  RapidOCR           [0.96]: आधीन है 'संबंध' और संबंध के आधीन है 'स्ृति' और
+  Tesseract (best)   [0.92]: है और संबंध के आधीन है “स्मृति” और
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.92)
+  Final: आधीन है 'संबंध' और संबंध के आधीन है 'स्ृति' और
+Line 8:
+  Tesseract         : (no line)
+  RapidOCR           [0.70]: ्मति
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
+  Final: ्मति
+
+[13:56] method=majority+consensus agreement=0.978
+Line 1:
+  Tesseract          [0.93]: त्येक भाई, प्रत्येक बहन जाने हुए का करके जीव
+  RapidOCR           [0.97]: प्रत्येक भाई, प्रत्येक बहन जाने हुए का आदर करके जीवन
+  Tesseract (best)   [0.88]: त्यिक भाई, प्रत्येक बहन जाने हुए का करके जीव'
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: प्रत्येक भाई, प्रत्येक बहन जाने हुए का आदर करके जीवन
+Line 4:
+  Tesseract          [0.93]: क्योंकि जाने हुए का आदर नहीं करते।
+  RapidOCR           [0.99]: क्योंकि जाने हुए का आदर नहीं करते।
+  Tesseract (best)   [0.90]: क्योंकि जाने हुए का नहीं करते ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: क्योंकि जाने हुए का आदर नहीं करते।
+Line 5:
+  Tesseract          [0.94]: हम और आप जानते हैं कि किसी भी वस्तु से हमारा नित
+  RapidOCR           [0.98]: हम और आप जानते हैं कि किसी भी वस्तु से हमारा नित्य
+  Tesseract (best)   [0.93]: हम और आप जानते हैं कि किसी भी वस्तु से हमारा नित
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: हम और आप जानते हैं कि किसी भी वस्तु से हमारा नित
+
+[14:27] method=majority+consensus agreement=0.937
+Line 1:
+  Tesseract          [0.95]: तो जब अहंता और ममता का त्याग नहीं करते तब
+  RapidOCR           [0.99]: तो जब अहंता और ममता का त्याग नहीं करते तब
+  Tesseract (best)   [0.96]: तो जब और ममता का त्याग नहीं करते तब
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: तो जब अहंता और ममता का त्याग नहीं करते तब
+Line 2:
+  Tesseract          [0.91]: निर्वासना प्राप्त नहीं होती।
+  RapidOCR           [0.96]: निर्वासना प्रापत नहीं होती।
+  Tesseract (best)   [0.93]: निर्वासना प्राप्त नहीं होती ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: निर्वासना प्राप्त नहीं होती ।
+Line 3:
+  Tesseract          [0.96]: जब निर्वासना प्राप्त नहीं होती तब तत्व ज्ञान प्राप्त नहीं
+  RapidOCR           [0.96]: जरब निर्वासना प्राप्त नहीं होती तब तत्व ज्ञान प्राप्त नहीं
+  Tesseract (best)   [0.95]: जब निर्वासना प्राप्त नहीं होती तब तत्व ज्ञान प्राप्त नहीं
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: जरब निर्वासना प्राप्त नहीं होती तब तत्व ज्ञान प्राप्त नहीं
+Line 5:
+  Tesseract          [0.90]: दूसरी बात-सुने हुए प्रभु में आस्था नहीं रखते ।
+  RapidOCR           [0.97]: दूसरी बात-सुने हुए प्रभु में आस्था नहीं रखते।
+  Tesseract (best)   [0.89]: दुसरी बात-सुने हुए प्रभु में आस्था नहीं रखते ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: दूसरी बात-सुने हुए प्रभु में आस्था नहीं रखते।
+Line 6:
+  Tesseract          [0.93]: जब आस्था नहीं रखते तो वस्तु-विश्वास नहीं टूटता,
+  RapidOCR           [0.94]: जब आस्था नहीं रखते तो वस्तु-विश्षास नहीं टूटता,
+  Tesseract (best)   [0.92]: जब आस्था नहीं रखते तो वस्तु-विश्वास नहीं टूटता,
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: जब आस्था नहीं रखते तो वस्तु-विश्वास नहीं टूटता,
+Line 7:
+  Tesseract          [0.92]: व्यक्ति टटता तो निर्विकारता नहीं आती।
+  RapidOCR           [0.95]: व्यक्ति नहीं ट्टता तो निर्विकारता नहीं आती।
+  Tesseract (best)   [0.91]: व्यक्ति नहीं टटता तो नहीं आती ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.93)
+  Final: व्यक्ति नहीं ट्टता तो निर्विकारता नहीं आती।
+
+[14:56] method=majority+consensus agreement=0.741
+Line 1:
+  Tesseract          [0.92]: जब प्रभु विश्वास नहीं करते तो स्मृति उदय नहीं होती।
+  RapidOCR           [0.94]: जब प्रभु विश्षास ं नहीं करते तो स्मृति उदय नहीं होती।
+  Tesseract (best)   [0.91]: जब प्रभु विश्वास नहीं करते तो स्मृति उदय नहीं
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: जब प्रभु विश्वास ं नहीं करते तो स्मृति उदय नहीं होती।
+Line 2:
+  Tesseract          [0.96]: कहने का तात्पर्य है कि यह जो मानव जीवन की तीन
+  RapidOCR           [0.97]: कहने व का तात्पर्य है कि यह जो मानव जीवन की तीन
+  Tesseract (best)   [0.96]: कहने का तात्पर्य है कि यह जो मानव जीवन की तीन
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: कहने व का तात्पर्य है कि यह जो मानव जीवन की तीन
+Line 3:
+  Tesseract          [0.94]: विभूतियां है-प्रत्येक भाई मिले हुए का सदुपयोग कर
+  RapidOCR           [0.95]: विभूतिया है-प्त्येक भाई मिले ह् के हुए का सदुपयोग कर
+  Tesseract (best)   [0.94]: विभूतियां है-प्रत्येक भाई मिले हुए का सदुपयोग कर
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: विभूतियां है-प्रत्येक भाई मिले हुए का सदुपयोग कर
+Line 4:
+  Tesseract          [0.93]: सकता है, जाने हुए का आदर कर सकता है, सुने हुए में
+  RapidOCR           [0.98]: सकता है, जाने हुए का आदर कर सकता है, सुने हुए में
+  Tesseract (best)   [0.96]: सकता है, जाने हुए का कर सकता है, सुने हुए में
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: सकता है, जाने हुए का आदर कर सकता है, सुने हुए में
+Line 6:
+  Tesseract          [0.92]: तो भाई हम सबको तीन बातें प्राप्त हो सकती हैं;-भौतिक:
+  RapidOCR           [0.98]: तो भाई हम सबको तीन बातेंप्रप्त हो सकती है;-भौतिक
+  Tesseract (best)   [0.96]: तो भाई हम सबको तीन बातें प्राप्त हो सकती
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: तो भाई हम सबको तीन बातेंप्राप्त हो सकती है;-भौतिक
+Line 7:
+  Tesseract          [0.91]: दृष्टि से-विश्व प्रेम की प्राप्ति, अध्यात्म-दृष्टि से-तत्वनिष्ठा
+  RapidOCR           [0.86]: ह् से-विश्व ्रेम की प्राप्ति, अध्यातम-दृष्ट सेतत्वनिष्या
+  Tesseract (best)   [0.88]: दृष्टि से-विश्व प्रेम की प्राप्ति, अध्यात्म-दृष्टि से-तत्वनिष्ठा
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: दृष्टि से-विश्व प्रेम की प्राप्ति, अध्यात्म-दृष्टि से-तत्वनिष्ठा
+
+[15:36] method=majority+consensus agreement=0.929
+Line 2:
+  Tesseract          [0.85]: मिला ।
+  RapidOCR           [0.98]: मिला क्या?-प्रेम ।
+  Tesseract (best)   [0.85]: मिला क्या ?-प्रेम ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: मिला क्या?-प्रेम ।
+Line 3:
+  Tesseract          [0.85]: प्रेम प्राप्त हुआ
+  RapidOCR           [0.96]: प्रम प्राप्त हुआ।
+  Tesseract (best)   [0.84]: प्रेम प्राप्त हुआ ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: प्रेम प्राप्त हुआ ।
+Line 4:
+  Tesseract          [0.96]: अब जहां प्रेम की अभिव्यक्ति है जीवन में, आप ही
+  RapidOCR           [0.95]: अब जहां ्रेम की अभिव्यक्ति है जीवन में, आप ही
+  Tesseract (best)   [0.96]: अब जहां प्रेम की अभिव्यक्ति है जीवन में, आप ही
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: अब जहां प्रेम की अभिव्यक्ति है जीवन में, आप ही
+Line 6:
+  Tesseract          [0.93]: प्रेम ने प्रेमास्पदु से भिन्न को कभी देखा?
+  RapidOCR           [0.96]: प्रम ने प्रमास्पद से भित्र को कभी देखा?
+  Tesseract (best)   [0.93]: प्रेम ने प्रेमास्पद से भिन्न को कभी देखा ?
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: प्रेम ने प्रेमास्पद से भिन्न को कभी देखा ?
+
+[16:21] method=majority+consensus agreement=0.766
+Line 2:
+  Tesseract          [0.92]: प्रेमी की दृष्टि में प्रेमास्पदु से भिन्न कोई ओर हो! अच्छा,
+  RapidOCR           [0.93]: प्रमी की हृष्ट में ्रेमास्पद से भित्र कोई ओर हो! अच्छा,
+  Tesseract (best)   [0.96]: प्रेमी की दृष्टि में से भिन्न कोई ओर हो! अच्छा,
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.89)
+  Final: प्रेमी की दृष्टि में ्रेमास्पद से भिन्न कोई ओर हो! अच्छा,
+Line 3:
+  Tesseract          [0.94]: कोई भी प्रेमी यह सिद्ध कर सकते हैं क्या?
+  RapidOCR           [0.96]: कोई भी प्रेमी यह सिद्र कर सकते हैं क्या?
+  Tesseract (best)   [0.93]: कोई भी प्रेमी यह सिद्ध कर सकते हैं क्या?
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: कोई भी प्रेमी यह सिद्ध कर सकते हैं क्या?
+Line 4:
+  Tesseract          [0.92]: कि प्रेमी ने प्रेमास्पदु से कुछ मांगा हो ?
+  RapidOCR           [0.98]: कि प्रेमी ने प्रेमास्पद से कुछ मांगा हो?
+  Tesseract (best)   [0.92]: कि प्रेमी ने प्रेमास्पद्‌ से कुछ मांगा हो?
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: कि प्रेमी ने प्रेमास्पद से कुछ मांगा हो?
+Line 5:
+  Tesseract          [0.95]: कोई सिद्ध नहीं कर सकता।
+  RapidOCR           [0.95]: कोई सिद्र नहीं कर सकता ।
+  Tesseract (best)   [0.91]: कोई सिद्ध नहीं कर सकता ।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: कोई सिद्ध नहीं कर सकता।
+Line 6:
+  Tesseract          [0.92]: किसी ने प्रेमास्पद से कुछ नहीं मांगा ओर किसी प्रेमी के
+  RapidOCR           [0.96]: किसी ने प्रेमास्पद से कुछ नहीं मांगा ओर किसी प्रमी की
+  Tesseract (best)   [0.94]: किसी ने प्रेमास्पद्‌ से कुछ नहीं मांगा ओर किसी प्रेमी क
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: किसी ने प्रेमास्पद से कुछ नहीं मांगा ओर किसी प्रेमी की
+Line 7:
+  Tesseract          [0.73]: प्रेमास्पट से भिन्न पर हृष्टि गयी ।
+  RapidOCR           [0.92]: प्रेमास्पद से भित्र पर दृष्ट नहीं गयी।
+  Tesseract (best)   [0.88]: प्रेमास्पठ से पर नहीं गयी ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.78)
+  Final: प्रेमास्पद से भित्र पर दृष्ट नहीं गयी।
+
+[16:49] method=majority+consensus agreement=0.904
+Line 1:
+  Tesseract          [0.95]: तात्पर्य क्या निकला ? ऐसा कोई प्रेमी आपको मिले जो
+  RapidOCR           [0.94]: तात्पर्य क्या निकला? ऐसा कोरई प्रेमी आपको मिले जो
+  Tesseract (best)   [0.92]: तात्पर्य क्या निकला? ऐसा कोई प्रेमी आपको मिले जो
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: तात्पर्य क्या निकला? ऐसा कोरई प्रेमी आपको मिले जो
+Line 2:
+  Tesseract          [0.94]: आपसे प्रेम करे ओर आपसे कुछ न मांगे।
+  RapidOCR           [0.93]: आपसे ्रेम करे ओर आपसे कुछ न मांगे।
+  Tesseract (best)   [0.96]: आपसे प्रेम करे ओर आपसे कुछ न
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: आपसे प्रेम करे ओर आपसे कुछ न मांगे।
+Line 3:
+  Tesseract          [0.94]: आप उसको प्रेम करेंगे कि नहीं ? करेंगे।
+  RapidOCR           [0.94]: आप उसको प्रम केंे कि नहीं? करेंे।
+  Tesseract (best)   [0.93]: आप उसको प्रेम करेंगे कि नहीं? करेंगे ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: आप उसको प्रेम करेंगे कि नहीं? करेंगे ।
+Line 4:
+  Tesseract          [0.90]: तो प्रेमास्पद प्रेमी हो गया और प्रेमी प्रेमास्पदु हो गया।
+  RapidOCR           [0.95]: तो प्रेमास्पद प्रेमी हो गया और प्रेमी छ प्रेमास्पद हो गया।
+  Tesseract (best)   [0.92]: तो प्रेमास्पद प्रेमी हो गया और प्रेमी प्रेमास्पद हो गया।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: तो प्रेमास्पद प्रेमी हो गया और प्रेमी प्रेमास्पद हो गया।
+Line 5:
+  Tesseract          [0.91]: लेकिन क्या प्रेमी यह चाहता है कि मेरा प्रेमास्पद प्रेमी हूं
+  RapidOCR           [0.97]: लेकिन क्या प्रेमी यह चाहता है कि मेरा प्रेमास्पद प्रेमी हो
+  Tesseract (best)   [0.89]: लेकिन क्या प्रेमी यह चाहता है कि मेरा प्रेमास्पद प्रेमी हूं
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: लेकिन क्या प्रेमी यह चाहता है कि मेरा प्रेमास्पद प्रेमी हूं
+
+[17:11] method=majority+consensus agreement=0.939
+Line 1:
+  Tesseract          [0.93]: यह नहीं कहता कि मेरा प्रेम प्रेमास्पद प्रेमी हो जाये
+  RapidOCR           [0.97]: प्रेमी यह नहीं कहता कि मेरा प्रेम प्रेमास्पद प्रेमी हो जाये
+  Tesseract (best)   [0.93]: प्रेमी यह नहीं कहता कि मेरा प्रेम प्रेमास्पद प्रेमी हो जाये
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: प्रेमी यह नहीं कहता कि मेरा प्रेम प्रेमास्पद प्रेमी हो जाये
+Line 2:
+  Tesseract          [0.92]: नेकिन प्रेमास्पदु का स्वभाव है कि प्रेमी हो जात
+  RapidOCR           [0.97]: लेकिन प्रेमास्द का स्वभाव है कि प्रेमास्द प्रेमी हो जात
+  Tesseract (best)   [0.90]: नेकिन प्रेमास्पद का स्व भाव है कि प्रेमास्पद प्रेमी हो जात
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: नेकिन प्रेमास्द का स्वभाव है कि प्रेमास्द प्रेमी हो जात
+Line 3:
+  Tesseract          [0.93]: है। क्यों? प्रेमास्पदु कहते ही उसको हैं जो सब प्रकार से
+  RapidOCR           [0.97]: है। क्यों? प्रमास्पद कहते ही उसको हैं जो सब प्रकार से
+  Tesseract (best)   [0.92]: है। क्यों ? प्रेमास्पद कहते ही उसको हैं जो सब प्रकार से
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: है। क्यों ? प्रेमास्पद कहते ही उसको हैं जो सब प्रकार से
+Line 5:
+  Tesseract          [0.78]: और इचधर प्रेमी ।
+  RapidOCR           [1.00]: और इधर प्रेमी।
+  Tesseract (best)   [0.94]: और प्रेमी ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: और इधर प्रेमी।
+
+[17:36] method=majority agreement=0.980
+Line 6:
+  Tesseract          [0.92]: नेकिन जब उसे प्रेम की प्राप्ति होती है तब न भोग चाहत
+  RapidOCR           [0.97]: लेकिन जब उसे प्ेम की प्राप्ति होती है तब न भोग चाहत
+  Tesseract (best)   [0.96]: लेकिन जब उसे प्रेम की प्राप्ति होती है तब न भोग चाहत
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: लेकिन जब उसे प्ेम की प्राप्ति होती है तब न भोग चाहत
+Line 7:
+  Tesseract          [0.71]: है न मोक्ष है।
+  RapidOCR           [0.96]: है न मोक्ष चाहता है।
+  Tesseract (best)   [0.94]: है न मोक्ष चाहता है।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: है न मोक्ष चाहता है।
+
+[17:57] method=majority+consensus agreement=0.973
+Line 1:
+  Tesseract          [0.94]: तो भोग और मोख को जब ठुकरा देता है जीव, तब उसः
+  RapidOCR           [0.97]: तो भोग और म मोख को जब ठुकरा देता है जीव, तब उसमें
+  Tesseract (best)   [0.94]: तो भोग और मोख को जब देता है जीव, तब उसः
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.93)
+  Final: तो भोग और म मोख को जब ठुकरा देता है जीव, तब उसःमें
+Line 3:
+  Tesseract          [0.93]: जब उसमें प्रेम की अभिव्यक्ति होती है तो उस प्रेम :
+  RapidOCR           [0.96]: और जब उसमें प्रम की अभिव्यक्ति होती है तो उस प्रेम े
+  Tesseract (best)   [0.96]: जब उसमें प्रेम की अभिव्यक्ति होती है तो उस
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.95)
+  Final: और जब उसमें प्रेम की अभिव्यक्ति होती है तो उस प्रेम े
+Line 4:
+  Tesseract          [0.93]: लिए ही प्रेमास्पदु ने मानव का निर्माण किया।
+  RapidOCR           [0.97]: लिए ही परेमास्पद ने मानव का निर्माण किया।
+  Tesseract (best)   [0.93]: लिए ही प्रेमास्पद ने मानव का निर्माण किया।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: लिए ही प्रेमास्पद ने मानव का निर्माण किया।
+
+[19:00] method=majority+consensus agreement=0.875
+Line 1:
+  Tesseract          [0.94]: और उस प्रेम को पाने के लिए आप जानते हैं! वह ब्रह्म ऊ
+  RapidOCR           [0.94]: और उस प्रेम को पाने के लिए आप जानते हैं! वह ब्रह्ा जे
+  Tesseract (best)   [0.92]: भौर उस प्रेम को पाने के लिए आप जानते हैं! वह ब्रह्म उ
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: और उस प्रेम को पाने के लिए आप जानते हैं! वह ब्रह् जे
+Line 2:
+  Tesseract          [0.91]: नेविशेष है, वह मैया यशोदा की गोद में आकर खेलता है
+  RapidOCR           [0.98]: निविशेष है, वह मैया यशोदा की गोद में आकर खेलता है
+  Tesseract (best)   [0.88]: है, वह मैया की गोद में आकर खेलता है
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: निविशेष है, वह मैया यशोदा की गोद में आकर खेलता है
+Line 3:
+  Tesseract          [0.94]: वह ब्रह्म सुदामा के साथ आकर मित्रता करता है।
+  RapidOCR           [0.90]: वह ब्रह्ा सुदामा के साथ आकर मितता ं करता है।
+  Tesseract (best)   [0.93]: वह ब्रह्म सुदामा के साथ आकर करता है।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.93)
+  Final: वह ब्रह् सुदामा के साथ आकर मितता ं करता है।
+Line 4:
+  Tesseract          [0.92]: वह ब्रह्म अम्मा कौशल्या की में आकर खेलता है।
+  RapidOCR           [0.98]: वह ब्रह् अम्मा कौशल्या की गोद में आकर खेलता है।
+  Tesseract (best)   [0.89]: वह ब्रह्म अम्मा कौशल्या की गोद में आकर खेलता है।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: वह ब्रह् अम्मा कौशल्या की गोद में आकर खेलता है।
+Line 5:
+  Tesseract          [0.94]: वह ब्रह्म निषाद को सखा बनाता है।
+  RapidOCR           [0.95]: वह ब्रह्ा निषाद को सखा ं बनाता है।
+  Tesseract (best)   [0.93]: वह ब्रह्म निषाद को सखा बनाता है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: वह ब्रह्म निषाद को सखा बनाता है।
+Line 6:
+  Tesseract          [0.93]: किसलिए भैया? प्रेम रस के आस्वादन के लिए।
+  RapidOCR           [0.98]: किसलिए भैया? प्रेम रस के आस्वादन के लिए।
+  Tesseract (best)   [0.90]: किसलिए भैया? प्रेम रस के आस्वादन के
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: किसलिए भैया? प्रेम रस के आस्वादन के लिए।
+
+[19:24] method=majority+consensus agreement=0.976
+Line 1:
+  Tesseract          [0.87]: तो जिस प्रेम रस के आस्वादन के लिए बह्य तरसता है उर
+  RapidOCR           [0.95]: तोजिस प्रेम रस के आस्वादन के लिए बह् ं तरसता है उस
+  Tesseract (best)   [0.90]: तो जिस प्रेम रस के आस्वादन के लिए बहा तरसता है उर
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: तोजिस प्रेम रस के आस्वादन के लिए बह् ं तरसता है उर
+Line 3:
+  Tesseract          [0.94]: सकता है? नहीं कर सकता।
+  RapidOCR           [0.96]: सकता है? नहीं कर सकता।
+  Tesseract (best)   [0.95]: सकता है? नहीं कर
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: सकता है? नहीं कर सकता।
+Line 6:
+  Tesseract          [0.93]: मैं भी तो मतवाला हूं।
+  RapidOCR           [0.92]: मैं भी तो मतवाला हूं।
+  Tesseract (best)   [0.95]: मैं भी तो मतवाला
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: मैं भी तो मतवाला हूं।
+Line 7:
+  Tesseract          [0.94]: बढ़ प्रेम तब प्राप्त होता है जब प्राणी एक बात मान ले।
+  RapidOCR           [0.96]: वह प्रेम तब प्राप्त होता है जब प्राणी एक बात मान ले।
+  Tesseract (best)   [0.90]: वह प्रेम तब प्राप्त होता है जब प्राणी एक बात मान ले ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: वह प्रेम तब प्राप्त होता है जब प्राणी एक बात मान ले।
+
+[19:51] method=majority+consensus agreement=0.909
+Line 1:
+  Tesseract          [0.90]: यह क्या है? यह कर्त्तव्य परायणता है-दूसरों के अधिकार
+  RapidOCR           [0.96]: यह क्या है? यह कर्तव्य परायणता है-दूसरो के अधिकारो
+  Tesseract (best)   [0.86]: पह क्या है? यह कर्त्तव्य परायणता है-दुसरों के अधिकार
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.95)
+  Final: यह क्या है? यह कर्त्तव्य परायणता है-दूसरों के अधिकार
+Line 2:
+  Tesseract          [0.96]: की रक्षा और अपने अधिकार का
+  RapidOCR           [0.94]: की रक्षा और अपने अधिकार का त्याग ।
+  Tesseract (best)   [0.94]: की रक्षा और अपने अधिकार का त्याग।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: की रक्षा और अपने अधिकार का त्याग ।
+Line 3:
+  Tesseract          [0.93]: इस बात को अपनाते ही, आप जानते हैं क्या होगा? राग
+  RapidOCR           [0.87]: इस बात को अपनाते ही, आप जानते हैं क्या होगा? राग
+  Tesseract (best)   [0.94]: इस बात को अपनाते ही, आप जानते हैं कया होगा? राग
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: इस बात को अपनाते ही, आप जानते हैं क्या होगा? राग
+Line 4:
+  Tesseract          [0.95]: रहित हो जायेंगे और क्रोध रहित हो जायेंगे।
+  RapidOCR           [0.97]: रहित हो जायेंगे और क्रोध र रहित हो जायेंगे।
+  Tesseract (best)   [0.93]: रहित हो जायेंगे और क्रोध रहित हो जायेंगे ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: रहित हो जायेंगे और क्रोध र रहित हो जायेंगे।
+Line 7:
+  Tesseract          [0.82]: और क्रोध रहित ? क्रोध कब आता ह्रै?
+  RapidOCR           [0.96]: होना और क्रोध रहित होना? क्रोध कब आता है?
+  Tesseract (best)   [0.90]: होना और क्रोध रठ्रित होना? क्रोध कब आता है ?
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: होना और क्रोध रहित होना? क्रोध कब आता है?
+
+[20:45] method=majority+consensus agreement=0.958
+Line 2:
+  Tesseract          [0.93]: राग की उत्पत्ति होगी। आज की स्त्री समझती
+  RapidOCR           [0.96]: नवीन राग की उत्पति होगी। आज की स्ली समझती है वि
+  Tesseract (best)   [0.92]: वीन राग की उत्पत्ति होगी। आज की स्त्री समझती है रि
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.90)
+  Final: नवीन राग की उत्पत्ति होगी। आज की स्त् समझती है वि
+Line 5:
+  Tesseract          [0.94]: पति समझता है कि हमने बड़ा विकास कर लिया।
+  RapidOCR           [0.96]: पति समझता है कि हमने बड़ा विकास कर लिया।
+  Tesseract (best)   [0.96]: पति समझता है कि हमने बड़ा विकास कर
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: पति समझता है कि हमने बड़ा विकास कर लिया।
+Line 7:
+  Tesseract          [0.91]: पति की सठा के लिए ठासी बन गयी जो स्वामिनी थी।
+  RapidOCR           [0.95]: पति की सदा के लिए दासी बन गयी जो स्वामिनी थी।
+  Tesseract (best)   [0.91]: पति की सदा के लिए ठासी बन गयी जो स्वामिनी थी ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: पति की सदा के लिए ठासी बन गयी जो स्वामिनी थी।
+
+[21:00] method=majority+heuristic agreement=0.858
+Line 1:
+  Tesseract          [0.84]: करक का स्वाभिना आर
+  RapidOCR           [0.91]: औधिकार त्याग करक स्तो पत को स्वामिनों और आधिका
+  Tesseract (best)   [0.69]: जी स्ला का आर आजा
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: औधिकार त्याग करक स्तो पत को स्वामिनों और आधिका
+Line 5:
+  Tesseract          [0.96]: समाज का
+  RapidOCR           [0.95]: समाज का स्वामी।
+  Tesseract (best)   [0.91]: समाज का स्वामी ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: समाज का स्वामी।
+
+[21:27] method=majority+heuristic agreement=0.871
+Line 1:
+  Tesseract          [0.86]: करक का आर
+  RapidOCR           [0.91]: ओधिकार त्याग करक स्तो पत की स्वामिनों और आधिका
+  Tesseract (best)   [0.69]: जी स्ला का आर जा
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: ओधिकार त्याग करक स्तो पत की स्वामिनों और आधिका
+Line 3:
+  Tesseract          [0.96]: महाराज! जो समाज से अधिकार मांगता है वह समाज क
+  RapidOCR           [0.97]: महाराज! जो समाज से अधिकार म ंमांगता है वह समाज क
+  Tesseract (best)   [0.95]: महाराज! जो समाज से अधिकार मांगता है वह समाज क
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: महाराज! जो समाज से अधिकार मांगता है वह समाज क
+Line 5:
+  Tesseract          [0.96]: समाज का
+  RapidOCR           [0.98]: समाज का स्वामी।
+  Tesseract (best)   [0.91]: समाज का स्वामी ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: समाज का स्वामी।
+
+[21:51] method=majority+consensus agreement=0.927
+Line 1:
+  Tesseract          [0.90]: ले-महाराज जी! इतना अच्छा आदमी था कि खिला
+  RapidOCR           [0.93]: बोले- -महाराज जी! हुक्मी इतना अच्छा आदमी था कि खिलाे
+  Tesseract (best)   [0.90]: जी! हुक्मी इतना अच्छा आदमी था कि खिला
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.87)
+  Final: बोले- -महाराज जी! हुक्मी इतना अच्छा आदमी था कि खिला
+Line 2:
+  Tesseract          [0.93]: मय इतने प्यार से खिलाता था, चाहे उसके लिए कुछ न बच
+  RapidOCR           [0.98]: मय इतने प्यार से खिलाता था, , चाहे उसके लिए कुछ न बचे
+  Tesseract (best)   [0.93]: मय इतने प्यार से खिलाता था, चाहे उसके लिए कुछ न
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: मय इतने प्यार से खिलाता था, , चाहे उसके लिए कुछ न बचे
+Line 6:
+  Tesseract          [0.95]: तात्पर्य यह था कि अधिकार लालसा से रहित मजदूर मिल-
+  RapidOCR           [0.97]: तात्पर्य यह था कि अधिकार लालसा से रहित मजदूर मिल-
+  Tesseract (best)   [0.94]: तात्पर्य यह था कि अधिकार लालसा से रहित मजदुर मिल-
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: तात्पर्य यह था कि अधिकार लालसा से रहित मजदूर मिल-
+Line 7:
+  Tesseract          [0.94]: ओनर का स्वामी हो सकता है, निःसंदेह हो सकता है।
+  RapidOCR           [0.97]: ओनर का र स्वामी हो सकता है, निःसंदेह हो ं सकता है।
+  Tesseract (best)   [0.94]: ओनर का स्वामी हो सकता है, निःसंदेह हो सकता है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: ओनर का स्वामी हो सकता है, निःसंदेह हो सकता है।
+
+[22:52] method=majority+consensus agreement=0.882
+Line 1:
+  Tesseract          [0.88]: ही मैया! अधिकार लालसा से रहित भक्त भगवान क
+  RapidOCR           [0.97]: ऐसे ही भैया! अधिकार लालसा से रहित भक्त भगवान क
+  Tesseract (best)   [0.89]: ऐसे ही भैया! अधिकार लालसा से रहित भक्त भगवान क
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: ऐसे ही भैया! अधिकार लालसा से रहित भक्त भगवान क
+Line 3:
+  Tesseract          [0.97]: लेकिन यह मान मत लेना कि भगवान का भगवान होता
+  RapidOCR           [0.95]: लेकिन यहमान मत लेना कि भगवान का ंभगवान हू होता
+  Tesseract (best)   [0.96]: लेकिन यह मान मत लेना कि भगवान का भगवान होता
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: लेकिन यह मान मत लेना कि भगवान का भगवान होता
+Line 4:
+  Tesseract          [0.94]: है। यह मत सोच लेना वरना चौपट हो जायेगा।
+  RapidOCR           [0.95]: है। यह मत र सोच लेना वरना चौपट हो जायेगा।
+  Tesseract (best)   [0.93]: है। यह मत सोच लेना वरना चौपट हो जायेगा।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: है। यह मत सोच लेना वरना चौपट हो जायेगा।
+Line 5:
+  Tesseract          [0.94]: मैं आपसे पूछता हूँ कि भगवान श्याम सुंदर ने किससे यह
+  RapidOCR           [0.94]: मैं आपसे पूछता हूँ कि भगवान श्याम सुंदर नेकिससे यह
+  Tesseract (best)   [0.92]: मैं आपसे पूछता हूं कि भगवान श्याम सुंदर ने किससे यह
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: मैं आपसे पूछता हूँ कि भगवान श्याम सुंदर नेकिससे यह
+Line 6:
+  Tesseract          [0.96]: कहा कि तुम एक बार कह दो कि मैं तुम्हारा बेपढ़ी-
+  RapidOCR           [0.93]: कहा कि तुम एक बार कह दो कि मैं तुम्हा हू-उन बेपढ़ी
+  Tesseract (best)   [0.94]: कहा कि तुम एक बार कह दो कि मैं तुम्हारा हूं-उन बेपढ़ी-
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: कहा कि तुम एक बार कह दो कि मैं तुम्हा हू-उन बेपढ़ी-
+Line 7:
+  Tesseract          [0.91]: लिखी गोपियों से कहा महाराज! क्‍यों कहा ?
+  RapidOCR           [0.94]: लिखी गोपियों से कहा महाराज! क्यों ं कहा?
+  Tesseract (best)   [0.89]: लिखी गोपियों से कहा महाराज! क्यों कहा?
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: लिखी गोपियों से कहा महाराज! क्‍यों कहा ?
+
+[23:25] method=majority+consensus agreement=0.940
+Line 1:
+  Tesseract          [0.84]: यह है कर्त्तव्य परायणता
+  RapidOCR           [0.89]: यह हैव कर्तव्य परायणता।
+  Tesseract (best)   [0.72]: यह है परायणता ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.92)
+  Final: यह हैव कर्तव्य परायणता।
+Line 2:
+  Tesseract          [0.88]: इस कर्त्तव्य परायणता की भामि में क्या प्राप्त होता है?
+  RapidOCR           [0.98]: इस कर्तव्य परायणता की भूमि में क्याप्राप्त ह होता है?
+  Tesseract (best)   [0.89]: इस कर्तव्य परायणता की भूमि में कया प्राप्त होता है?
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: इस कर्तव्य परायणता की भूमि में क्याप्राप्त ह होता है?
+Line 3:
+  Tesseract          [0.95]: योग प्राप्त होता है।
+  RapidOCR           [0.97]: योग प्रप्त होता है।
+  Tesseract (best)   [0.94]: योग प्राप्त होता है।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: योग प्राप्त होता है।
+Line 4:
+  Tesseract          [0.92]: कैसे ? विचार करें-जिस समय हमारे की रक्षा
+  RapidOCR           [0.96]: कैसे? विचार करे-जिस समय हमारे अधिकार की रक्षा
+  Tesseract (best)   [0.94]: कैसे? विचार करें-जिस समय हमारे अधिकार की रक्षा
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: कैसे? विचार करे-जिस समय हमारे अधिकार की रक्षा
+Line 6:
+  Tesseract          [0.93]: का फल है-विस्मृति। तीन बातों की विस्मृति होती है
+  RapidOCR           [0.96]: क्रोध का फल है-विस्मृति । तीन बातों की विस्मृति होती है
+  Tesseract (best)   [0.90]: कोध का फल है-विस्मृति । तीन बातों की विस्मृति होती है
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: क्रोध का फल है-विस्मृति । तीन बातों की विस्मृति होती है
+
+[24:17] method=majority agreement=0.975
+Line 1:
+  Tesseract          [0.93]: जहां क्रोध आयेगा महाराज! वहां विस्मृति आ जायेगी।
+  RapidOCR           [0.99]: जहां क्रोध आयेगा महाराज! वहां विस्मृति आ जायेगी।
+  Tesseract (best)   [0.86]: जहां आयेगा महाराज! वहां विस्मृति आ जायेगी ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: जहां क्रोध आयेगा महाराज! वहां विस्मृति आ जायेगी।
+Line 5:
+  Tesseract          [0.87]: आप ही सोचो-“जड़ता, पराधीनता और विस्मृति' हमक
+  RapidOCR           [0.93]: आप ही र सोचो-'जड़ता, पराधीनता और विस्मृति' हमको
+  Tesseract (best)   [0.81]: आप ही सोचो-“ जड़ता, पराधीनता और विस्मृति” हमक
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: आप ही सोचो-“जड़ता, पराधीनता और विस्मृति' हमक
+Line 6:
+  Tesseract          [0.91]: आपको है? जी? नहीं है।
+  RapidOCR           [0.99]: आपको अभीष्ट है? जी? नहीं है।
+  Tesseract (best)   [0.89]: आपको अभीष्ट है? जी? नहीं है।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: आपको अभीष्ट है? जी? नहीं है।
+
+[24:41] method=majority+consensus+heuristic agreement=0.963
+Line 1:
+  Tesseract          [0.92]: क्योंकि विद्यमान राग नाश नहीं होगा।
+  RapidOCR           [0.91]: क्योंकि विद्यरमान राग नाश ंनहीं होगा।
+  Tesseract (best)   [0.85]: क्योंकि विद्यमान राग नाश नहीं होगा ।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: क्योंकि विद्यमान राग नाश नहीं होगा।
+Line 3:
+  Tesseract          [0.95]: और दूसरों के अधिकार को न देना यह विद्यमान राग के
+  RapidOCR           [0.93]: और दूसरों के अधिकार को न देना यह विद्यमान राग को
+  Tesseract (best)   [0.93]: और दुसरों के अधिकार को न देना यह विद्यमान राग के
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: और दूसरों के अधिकार को न देना यह विद्यमान राग के
+Line 5:
+  Tesseract          [0.95]: लेकिन अपने को होना है-राग
+  RapidOCR           [0.97]: लेकिन अपने को होना है-राग रहित।
+  Tesseract (best)   [0.87]: लेकिन अपने को होना है-राग रहित ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: लेकिन अपने को होना है-राग रहित।
+Line 6:
+  Tesseract          [0.95]: क्योंकि राग रहित हुए बिना मानवता का विकास नहीं
+  RapidOCR           [0.98]: क्योंकि राग र रहित हुए बिना मानवता का विकास नहीं
+  Tesseract (best)   [0.94]: क्योंकि राग रहित हुए बिना मानवता का विकास नहीं
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: क्योंकि राग र रहित हुए बिना मानवता का विकास नहीं
+Line 7:
+  Tesseract          [0.63]: ढोला
+  RapidOCR           [0.86]: होता ।
+  Tesseract (best)  : (no line)
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: higher calibrated confidence (+0.32)
+  Final: होता ।
+
+[25:36] method=majority+consensus agreement=0.937
+Line 1:
+  Tesseract          [0.95]: इतना ही राग रहित भूमि में योग ईश्वरवादी को मिलेगा,
+  RapidOCR           [0.94]: इतना ही राग रहित भूम में योग ईश्रवादी को मिलेगा,
+  Tesseract (best)   [0.94]: इतना ही राग रहित भूमि में योग ईश्वरवादी को मिलेगा,
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: इतना ही राग रहित भूमि में योग ईश्वरवादी को मिलेगा,
+Line 2:
+  Tesseract          [0.94]: अनीश्वरवादी को नहीं मिलेगा-ऐसी बात नहीं; कि
+  RapidOCR           [0.95]: अनीश्वरवादी को नहीं मिलेगा-ऐसी बात नहीं; कि
+  Tesseract (best)   [0.95]: को नहीं मिलेगा-ऐसी बात नहीं; कि
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: अनीश्वरवादी को नहीं मिलेगा-ऐसी बात नहीं; कि
+Line 3:
+  Tesseract          [0.86]: को मिलेगा, अनअध्यात्मवादी को नहीं-ऐस
+  RapidOCR           [0.96]: अध्यात्मवादी को मिलेगा, अनअध्या्मवादी को नहीं-ऐसे
+  Tesseract (best)   [0.83]: प्रथ्यात्मवादी को मिलेगा, अनअध्यात्मवादी को नहीं-ऐर
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.88)
+  Final: अध्यात्मवादी को मिलेगा, अनअध्यामवादी को नहीं-ऐसे
+Line 5:
+  Tesseract          [0.95]: आप चाहे जो कुछ मानते हों, चाहे नहीं-आप राग-रहित्
+  RapidOCR           [0.96]: आप चाहे जो कुछ म मानते हों, चाहे नहीं-आप राग-रहित
+  Tesseract (best)   [0.95]: आप चाहे जो कुछ मानते हों, चाहे नहीं-आप
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: आप चाहे जो कुछ म मानते हों, चाहे नहीं-आप राग-रहित
+Line 6:
+  Tesseract          [0.93]: हो
+  RapidOCR           [0.93]: हो जायंगे।
+  Tesseract (best)   [0.86]: हो जायेंगे।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: हो जायंगे।
+Line 7:
+  Tesseract          [0.95]: राग रहित होते ही सबको योग मिल जायेगा।
+  RapidOCR           [0.98]: राग रहित होते ही सबको योग मिल जायेगा।
+  Tesseract (best)   [0.96]: राग रहित होते ही सबको योग मिल
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: राग रहित होते ही सबको योग मिल जायेगा।
+
+[25:57] method=majority+consensus agreement=0.974
+Line 2:
+  Tesseract          [0.96]: लेकिन एक बात ध्यान रखनी पड़ेगी कि जब योग की
+  RapidOCR           [0.98]: लेकिन एक बात ध्यान रखनी पड़गी कि जब योग की
+  Tesseract (best)   [0.96]: लेकिन एक बात ध्यान रखनी पड़ेगी कि जब योग की
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: लेकिन एक बात ध्यान रखनी पड़ेगी कि जब योग की
+Line 3:
+  Tesseract          [0.88]: एप्ति होती है, सबसे पहले वहां शांति रस की अभिव्यकि
+  RapidOCR           [0.94]: प्राप्ति होती है, सबसे पहले वहां शांति रस की अभिव्यक्ति
+  Tesseract (best)   [0.95]: होती है, सबसे पहले वहां शांति रस की
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.92)
+  Final: प्राप्ति होती है, सबसे पहले वहां शांति रस की अभिव्यक्ति
+Line 5:
+  Tesseract          [0.93]: जब शांति रस का भोग नहीं करेंगे तो स्वाधीनता का रस
+  RapidOCR           [0.92]: जब शांति रस का भोग नहीं करेंगे तो स्वाधीनता का रस
+  Tesseract (best)   [0.95]: जब शांति रस का भोग नहीं करेंगे तो स्वाधीनता का
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: जब शांति रस का भोग नहीं करेंगे तो स्वाधीनता का रस
+
+[26:19] method=majority+consensus agreement=0.871
+Line 1:
+  Tesseract          [0.95]: और जब स्वाधीनता में संतुष्ट नहीं होंगे तब प्रेम की
+  RapidOCR           [0.94]: और जब स्वाधीनता मं में संतुष्ट नहीं होंगे तब प्रेम की
+  Tesseract (best)   [0.94]: और जब स्वाधीनता में संतुष्ट नहीं होंगे तब प्रेम की
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: और जब स्वाधीनता में संतुष्ट नहीं होंगे तब प्रेम की
+Line 2:
+  Tesseract          [0.93]: अभिव्यक्ति होगी।
+  RapidOCR           [0.98]: अभिव्यक्ति होगी।
+  Tesseract (best)   [0.94]: अभिव्यक्ति
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: अभिव्यक्ति होगी।
+Line 3:
+  Tesseract          [0.92]: इसलिए भाई! प्रेमास्पद कैसे हैं? इस पर दृष्टि मत डालो
+  RapidOCR           [0.92]: इसलिए भाई!प्रेमास्पद कैसे हैं? इस पर टृट्ट मत डालो।
+  Tesseract (best)   [0.95]: इसलिए भाई! प्रेमास्पद कैसे हैं? इस पर दृष्टि मत डालो
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: इसलिए भाई! प्रेमास्पद कैसे हैं? इस पर दृष्टि मत डालो
+Line 5:
+  Tesseract          [0.95]: लेकिन तुम्हें प्रेम की करनी है।
+  RapidOCR           [0.93]: लेकिन तुम्हे गरेम की अभिव्यक्ति करनी है।
+  Tesseract (best)   [0.93]: लेकिन तुम्हें प्रेम की अभिव्यक्ति करनी है।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: लेकिन तुम्हें प्रेम की अभिव्यक्ति करनी है।
+
+[27:09] method=majority+consensus agreement=0.696
+Line 1:
+  Tesseract          [0.94]: जीवन का आरंभ कहां से हुआ ? कर्त्तव्यपरायणता से।
+  RapidOCR           [0.93]: जीवन का आरंभ कहां से हुआ? कर्तव्यपरायणता से ।
+  Tesseract (best)   [0.87]: जीवन का आरंभ कहां से हुआ ? कर्त्तव्यपरायणता से ।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: जीवन का आरंभ कहां से हुआ ? कर्त्तव्यपरायणता से।
+Line 2:
+  Tesseract          [0.77]: मध्य कहां रहा? स्वाधीनता में, सामर्थ्य में ।
+  RapidOCR           [0.98]: मध्य कहां रहा? स्वाधीनता में, सामथ्थय में।
+  Tesseract (best)   [0.84]: मध्य कहां रहा? स्वाधीनता में, सामर्थ्य में ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: मध्य कहां रहा? स्वाधीनता में, सामर्थ्य में ।
+Line 3:
+  Tesseract          [0.95]: अंत कहां हुआ ? प्रेम की अभिव्यक्ति में जब प्रेम की
+  RapidOCR           [0.95]: अंत कहां हुआ? प्रे की अभिव्यक्ति में जब प्रेम की
+  Tesseract (best)   [0.94]: अंत कहां हुआ? प्रेम की अभिव्यक्ति में जब प्रेम की
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: अंत कहां हुआ? प्रेम की अभिव्यक्ति में जब प्रेम की
+Line 4:
+  Tesseract          [0.88]: अभिव्यक्ति हो जायेगी तब प्रेमास्पदु कैसे है? यह प्रश्न ई
+  RapidOCR           [0.97]: अभिव्यक्त हो जायेगी तब प्रेमास्पद कैसे है? यह परश्र ही
+  Tesseract (best)   [0.90]: अभिव्यक्ति हो जायेगी तब प्रेमास्पद कैसे है? यह प्रश्न ह
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: अभिव्यक्ति हो जायेगी तब प्रेमास्पद कैसे है? यह प्रश्न ही
+Line 5:
+  Tesseract          [0.95]: समाप्त हो जायेगा, हल हो जायेगा।
+  RapidOCR           [0.99]: समाप्त हो जायेगा, हल हो जायेगा।
+  Tesseract (best)   [0.96]: समाप्त हो जायेगा, हल हो
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: समाप्त हो जायेगा, हल हो जायेगा।

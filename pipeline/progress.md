@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-24T11:34:48Z
+- Last updated: 2026-12-24T20:57:13Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 31 |
-| Pending (eligible) | 55 |
+| Done | 32 |
+| Pending (eligible) | 54 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -79,7 +79,7 @@
 | pending | 2019-01-18 | 28:06 | [GDjds5Q1jhg](https://www.youtube.com/watch?v=GDjds5Q1jhg) | अपने जाने हुए असत्‌ के त्यागसे वर्तमानमें सिद्धि (19a) -   Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-01-17 | 29:56 | [rAGTdmkFIN0](https://www.youtube.com/watch?v=rAGTdmkFIN0) | Surrender All Your Resolves to Your Confidant (18a) - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-01-16 | 28:22 | [hBsY7BzO6XY](https://www.youtube.com/watch?v=hBsY7BzO6XY) | Circumstances Are Not Life (17a) - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2019-01-16 | 27:35 | [AHHYqFLWCqI](https://www.youtube.com/watch?v=AHHYqFLWCqI) | Yoga-Enlightenment-Love 17 (B) - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2019-01-16 | 27:35 | [AHHYqFLWCqI](https://www.youtube.com/watch?v=AHHYqFLWCqI) | Yoga-Enlightenment-Love 17 (B) - Swami Sri Sharnanand Ji Maharaj | 49 slides, processed 2026-12-24T20:57:13Z |
 | done | 2019-01-15 | 25:48 | [Izz8yaJ2ul4](https://www.youtube.com/watch?v=Izz8yaJ2ul4) | We Should Not Say Things We Wouldn't Want Said to Ourselves (16b) - Swami Sri Sharnanand Ji Maharaj | 45 slides, processed 2026-12-24T11:34:48Z |
 | done | 2019-01-13 | 27:31 | [GMWo2W9fxcM](https://www.youtube.com/watch?v=GMWo2W9fxcM) | इन्द्रियज्ञान-बुद्धिज्ञानका प्रभाव 16 (अ) - Swami Sri Sharnanand Ji Maharaj | 46 slides, processed 2026-12-24T11:19:29Z |
 | done | 2019-01-07 | 28:14 | [66ojwTehdUU](https://www.youtube.com/watch?v=66ojwTehdUU) | अपने सुख-दु:ख का कारण दूसरों को न मानें 15 (ब)    - Swami Sri Sharnanand Ji Maharaj | 45 slides, processed 2026-12-24T11:02:34Z |
