@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-25T01:39:16Z
+- Updated: 2026-12-25T01:52:00Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -42,7 +42,7 @@
 | pending | 2019-01-31 | 27:19 | [WHRAOqEieb4](https://www.youtube.com/watch?v=WHRAOqEieb4) | होनेवाला चिंतन करने वाला चिंतन से मिटेगा यह भ्रम है।  29(ब) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-31 | 30:35 | [5BJGdwXDj3o](https://www.youtube.com/watch?v=5BJGdwXDj3o) | प्रेमीजन कृप्या यह प्रवचन सुनना न चुकें। 29(अ) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-30 | 30:19 | [Lkxx0KI878E](https://www.youtube.com/watch?v=Lkxx0KI878E) | पराधीनता पसंद न करें- मिली हुई स्वाधीनताका दुरुपयोग न करें। 28(अ) - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2019-01-30 | 28:17 | [4HlAK_GthNY](https://www.youtube.com/watch?v=4HlAK_GthNY) | प्रभु को समझना नहीं है  स्वीकार करना है। 28(ब) - Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2019-01-30 | 28:17 | [4HlAK_GthNY](https://www.youtube.com/watch?v=4HlAK_GthNY) | प्रभु को समझना नहीं है  स्वीकार करना है। 28(ब) - Swami Sri Sharnanand Ji Maharaj | [txt](4HlAK_GthNY/transcript.txt) |
 | done | 2019-01-29 | 29:21 | [fcQ9Yaq6Q_4](https://www.youtube.com/watch?v=fcQ9Yaq6Q_4) | श्रीरामचरित्रके प्रेमी भक्त तथा तात्पर्य। 27(ब) - Swami Sri Sharnanand Ji Maharaj | [txt](fcQ9Yaq6Q_4/transcript.txt) |
 | done | 2019-01-29 | 31:00 | [2xO7qUB3ySA](https://www.youtube.com/watch?v=2xO7qUB3ySA) | जगत्‌ का निर्माण मानवके लिए-मानवका निर्माण प्रभु के लिए। 27(अ) - Swami Sri Sharnanand Ji Maharaj | [txt](2xO7qUB3ySA/transcript.txt) |
 | done | 2019-01-27 | 26:50 | [Z5Y2tRRr-68](https://www.youtube.com/watch?v=Z5Y2tRRr-68) | विवेकविरोधी कर्म-संबंध-विश्वासका त्याग सत्संग है। (26अ)- Swami Sri Sharnanand Ji Maharaj | [txt](Z5Y2tRRr-68/transcript.txt) |
