@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-25T17:48:21Z
+- Last updated: 2026-12-25T18:05:18Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 85 |
-| Pending (eligible) | 1 |
+| Done | 86 |
+| Pending (eligible) | 0 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -24,7 +24,7 @@
 | skipped (current year) | 2026-12-03 | 11:43 | [BCQGxRdDSVE](https://www.youtube.com/watch?v=BCQGxRdDSVE) | How to See the Divine in the World? \| Sant Vani (Part 7) - Swami Sri Sharnanand Ji Maharaj | - |
 | skipped (current year) | 2026-03-31 | 3:51:03 | [syjbrzjS96o](https://www.youtube.com/watch?v=syjbrzjS96o) | Ek Mahatma ka Prasad - Audio Book Part -2 along with Read Along Swami Sri Sharnanand Ji Maharaj | - |
 | skipped (current year) | 2026-03-27 | 5:46:52 | [Uelo0AFwG9c](https://www.youtube.com/watch?v=Uelo0AFwG9c) | Ek Mahatma ka Prasad - Audio Book Part -1 along with Read Along Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2023-06-17 | 7:08 | [9xfO-6SB7xY](https://www.youtube.com/watch?v=9xfO-6SB7xY) | शरणानन्दजी की वाणी का महात्म्य परिचय -देवकी जी 23(अ)1- Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2023-06-17 | 7:08 | [9xfO-6SB7xY](https://www.youtube.com/watch?v=9xfO-6SB7xY) | शरणानन्दजी की वाणी का महात्म्य परिचय -देवकी जी 23(अ)1- Swami Sri Sharnanand Ji Maharaj | 12 slides, processed 2026-12-25T18:05:18Z |
 | done | 2021-10-20 | 42:26 | [nJSxecMSMv8](https://www.youtube.com/watch?v=nJSxecMSMv8) | जगत भगवान्‌ ही है और कुछ नहीं है। 42(B) - Swami Sri Sharnanand Ji Maharaj | 45 slides, processed 2026-12-25T17:48:21Z |
 | done | 2021-10-18 | 52:10 | [Ybrsu0j9GME](https://www.youtube.com/watch?v=Ybrsu0j9GME) | प्रत्येक वस्तु या प्रभु की है या माया मात्र है, ...42(A)- Swami Sri Sharnanand Ji Maharaj | 54 slides, processed 2026-12-25T17:10:02Z |
 | done | 2021-10-16 | 36:31 | [aHZFaLGorwM](https://www.youtube.com/watch?v=aHZFaLGorwM) | सेवा त्याग प्रेम  41(B)- Swami Sri Sharnanand Ji Maharaj | 38 slides, processed 2026-12-25T16:43:42Z |

@@ -1,0 +1,2094 @@
+{
+  "source": "https://www.youtube.com/watch?v=9xfO-6SB7xY",
+  "language": "hin",
+  "engines": [
+    "tesseract",
+    "rapidocr",
+    "tesseract_best"
+  ],
+  "slides": [
+    {
+      "time": 0.0,
+      "timestamp": "00:00",
+      "all_times": [
+        0.0
+      ],
+      "final": "शरणान्दजी की वाणी का\nपरिचय के ८.\nमहात्म्य\n-देवकी जी",
+      "method": "majority+consensus+heuristic",
+      "agreement": 0.563,
+      "disagreements": [
+        {
+          "line": 1,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.62)",
+          "final": "शरणान्दजी की वाणी का",
+          "candidates": {
+            "tesseract": {
+              "text": "शरणानन्दजी ० ४ /",
+              "conf": 0.565,
+              "calibrated_conf": 0.486
+            },
+            "rapidocr": {
+              "text": "शरणान्दजी की वाणी का",
+              "conf": 0.942,
+              "calibrated_conf": 0.942
+            },
+            "tesseract_best": {
+              "text": "ही /",
+              "conf": 0.572,
+              "calibrated_conf": 0.504
+            }
+          },
+          "tesseract": "शरणानन्दजी ० ४ /",
+          "rapidocr": "शरणान्दजी की वाणी का",
+          "tesseract_best": "ही /",
+          "tess_conf": 0.565,
+          "rapid_conf": 0.942,
+          "tess_best_conf": 0.572
+        },
+        {
+          "line": 3,
+          "chosen": "tesseract_best",
+          "decision": "heuristic",
+          "reason": "near tie; preferred Tesseract (best)",
+          "final": "परिचय के ८.",
+          "candidates": {
+            "tesseract": {
+              "text": "परिचय ४: ।",
+              "conf": 0.691,
+              "calibrated_conf": 0.595
+            },
+            "rapidocr": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            },
+            "tesseract_best": {
+              "text": "परिचय के ८.",
+              "conf": 0.704,
+              "calibrated_conf": 0.62
+            }
+          },
+          "tesseract": "परिचय ४: ।",
+          "rapidocr": "",
+          "tesseract_best": "परिचय के ८.",
+          "tess_conf": 0.691,
+          "rapid_conf": 0.0,
+          "tess_best_conf": 0.704
+        },
+        {
+          "line": 4,
+          "chosen": "tesseract",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "महात्म्य",
+          "candidates": {
+            "tesseract": {
+              "text": "महात्म्य",
+              "conf": 0.917,
+              "calibrated_conf": 0.789
+            },
+            "rapidocr": {
+              "text": "महातम्य परिचय",
+              "conf": 0.941,
+              "calibrated_conf": 0.941
+            },
+            "tesseract_best": {
+              "text": "महात्म्य",
+              "conf": 0.876,
+              "calibrated_conf": 0.771
+            }
+          },
+          "tesseract": "महात्म्य",
+          "rapidocr": "महातम्य परिचय",
+          "tesseract_best": "महात्म्य",
+          "tess_conf": 0.917,
+          "rapid_conf": 0.941,
+          "tess_best_conf": 0.876
+        },
+        {
+          "line": 6,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "-देवकी जी",
+          "candidates": {
+            "tesseract": {
+              "text": "-ठेवकी जी",
+              "conf": 0.908,
+              "calibrated_conf": 0.781
+            },
+            "rapidocr": {
+              "text": "-देवकी जी",
+              "conf": 0.961,
+              "calibrated_conf": 0.961
+            },
+            "tesseract_best": {
+              "text": "-देवकी जी",
+              "conf": 0.883,
+              "calibrated_conf": 0.777
+            }
+          },
+          "tesseract": "-ठेवकी जी",
+          "rapidocr": "-देवकी जी",
+          "tesseract_best": "-देवकी जी",
+          "tess_conf": 0.908,
+          "rapid_conf": 0.961,
+          "tess_best_conf": 0.883
+        }
+      ],
+      "tesseract": "शरणानन्दजी ० ४ /\nबज\nपरिचय ४: ।\nमहात्म्य\n-ठेवकी जी",
+      "rapidocr": "शरणान्दजी की वाणी का\nमहातम्य परिचय\n-देवकी जी",
+      "tesseract_best": "ही /\nपरिचय के ८.\nमहात्म्य\nनी\n-देवकी जी",
+      "preprocess_variant": "gray",
+      "tight_crop": [
+        0,
+        0,
+        962,
+        564
+      ],
+      "deskew": 3.0,
+      "psms": [
+        4,
+        6
+      ],
+      "retry_used": true,
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 6.0,
+      "timestamp": "00:06",
+      "all_times": [
+        6.0
+      ],
+      "final": ", है. ड़ हि\nशरणान्दजी की वाणी का\nका डे\nमहात्म्य परिचय\n-देवकी जी",
+      "method": "consensus+heuristic",
+      "agreement": 0.471,
+      "disagreements": [
+        {
+          "line": 2,
+          "chosen": "tesseract_best",
+          "decision": "heuristic",
+          "reason": "higher calibrated confidence (+0.08)",
+          "final": ", है. ड़ हि",
+          "candidates": {
+            "tesseract": {
+              "text": "कि ५ क्र है ५ 5",
+              "conf": 0.626,
+              "calibrated_conf": 0.538
+            },
+            "rapidocr": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            },
+            "tesseract_best": {
+              "text": ", है. ड़ हि",
+              "conf": 0.703,
+              "calibrated_conf": 0.618
+            }
+          },
+          "tesseract": "कि ५ क्र है ५ 5",
+          "rapidocr": "",
+          "tesseract_best": ", है. ड़ हि",
+          "tess_conf": 0.626,
+          "rapid_conf": 0.0,
+          "tess_best_conf": 0.703
+        },
+        {
+          "line": 3,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "higher calibrated confidence (+0.52)",
+          "final": "शरणान्दजी की वाणी का",
+          "candidates": {
+            "tesseract": {
+              "text": "कै ड़",
+              "conf": 0.497,
+              "calibrated_conf": 0.427
+            },
+            "rapidocr": {
+              "text": "शरणान्दजी की वाणी का",
+              "conf": 0.948,
+              "calibrated_conf": 0.948
+            },
+            "tesseract_best": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            }
+          },
+          "tesseract": "कै ड़",
+          "rapidocr": "शरणान्दजी की वाणी का",
+          "tesseract_best": "",
+          "tess_conf": 0.497,
+          "rapid_conf": 0.948,
+          "tess_best_conf": 0.0
+        },
+        {
+          "line": 4,
+          "chosen": "tesseract",
+          "decision": "single",
+          "reason": "only Tesseract detected this line",
+          "final": "का डे",
+          "candidates": {
+            "tesseract": {
+              "text": "का डे",
+              "conf": 0.673,
+              "calibrated_conf": 0.579
+            },
+            "rapidocr": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            },
+            "tesseract_best": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            }
+          },
+          "tesseract": "का डे",
+          "rapidocr": "",
+          "tesseract_best": "",
+          "tess_conf": 0.673,
+          "rapid_conf": 0.0,
+          "tess_best_conf": 0.0
+        },
+        {
+          "line": 5,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.92)",
+          "final": "महात्म्य परिचय",
+          "candidates": {
+            "tesseract": {
+              "text": "महात्म्य",
+              "conf": 0.903,
+              "calibrated_conf": 0.777
+            },
+            "rapidocr": {
+              "text": "महात्य परिचय",
+              "conf": 0.946,
+              "calibrated_conf": 0.946
+            },
+            "tesseract_best": {
+              "text": "महात्म्य परिचय",
+              "conf": 0.814,
+              "calibrated_conf": 0.716
+            }
+          },
+          "tesseract": "महात्म्य",
+          "rapidocr": "महात्य परिचय",
+          "tesseract_best": "महात्म्य परिचय",
+          "tess_conf": 0.903,
+          "rapid_conf": 0.946,
+          "tess_best_conf": 0.814
+        }
+      ],
+      "tesseract": "कि ५ क्र है ५ 5\nकै ड़\nका डे\nमहात्म्य\n-देवकी जी",
+      "rapidocr": "शरणान्दजी की वाणी का\nमहात्य परिचय\n-देवकी जी",
+      "tesseract_best": "की\n, है. ड़ हि\nमहात्म्य परिचय\n-देवकी जी",
+      "preprocess_variant": "mask",
+      "tight_crop": [
+        0,
+        0,
+        962,
+        564
+      ],
+      "deskew": 3.0,
+      "psms": [
+        4,
+        6
+      ],
+      "retry_attempted": "gray",
+      "retry_agreement": 0.436,
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 39.0,
+      "timestamp": "00:39",
+      "all_times": [
+        39.0
+      ],
+      "final": "सन्तवाणी - भाग - ५ (क) परिचय :\nसन्त एवं भगवन्त के नाते, संघ एवं मानवता के नाते, मेरे\nआत्मीय प्रिय श्रोतागण!\nसन्त-वाणी का तृतीय टेप अंकित संकलन आपकी\nसेवा में प्रस्तुत करते हुय मुझे बड़ा हर्ष हो रहा है । प्रथम एवं\nद्वितीय संकलन का आपने बड़े ही आदर, प्रेम एवं उत्साह\nके साथ स्वागत किया तथा बड़ी ही संजीदगी के साथ उनका\nउपयोग कर उदे ्ैं।",
+      "method": "majority+consensus",
+      "agreement": 0.807,
+      "disagreements": [
+        {
+          "line": 2,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "सन्त एवं भगवन्त के नाते, संघ एवं मानवता के नाते, मेरे",
+          "candidates": {
+            "tesseract": {
+              "text": "एवं के नाते, संघ एवं मानवता के नाते, मेरे",
+              "conf": 0.96,
+              "calibrated_conf": 0.826
+            },
+            "rapidocr": {
+              "text": "सन्त एवं भगवन्त के नाते, संघ एवं मानवता के नाते, मेरे",
+              "conf": 0.969,
+              "calibrated_conf": 0.969
+            },
+            "tesseract_best": {
+              "text": "सन्त एवं भगवन्त के नाते, संघ एवं मानवता के नाते, मेरे",
+              "conf": 0.906,
+              "calibrated_conf": 0.798
+            }
+          },
+          "tesseract": "एवं के नाते, संघ एवं मानवता के नाते, मेरे",
+          "rapidocr": "सन्त एवं भगवन्त के नाते, संघ एवं मानवता के नाते, मेरे",
+          "tesseract_best": "सन्त एवं भगवन्त के नाते, संघ एवं मानवता के नाते, मेरे",
+          "tess_conf": 0.96,
+          "rapid_conf": 0.969,
+          "tess_best_conf": 0.906
+        },
+        {
+          "line": 4,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "सन्त-वाणी का तृतीय टेप अंकित संकलन आपकी",
+          "candidates": {
+            "tesseract": {
+              "text": "का तृतीय टेप अंकित संकलन आपकी",
+              "conf": 0.964,
+              "calibrated_conf": 0.829
+            },
+            "rapidocr": {
+              "text": "सन्त-वाणी का तृतीय टेप अंकित संकलन आपकी",
+              "conf": 0.978,
+              "calibrated_conf": 0.978
+            },
+            "tesseract_best": {
+              "text": "सन्त-वाणी का तृतीय टेप अंकित संकलन आपकी",
+              "conf": 0.909,
+              "calibrated_conf": 0.8
+            }
+          },
+          "tesseract": "का तृतीय टेप अंकित संकलन आपकी",
+          "rapidocr": "सन्त-वाणी का तृतीय टेप अंकित संकलन आपकी",
+          "tesseract_best": "सन्त-वाणी का तृतीय टेप अंकित संकलन आपकी",
+          "tess_conf": 0.964,
+          "rapid_conf": 0.978,
+          "tess_best_conf": 0.909
+        },
+        {
+          "line": 5,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "सेवा में प्रस्तुत करते हुय मुझे बड़ा हर्ष हो रहा है । प्रथम एवं",
+          "candidates": {
+            "tesseract": {
+              "text": "सेवा में प्रस्तुत करते हुय मुझे बड़ा हर्ष हो रहा है। प्रथम एवं",
+              "conf": 0.948,
+              "calibrated_conf": 0.815
+            },
+            "rapidocr": {
+              "text": "सेवा मे प्र्तुत करते हुय मुझे ब बड़ा हर्ष हो रहा है। प्रथम एवं",
+              "conf": 0.971,
+              "calibrated_conf": 0.971
+            },
+            "tesseract_best": {
+              "text": "सेवा में प्रस्तुत करते हुय मुझे बड़ा हर्ष हो रहा है । प्रथम एवं",
+              "conf": 0.942,
+              "calibrated_conf": 0.829
+            }
+          },
+          "tesseract": "सेवा में प्रस्तुत करते हुय मुझे बड़ा हर्ष हो रहा है। प्रथम एवं",
+          "rapidocr": "सेवा मे प्र्तुत करते हुय मुझे ब बड़ा हर्ष हो रहा है। प्रथम एवं",
+          "tesseract_best": "सेवा में प्रस्तुत करते हुय मुझे बड़ा हर्ष हो रहा है । प्रथम एवं",
+          "tess_conf": 0.948,
+          "rapid_conf": 0.971,
+          "tess_best_conf": 0.942
+        },
+        {
+          "line": 6,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "all 3 candidates near-identical; weighted character consensus",
+          "final": "द्वितीय संकलन का आपने बड़े ही आदर, प्रेम एवं उत्साह",
+          "candidates": {
+            "tesseract": {
+              "text": "द्वितीय संकलन का आपने बड़े ही आदर, प्रेम एवं उत्साह",
+              "conf": 0.948,
+              "calibrated_conf": 0.816
+            },
+            "rapidocr": {
+              "text": "द्वितीय संकलन का आपने बड़े ही आदर, प्रम एवं उत्साह",
+              "conf": 0.93,
+              "calibrated_conf": 0.93
+            },
+            "tesseract_best": {
+              "text": "द्वितीय संकलन का आपने बड़े ही आदर, प्रेम एवं उत्साह",
+              "conf": 0.954,
+              "calibrated_conf": 0.839
+            }
+          },
+          "tesseract": "द्वितीय संकलन का आपने बड़े ही आदर, प्रेम एवं उत्साह",
+          "rapidocr": "द्वितीय संकलन का आपने बड़े ही आदर, प्रम एवं उत्साह",
+          "tesseract_best": "द्वितीय संकलन का आपने बड़े ही आदर, प्रेम एवं उत्साह",
+          "tess_conf": 0.948,
+          "rapid_conf": 0.93,
+          "tess_best_conf": 0.954
+        },
+        {
+          "line": 7,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 near-identical; weighted character consensus)",
+          "final": "के साथ स्वागत किया तथा बड़ी ही संजीदगी के साथ उनका",
+          "candidates": {
+            "tesseract": {
+              "text": "के साथ स्वागत किया तथा बड़ी ही संजीदुगी के साथ उनका",
+              "conf": 0.942,
+              "calibrated_conf": 0.81
+            },
+            "rapidocr": {
+              "text": "के साथ स्वागत किया तथा बड़ी ही संजीदगी के साथ उनका",
+              "conf": 0.978,
+              "calibrated_conf": 0.978
+            },
+            "tesseract_best": {
+              "text": "के साथ स्वागत किया तथा बड़ी ही के साथ उनका",
+              "conf": 0.94,
+              "calibrated_conf": 0.827
+            }
+          },
+          "tesseract": "के साथ स्वागत किया तथा बड़ी ही संजीदुगी के साथ उनका",
+          "rapidocr": "के साथ स्वागत किया तथा बड़ी ही संजीदगी के साथ उनका",
+          "tesseract_best": "के साथ स्वागत किया तथा बड़ी ही के साथ उनका",
+          "tess_conf": 0.942,
+          "rapid_conf": 0.978,
+          "tess_best_conf": 0.94
+        },
+        {
+          "line": 8,
+          "chosen": "rapidocr",
+          "decision": "single",
+          "reason": "only RapidOCR detected this line",
+          "final": "उपयोग कर उदे ्ैं।",
+          "candidates": {
+            "tesseract": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            },
+            "rapidocr": {
+              "text": "उपयोग कर उदे ्ैं।",
+              "conf": 0.894,
+              "calibrated_conf": 0.894
+            },
+            "tesseract_best": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            }
+          },
+          "tesseract": "",
+          "rapidocr": "उपयोग कर उदे ्ैं।",
+          "tesseract_best": "",
+          "tess_conf": 0.0,
+          "rapid_conf": 0.894,
+          "tess_best_conf": 0.0
+        }
+      ],
+      "tesseract": "एवं के नाते, संघ एवं मानवता के नाते, मेरे\nआत्मीय प्रिय श्रोतागण !\nका तृतीय टेप अंकित संकलन आपकी\nसेवा में प्रस्तुत करते हुय मुझे बड़ा हर्ष हो रहा है। प्रथम एवं\nद्वितीय संकलन का आपने बड़े ही आदर, प्रेम एवं उत्साह\nके साथ स्वागत किया तथा बड़ी ही संजीदुगी के साथ उनका",
+      "rapidocr": "सन्तवाणी - भाग - ५ (क) परिचय :\nसन्त एवं भगवन्त के नाते, संघ एवं मानवता के नाते, मेरे\nआत्मीय प्रिय श्रोतागण!\nसन्त-वाणी का तृतीय टेप अंकित संकलन आपकी\nसेवा मे प्र्तुत करते हुय मुझे ब बड़ा हर्ष हो रहा है। प्रथम एवं\nद्वितीय संकलन का आपने बड़े ही आदर, प्रम एवं उत्साह\nके साथ स्वागत किया तथा बड़ी ही संजीदगी के साथ उनका\nउपयोग कर उदे ्ैं।",
+      "tesseract_best": "सन्तवाणी - भाग - ५ (क) परिचय :\nसन्त एवं भगवन्त के नाते, संघ एवं मानवता के नाते, मेरे\nआत्मीय प्रिय श्रोतागण !\nसन्त-वाणी का तृतीय टेप अंकित संकलन आपकी\nसेवा में प्रस्तुत करते हुय मुझे बड़ा हर्ष हो रहा है । प्रथम एवं\nद्वितीय संकलन का आपने बड़े ही आदर, प्रेम एवं उत्साह\nके साथ स्वागत किया तथा बड़ी ही के साथ उनका",
+      "preprocess_variant": "gray",
+      "tight_crop": [
+        0,
+        0,
+        962,
+        564
+      ],
+      "deskew": 0.0,
+      "psms": [
+        4,
+        6
+      ],
+      "retry_used": true,
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 74.0,
+      "timestamp": "01:14",
+      "all_times": [
+        74.0
+      ],
+      "final": "मानव सेवा संघ की ओर से साधक-माल की सेवा में यह\nएक बहुत ही उपादेय रचनात्मक योजना सिद्ध हुई है।\nमानव का व्यक्तित्व सृष्टिरि- कर्ता की विलक्षण रचना है।\nशरीरों व को लेकर संसार में रहना और स्वयं अविनासी से\nअभिन्न होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, वि\nजिसके मध्य अनेकानेक खड़ी हो जाती हैं।",
+      "method": "majority+consensus",
+      "agreement": 0.925,
+      "disagreements": [
+        {
+          "line": 1,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.94)",
+          "final": "मानव सेवा संघ की ओर से साधक-माल की सेवा में यह",
+          "candidates": {
+            "tesseract": {
+              "text": "मानव सेवा संघ की ओर से की सेवा में यह",
+              "conf": 0.949,
+              "calibrated_conf": 0.816
+            },
+            "rapidocr": {
+              "text": "मानव सेवा संघ की ओर से साधक-माल की सेवा में यह",
+              "conf": 0.989,
+              "calibrated_conf": 0.989
+            },
+            "tesseract_best": {
+              "text": "मानव सेवा संघ की ओर से साधक-मात्र की सेवा में यह",
+              "conf": 0.938,
+              "calibrated_conf": 0.826
+            }
+          },
+          "tesseract": "मानव सेवा संघ की ओर से की सेवा में यह",
+          "rapidocr": "मानव सेवा संघ की ओर से साधक-माल की सेवा में यह",
+          "tesseract_best": "मानव सेवा संघ की ओर से साधक-मात्र की सेवा में यह",
+          "tess_conf": 0.949,
+          "rapid_conf": 0.989,
+          "tess_best_conf": 0.938
+        },
+        {
+          "line": 3,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.97)",
+          "final": "मानव का व्यक्तित्व सृष्टिरि- कर्ता की विलक्षण रचना है।",
+          "candidates": {
+            "tesseract": {
+              "text": "मानव का व्यक्तित्व सृष्टि- कर्त्ता की विलक्षण रचना है।",
+              "conf": 0.924,
+              "calibrated_conf": 0.795
+            },
+            "rapidocr": {
+              "text": "मानव का व्यक्तित्व सृष्टरि- कर्ता की विलक्षण रचना है।",
+              "conf": 0.954,
+              "calibrated_conf": 0.954
+            },
+            "tesseract_best": {
+              "text": "मानव का व्यक्तित्व सृष्टि- की विलक्षण रचना है।",
+              "conf": 0.933,
+              "calibrated_conf": 0.821
+            }
+          },
+          "tesseract": "मानव का व्यक्तित्व सृष्टि- कर्त्ता की विलक्षण रचना है।",
+          "rapidocr": "मानव का व्यक्तित्व सृष्टरि- कर्ता की विलक्षण रचना है।",
+          "tesseract_best": "मानव का व्यक्तित्व सृष्टि- की विलक्षण रचना है।",
+          "tess_conf": 0.924,
+          "rapid_conf": 0.954,
+          "tess_best_conf": 0.933
+        },
+        {
+          "line": 4,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "all 3 candidates near-identical; weighted character consensus",
+          "final": "शरीरों व को लेकर संसार में रहना और स्वयं अविनासी से",
+          "candidates": {
+            "tesseract": {
+              "text": "शरीरों को लेकर संसार में रहना और स्वयं अविनाशी से",
+              "conf": 0.946,
+              "calibrated_conf": 0.814
+            },
+            "rapidocr": {
+              "text": "शरीरों व को लेकर संसार में रहना और स्वयं अविनाशी से",
+              "conf": 0.987,
+              "calibrated_conf": 0.987
+            },
+            "tesseract_best": {
+              "text": "शरीरों को लेकर संसार में रहना और स्वयं अविनाशी से",
+              "conf": 0.94,
+              "calibrated_conf": 0.827
+            }
+          },
+          "tesseract": "शरीरों को लेकर संसार में रहना और स्वयं अविनाशी से",
+          "rapidocr": "शरीरों व को लेकर संसार में रहना और स्वयं अविनाशी से",
+          "tesseract_best": "शरीरों को लेकर संसार में रहना और स्वयं अविनाशी से",
+          "tess_conf": 0.946,
+          "rapid_conf": 0.987,
+          "tess_best_conf": 0.94
+        },
+        {
+          "line": 5,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "अभिन्न होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, वि",
+          "candidates": {
+            "tesseract": {
+              "text": "अभिन्न होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, वि",
+              "conf": 0.941,
+              "calibrated_conf": 0.809
+            },
+            "rapidocr": {
+              "text": "अभित्र होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, कि",
+              "conf": 0.979,
+              "calibrated_conf": 0.979
+            },
+            "tesseract_best": {
+              "text": "अभिन्न होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, वि",
+              "conf": 0.947,
+              "calibrated_conf": 0.833
+            }
+          },
+          "tesseract": "अभिन्न होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, वि",
+          "rapidocr": "अभित्र होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, कि",
+          "tesseract_best": "अभिन्न होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, वि",
+          "tess_conf": 0.941,
+          "rapid_conf": 0.979,
+          "tess_best_conf": 0.947
+        },
+        {
+          "line": 6,
+          "chosen": "tesseract",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "जिसके मध्य अनेकानेक खड़ी हो जाती हैं।",
+          "candidates": {
+            "tesseract": {
+              "text": "जिसके मध्य अनेकानेक खड़ी हो जाती हैं।",
+              "conf": 0.94,
+              "calibrated_conf": 0.808
+            },
+            "rapidocr": {
+              "text": "जिसके मध्य अनेकानेक समस्यायें खड़ी हो जाती हैं।",
+              "conf": 0.955,
+              "calibrated_conf": 0.955
+            },
+            "tesseract_best": {
+              "text": "जिसके मध्य अनेकानेक खड़ी हो जाती हैं ।",
+              "conf": 0.879,
+              "calibrated_conf": 0.774
+            }
+          },
+          "tesseract": "जिसके मध्य अनेकानेक खड़ी हो जाती हैं।",
+          "rapidocr": "जिसके मध्य अनेकानेक समस्यायें खड़ी हो जाती हैं।",
+          "tesseract_best": "जिसके मध्य अनेकानेक खड़ी हो जाती हैं ।",
+          "tess_conf": 0.94,
+          "rapid_conf": 0.955,
+          "tess_best_conf": 0.879
+        }
+      ],
+      "tesseract": "मानव सेवा संघ की ओर से की सेवा में यह\nएक बहुत ही उपादेय रचनात्मक योजना सिद्ध हुई है।\nमानव का व्यक्तित्व सृष्टि- कर्त्ता की विलक्षण रचना है।\nशरीरों को लेकर संसार में रहना और स्वयं अविनाशी से\nअभिन्न होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, वि\nजिसके मध्य अनेकानेक खड़ी हो जाती हैं।",
+      "rapidocr": "मानव सेवा संघ की ओर से साधक-माल की सेवा में यह\nएक बहुत ही उपादेय रचनात्मक योजना सिद्ध हुई है।\nमानव का व्यक्तित्व सृष्टरि- कर्ता की विलक्षण रचना है।\nशरीरों व को लेकर संसार में रहना और स्वयं अविनाशी से\nअभित्र होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, कि\nजिसके मध्य अनेकानेक समस्यायें खड़ी हो जाती हैं।",
+      "tesseract_best": "मानव सेवा संघ की ओर से साधक-मात्र की सेवा में यह\nएक बहुत ही उपादेय रचनात्मक योजना सिद्ध हुई है।\nमानव का व्यक्तित्व सृष्टि- की विलक्षण रचना है।\nशरीरों को लेकर संसार में रहना और स्वयं अविनाशी से\nअभिन्न होना - ऐसा जटिल प्रोग्राम है मानव जीवन का, वि\nजिसके मध्य अनेकानेक खड़ी हो जाती हैं ।",
+      "preprocess_variant": "mask",
+      "tight_crop": [
+        0,
+        78,
+        962,
+        508
+      ],
+      "deskew": 0.0,
+      "psms": [
+        4,
+        6
+      ],
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 104.0,
+      "timestamp": "01:44",
+      "all_times": [
+        104.0
+      ],
+      "final": "मनुष्य से देखे हुये संसार का सहारा छोड़ा नहीं जाता तथा\nअनदेखे परमात्मा में विकल्प- रहित विश्वास किया नहीं\nजाता। नित्य और अनित्य के आकर्षणों द्वनद्ध में फँसा ं हुआ\nअपनी दर्वलताओं का निर्वाह करते हुए सत्य को पाने के\nनाम पर व्यक्ति न जाने क्या-क्या प्रयास करता रहता है।",
+      "method": "consensus",
+      "agreement": 0.934,
+      "disagreements": [
+        {
+          "line": 3,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.93)",
+          "final": "जाता। नित्य और अनित्य के आकर्षणों द्वनद्ध में फँसा ं हुआ",
+          "candidates": {
+            "tesseract": {
+              "text": "जाता। नित्य और अनित्य के आकर्षणों दून्द्ू में हुआ",
+              "conf": 0.883,
+              "calibrated_conf": 0.759
+            },
+            "rapidocr": {
+              "text": "जाता। नित्य और अनित्य के आकर्षणों द्वनद्ध में फँसा ं हुआ",
+              "conf": 0.944,
+              "calibrated_conf": 0.944
+            },
+            "tesseract_best": {
+              "text": "जाता । नित्य और अनित्य के आकर्षणों द्वन्द्व में फंसा हुआ",
+              "conf": 0.788,
+              "calibrated_conf": 0.694
+            }
+          },
+          "tesseract": "जाता। नित्य और अनित्य के आकर्षणों दून्द्ू में हुआ",
+          "rapidocr": "जाता। नित्य और अनित्य के आकर्षणों द्वनद्ध में फँसा ं हुआ",
+          "tesseract_best": "जाता । नित्य और अनित्य के आकर्षणों द्वन्द्व में फंसा हुआ",
+          "tess_conf": 0.883,
+          "rapid_conf": 0.944,
+          "tess_best_conf": 0.788
+        },
+        {
+          "line": 4,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.96)",
+          "final": "अपनी दर्वलताओं का निर्वाह करते हुए सत्य को पाने के",
+          "candidates": {
+            "tesseract": {
+              "text": "अपनी दुर्बलताओं का निर्वाह करते हुए सत्य को पाने के",
+              "conf": 0.952,
+              "calibrated_conf": 0.818
+            },
+            "rapidocr": {
+              "text": "अपनी दर्वलताओं का निर्वाह करते हुए सत्य को पाने के",
+              "conf": 0.97,
+              "calibrated_conf": 0.97
+            },
+            "tesseract_best": {
+              "text": "अपनी का निर्वाह करते हुए सत्य को पाने के",
+              "conf": 0.959,
+              "calibrated_conf": 0.844
+            }
+          },
+          "tesseract": "अपनी दुर्बलताओं का निर्वाह करते हुए सत्य को पाने के",
+          "rapidocr": "अपनी दर्वलताओं का निर्वाह करते हुए सत्य को पाने के",
+          "tesseract_best": "अपनी का निर्वाह करते हुए सत्य को पाने के",
+          "tess_conf": 0.952,
+          "rapid_conf": 0.97,
+          "tess_best_conf": 0.959
+        }
+      ],
+      "tesseract": "मनुष्य से देखे हुये संसार का सहारा छोड़ा नहीं जाता तथा\nअनदेखे परमात्मा में विकल्प- रहित विश्वास किया नहीं\nजाता। नित्य और अनित्य के आकर्षणों दून्द्ू में हुआ\nअपनी दुर्बलताओं का निर्वाह करते हुए सत्य को पाने के\nनाम पर व्यक्ति न जाने क्या-क्या प्रयास करता रहता है।",
+      "rapidocr": "मनुष्य से देखे हुये संसार का सहारा छोड़ा नहीं जाता तथा\nअनदेखे परमात्मा में विकल्प- रहित विश्वास किया नहीं\nजाता। नित्य और अनित्य के आकर्षणों द्वनद्ध में फँसा ं हुआ\nअपनी दर्वलताओं का निर्वाह करते हुए सत्य को पाने के\nनाम पर व्यक्ति न जाने क्या-क्या प्रयास करता रहता है।",
+      "tesseract_best": "मनुष्य से देखे हुये संसार का सहारा छोड़ा नहीं जाता तथा\nअनदेखे परमात्मा में विकल्प- रहित विश्वास किया नहीं\nजाता । नित्य और अनित्य के आकर्षणों द्वन्द्व में फंसा हुआ\nअपनी का निर्वाह करते हुए सत्य को पाने के\nनाम पर व्यक्ति न जाने क्या-क्या प्रयास करता रहता है।",
+      "preprocess_variant": "mask",
+      "tight_crop": [
+        0,
+        112,
+        962,
+        472
+      ],
+      "deskew": 0.0,
+      "psms": [
+        4,
+        6
+      ],
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 144.0,
+      "timestamp": "02:24",
+      "all_times": [
+        144.0
+      ],
+      "final": "मानव जीवन की सभी समस्याओं के समाधान का सच्चा-\nसीधा मार्ग प्रस्तुत करने के लिये अति सत्यदर्शी सन्त ने\nसमाधिप्ठ होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी\nआधार पर मानव-मात्र के कल्याण का सर्वमान्य मूलभूत\nसिद्न्तों का प्रतिपादन किया । आप सभी उससे परिचित है",
+      "method": "majority+consensus",
+      "agreement": 0.885,
+      "disagreements": [
+        {
+          "line": 1,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "मानव जीवन की सभी समस्याओं के समाधान का सच्चा-",
+          "candidates": {
+            "tesseract": {
+              "text": "मानव जीवन की सभी समस्याओं के समाधान का सच्चा-",
+              "conf": 0.933,
+              "calibrated_conf": 0.803
+            },
+            "rapidocr": {
+              "text": "मानव जीवन की सभी समस्याओं के समाधान का सच्वा-",
+              "conf": 0.972,
+              "calibrated_conf": 0.972
+            },
+            "tesseract_best": {
+              "text": "मानव जीवन की सभी समस्याओं के समाधान का सच्चा-",
+              "conf": 0.93,
+              "calibrated_conf": 0.818
+            }
+          },
+          "tesseract": "मानव जीवन की सभी समस्याओं के समाधान का सच्चा-",
+          "rapidocr": "मानव जीवन की सभी समस्याओं के समाधान का सच्वा-",
+          "tesseract_best": "मानव जीवन की सभी समस्याओं के समाधान का सच्चा-",
+          "tess_conf": 0.933,
+          "rapid_conf": 0.972,
+          "tess_best_conf": 0.93
+        },
+        {
+          "line": 2,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "सीधा मार्ग प्रस्तुत करने के लिये अति सत्यदर्शी सन्त ने",
+          "candidates": {
+            "tesseract": {
+              "text": "सीधा मार्ग प्रस्तुत करने के लिये अति सन्त ने",
+              "conf": 0.915,
+              "calibrated_conf": 0.787
+            },
+            "rapidocr": {
+              "text": "सीधा मार्ग प्रस्तुत करने के लिये अति सत्यदर्शी सन्त ने",
+              "conf": 0.957,
+              "calibrated_conf": 0.957
+            },
+            "tesseract_best": {
+              "text": "सीधा मार्ग प्रस्तुत करने के लिये अति सत्यदर्शी सन्त ने",
+              "conf": 0.908,
+              "calibrated_conf": 0.799
+            }
+          },
+          "tesseract": "सीधा मार्ग प्रस्तुत करने के लिये अति सन्त ने",
+          "rapidocr": "सीधा मार्ग प्रस्तुत करने के लिये अति सत्यदर्शी सन्त ने",
+          "tesseract_best": "सीधा मार्ग प्रस्तुत करने के लिये अति सत्यदर्शी सन्त ने",
+          "tess_conf": 0.915,
+          "rapid_conf": 0.957,
+          "tess_best_conf": 0.908
+        },
+        {
+          "line": 3,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.95)",
+          "final": "समाधिप्ठ होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी",
+          "candidates": {
+            "tesseract": {
+              "text": "होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी",
+              "conf": 0.931,
+              "calibrated_conf": 0.801
+            },
+            "rapidocr": {
+              "text": "समाधिप्ठ होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी",
+              "conf": 0.978,
+              "calibrated_conf": 0.978
+            },
+            "tesseract_best": {
+              "text": "समाधिष्ट होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी",
+              "conf": 0.903,
+              "calibrated_conf": 0.795
+            }
+          },
+          "tesseract": "होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी",
+          "rapidocr": "समाधिप्ठ होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी",
+          "tesseract_best": "समाधिष्ट होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी",
+          "tess_conf": 0.931,
+          "rapid_conf": 0.978,
+          "tess_best_conf": 0.903
+        },
+        {
+          "line": 4,
+          "chosen": "tesseract",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "आधार पर मानव-मात्र के कल्याण का सर्वमान्य मूलभूत",
+          "candidates": {
+            "tesseract": {
+              "text": "आधार पर मानव-मात्र के कल्याण का सर्वमान्य मूलभूत",
+              "conf": 0.903,
+              "calibrated_conf": 0.777
+            },
+            "rapidocr": {
+              "text": "आधार पर मानव-माल के कल्याण का सर्वमान्य मूलभूत",
+              "conf": 0.976,
+              "calibrated_conf": 0.976
+            },
+            "tesseract_best": {
+              "text": "आधार पर मानव-मात्र के कल्याण का सर्वमान्य मूलभूत",
+              "conf": 0.875,
+              "calibrated_conf": 0.77
+            }
+          },
+          "tesseract": "आधार पर मानव-मात्र के कल्याण का सर्वमान्य मूलभूत",
+          "rapidocr": "आधार पर मानव-माल के कल्याण का सर्वमान्य मूलभूत",
+          "tesseract_best": "आधार पर मानव-मात्र के कल्याण का सर्वमान्य मूलभूत",
+          "tess_conf": 0.903,
+          "rapid_conf": 0.976,
+          "tess_best_conf": 0.875
+        },
+        {
+          "line": 5,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.94)",
+          "final": "सिद्न्तों का प्रतिपादन किया । आप सभी उससे परिचित है",
+          "candidates": {
+            "tesseract": {
+              "text": "पेद्धान्तों का प्रतिपादन आप सभी उससे परिचित",
+              "conf": 0.844,
+              "calibrated_conf": 0.725
+            },
+            "rapidocr": {
+              "text": "सिद्ान्तों का प्रतिपादन किया । आप सभी उससे परिचित है",
+              "conf": 0.978,
+              "calibrated_conf": 0.978
+            },
+            "tesseract_best": {
+              "text": "सेद्धान्तों का प्रतिपादन किया । आप सभी उससे परिचित",
+              "conf": 0.918,
+              "calibrated_conf": 0.808
+            }
+          },
+          "tesseract": "पेद्धान्तों का प्रतिपादन आप सभी उससे परिचित",
+          "rapidocr": "सिद्ान्तों का प्रतिपादन किया । आप सभी उससे परिचित है",
+          "tesseract_best": "सेद्धान्तों का प्रतिपादन किया । आप सभी उससे परिचित",
+          "tess_conf": 0.844,
+          "rapid_conf": 0.978,
+          "tess_best_conf": 0.918
+        }
+      ],
+      "tesseract": "मानव जीवन की सभी समस्याओं के समाधान का सच्चा-\nसीधा मार्ग प्रस्तुत करने के लिये अति सन्त ने\nहोकर स्वयं प्रकाश्य का प्रकाश पाया । उसी\nआधार पर मानव-मात्र के कल्याण का सर्वमान्य मूलभूत\nपेद्धान्तों का प्रतिपादन आप सभी उससे परिचित",
+      "rapidocr": "मानव जीवन की सभी समस्याओं के समाधान का सच्वा-\nसीधा मार्ग प्रस्तुत करने के लिये अति सत्यदर्शी सन्त ने\nसमाधिप्ठ होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी\nआधार पर मानव-माल के कल्याण का सर्वमान्य मूलभूत\nसिद्ान्तों का प्रतिपादन किया । आप सभी उससे परिचित है",
+      "tesseract_best": "मानव जीवन की सभी समस्याओं के समाधान का सच्चा-\nसीधा मार्ग प्रस्तुत करने के लिये अति सत्यदर्शी सन्त ने\nसमाधिष्ट होकर स्वयं प्रकाश्य का प्रकाश पाया । उसी\nआधार पर मानव-मात्र के कल्याण का सर्वमान्य मूलभूत\nसेद्धान्तों का प्रतिपादन किया । आप सभी उससे परिचित",
+      "preprocess_variant": "mask",
+      "tight_crop": [
+        0,
+        75,
+        962,
+        500
+      ],
+      "deskew": 0.0,
+      "psms": [
+        4,
+        6
+      ],
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 179.0,
+      "timestamp": "02:59",
+      "all_times": [
+        179.0,
+        209.0
+      ],
+      "final": "यह सर्वहितकारी जीवन प्रणाली अपने मौलिक रूप में\nसुरक्षित रहे और सत्संग प्रेमी उसी को आधार बनाकर\nसत्सग की गोष्ठी चलायें, ँ, इसी उद्देश्य की पूर्ति के लिये टेप\nअंकित सन्त-वाणी केसैट्स बनाकर आपकी सेवा में रहे हैं।",
+      "method": "consensus",
+      "agreement": 0.938,
+      "disagreements": [
+        {
+          "line": 1,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.97)",
+          "final": "यह सर्वहितकारी जीवन प्रणाली अपने मौलिक रूप में",
+          "candidates": {
+            "tesseract": {
+              "text": "यह सर्वहितकारी जीवन प्रणाली अपने रूप में",
+              "conf": 0.949,
+              "calibrated_conf": 0.816
+            },
+            "rapidocr": {
+              "text": "यह सर्वहितकारी जीवन प्रणाली अपने मौलिक रूप में",
+              "conf": 0.983,
+              "calibrated_conf": 0.983
+            },
+            "tesseract_best": {
+              "text": "यह सर्वहितकारी जीवन प्रणाली अपने मीलिक रूप में",
+              "conf": 0.934,
+              "calibrated_conf": 0.822
+            }
+          },
+          "tesseract": "यह सर्वहितकारी जीवन प्रणाली अपने रूप में",
+          "rapidocr": "यह सर्वहितकारी जीवन प्रणाली अपने मौलिक रूप में",
+          "tesseract_best": "यह सर्वहितकारी जीवन प्रणाली अपने मीलिक रूप में",
+          "tess_conf": 0.949,
+          "rapid_conf": 0.983,
+          "tess_best_conf": 0.934
+        },
+        {
+          "line": 3,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.98)",
+          "final": "सत्सग की गोष्ठी चलायें, ँ, इसी उद्देश्य की पूर्ति के लिये टेप",
+          "candidates": {
+            "tesseract": {
+              "text": "सत्सग की गोष्ठी चलायें, इसी उद्देश्य की पूर्ति के लिये टेप",
+              "conf": 0.952,
+              "calibrated_conf": 0.819
+            },
+            "rapidocr": {
+              "text": "सत्सग की गोप्ठी चलायें, ँ, इसी उद्देश्य की पूर्ति के लिये टेप",
+              "conf": 0.954,
+              "calibrated_conf": 0.954
+            },
+            "tesseract_best": {
+              "text": "सत्सग की गोष्टी चलायें, इसी उद्देश्य की पूर्ति के लिये टेप",
+              "conf": 0.932,
+              "calibrated_conf": 0.82
+            }
+          },
+          "tesseract": "सत्सग की गोष्ठी चलायें, इसी उद्देश्य की पूर्ति के लिये टेप",
+          "rapidocr": "सत्सग की गोप्ठी चलायें, ँ, इसी उद्देश्य की पूर्ति के लिये टेप",
+          "tesseract_best": "सत्सग की गोष्टी चलायें, इसी उद्देश्य की पूर्ति के लिये टेप",
+          "tess_conf": 0.952,
+          "rapid_conf": 0.954,
+          "tess_best_conf": 0.932
+        },
+        {
+          "line": 4,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.98)",
+          "final": "अंकित सन्त-वाणी केसैट्स बनाकर आपकी सेवा में रहे हैं।",
+          "candidates": {
+            "tesseract": {
+              "text": "भ्रंकित केसैट्स बनाकर आपकी सेवा में रहे हैं",
+              "conf": 0.89,
+              "calibrated_conf": 0.765
+            },
+            "rapidocr": {
+              "text": "अंकित सन्त-वाणी केसैट्स बनाकर आपकी सेवा में रहे हैं।",
+              "conf": 0.965,
+              "calibrated_conf": 0.965
+            },
+            "tesseract_best": {
+              "text": "भंकित सन्त-वाणी केसैट्स बनाकर आपकी सेवा में रहे हैं",
+              "conf": 0.862,
+              "calibrated_conf": 0.758
+            }
+          },
+          "tesseract": "भ्रंकित केसैट्स बनाकर आपकी सेवा में रहे हैं",
+          "rapidocr": "अंकित सन्त-वाणी केसैट्स बनाकर आपकी सेवा में रहे हैं।",
+          "tesseract_best": "भंकित सन्त-वाणी केसैट्स बनाकर आपकी सेवा में रहे हैं",
+          "tess_conf": 0.89,
+          "rapid_conf": 0.965,
+          "tess_best_conf": 0.862
+        }
+      ],
+      "tesseract": "यह सर्वहितकारी जीवन प्रणाली अपने रूप में\nसुरक्षित रहे और सत्संग प्रेमी उसी को आधार बनाकर\nसत्सग की गोष्ठी चलायें, इसी उद्देश्य की पूर्ति के लिये टेप\nभ्रंकित केसैट्स बनाकर आपकी सेवा में रहे हैं",
+      "rapidocr": "यह सर्वहितकारी जीवन प्रणाली अपने मौलिक रूप में\nसुरक्षित रहे और सत्संग प्रेमी उसी को आधार बनाकर\nसत्सग की गोप्ठी चलायें, ँ, इसी उद्देश्य की पूर्ति के लिये टेप\nअंकित सन्त-वाणी केसैट्स बनाकर आपकी सेवा में रहे हैं।",
+      "tesseract_best": "यह सर्वहितकारी जीवन प्रणाली अपने मीलिक रूप में\nसुरक्षित रहे और सत्संग प्रेमी उसी को आधार बनाकर\nसत्सग की गोष्टी चलायें, इसी उद्देश्य की पूर्ति के लिये टेप\nभंकित सन्त-वाणी केसैट्स बनाकर आपकी सेवा में रहे हैं",
+      "preprocess_variant": "mask",
+      "tight_crop": [
+        0,
+        146,
+        962,
+        441
+      ],
+      "deskew": 0.0,
+      "psms": [
+        4,
+        6
+      ],
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 255.0,
+      "timestamp": "04:15",
+      "all_times": [
+        255.0
+      ],
+      "final": "प्रस्तुत किये जा मजहब एवं सम्प्रदाय की सीमाओं से\nनिरपेक्ष, व्यक्तिगत रूढ़ियों एवं पूरवाग्रहों से मुक्त इसी\nजीवन प्रणाली का प्रतीक जो मानव सेवा संघ है, उसके\nप्रमियों, साधकों एवं सदस्यों की सेवा मैंने यह निवेदन किय\nहै कि साधन-काल में साधक सत्संग की गोष्षियों में विचार-\nविमर्श के समय अपनी-अपनी व्यक्तिगत मान्यताओं आदि\nको शामिल करने लग जायँ, तो मानवसेवा संघ की\nव्यापकता सीमित हो जायेगी ।",
+      "method": "majority+consensus",
+      "agreement": 0.833,
+      "disagreements": [
+        {
+          "line": 1,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 near-identical; weighted character consensus)",
+          "final": "प्रस्तुत किये जा मजहब एवं सम्प्रदाय की सीमाओं से",
+          "candidates": {
+            "tesseract": {
+              "text": "प्रस्तुत किये जा मजह॒ब एवं सम्प्रदाय की सीमाओं से",
+              "conf": 0.912,
+              "calibrated_conf": 0.784
+            },
+            "rapidocr": {
+              "text": "प्रस्तुत किये जा मजहब एवं सम्रदवाय की सीमाओं से",
+              "conf": 0.979,
+              "calibrated_conf": 0.979
+            },
+            "tesseract_best": {
+              "text": "प्रस्तुत किये जा मजहब एवं सम्प्रदाय की सीमाओं से",
+              "conf": 0.941,
+              "calibrated_conf": 0.828
+            }
+          },
+          "tesseract": "प्रस्तुत किये जा मजह॒ब एवं सम्प्रदाय की सीमाओं से",
+          "rapidocr": "प्रस्तुत किये जा मजहब एवं सम्रदवाय की सीमाओं से",
+          "tesseract_best": "प्रस्तुत किये जा मजहब एवं सम्प्रदाय की सीमाओं से",
+          "tess_conf": 0.912,
+          "rapid_conf": 0.979,
+          "tess_best_conf": 0.941
+        },
+        {
+          "line": 2,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 near-identical; weighted character consensus)",
+          "final": "निरपेक्ष, व्यक्तिगत रूढ़ियों एवं पूरवाग्रहों से मुक्त इसी",
+          "candidates": {
+            "tesseract": {
+              "text": "निरपेक्ष, व्यक्तिगत रुढ़ियों एवं पूर्वाग्रहों से मुक्त इसी",
+              "conf": 0.894,
+              "calibrated_conf": 0.769
+            },
+            "rapidocr": {
+              "text": "निरपेक्ष, व्यक्तिगत रूढ़ियों एवं पूरवाग्रहों से मुक्त इसी",
+              "conf": 0.936,
+              "calibrated_conf": 0.936
+            },
+            "tesseract_best": {
+              "text": "निरपेक्ष, व्यक्तिगत रूढ़ियों एवं पूर्वाग्रहों से मुक्त इसी",
+              "conf": 0.909,
+              "calibrated_conf": 0.8
+            }
+          },
+          "tesseract": "निरपेक्ष, व्यक्तिगत रुढ़ियों एवं पूर्वाग्रहों से मुक्त इसी",
+          "rapidocr": "निरपेक्ष, व्यक्तिगत रूढ़ियों एवं पूरवाग्रहों से मुक्त इसी",
+          "tesseract_best": "निरपेक्ष, व्यक्तिगत रूढ़ियों एवं पूर्वाग्रहों से मुक्त इसी",
+          "tess_conf": 0.894,
+          "rapid_conf": 0.936,
+          "tess_best_conf": 0.909
+        },
+        {
+          "line": 4,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.85)",
+          "final": "प्रमियों, साधकों एवं सदस्यों की सेवा मैंने यह निवेदन किय",
+          "candidates": {
+            "tesseract": {
+              "text": "साथकों एवं सद॒स्यों की सेवा मैंने यह निवेदुन किय",
+              "conf": 0.916,
+              "calibrated_conf": 0.788
+            },
+            "rapidocr": {
+              "text": "प्रमियों, साधकों एवं सदस्यों की सेवा मैने यह निवेदन किया",
+              "conf": 0.959,
+              "calibrated_conf": 0.959
+            },
+            "tesseract_best": {
+              "text": "साधकों एवं की सेवा मैंने यह निवेदन किय",
+              "conf": 0.947,
+              "calibrated_conf": 0.833
+            }
+          },
+          "tesseract": "साथकों एवं सद॒स्यों की सेवा मैंने यह निवेदुन किय",
+          "rapidocr": "प्रमियों, साधकों एवं सदस्यों की सेवा मैने यह निवेदन किया",
+          "tesseract_best": "साधकों एवं की सेवा मैंने यह निवेदन किय",
+          "tess_conf": 0.916,
+          "rapid_conf": 0.959,
+          "tess_best_conf": 0.947
+        },
+        {
+          "line": 5,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.94)",
+          "final": "है कि साधन-काल में साधक सत्संग की गोष्षियों में विचार-",
+          "candidates": {
+            "tesseract": {
+              "text": "कि साधन-काल में साधक सत्संग की में विचार",
+              "conf": 0.919,
+              "calibrated_conf": 0.79
+            },
+            "rapidocr": {
+              "text": "है कि साधन-काल में साधिक सत्संग की गोष्षियों में विचार-",
+              "conf": 0.952,
+              "calibrated_conf": 0.952
+            },
+            "tesseract_best": {
+              "text": "कि साधन-काल में साधक सत्संग की गोष्टियों में विचार",
+              "conf": 0.93,
+              "calibrated_conf": 0.818
+            }
+          },
+          "tesseract": "कि साधन-काल में साधक सत्संग की में विचार",
+          "rapidocr": "है कि साधन-काल में साधिक सत्संग की गोष्षियों में विचार-",
+          "tesseract_best": "कि साधन-काल में साधक सत्संग की गोष्टियों में विचार",
+          "tess_conf": 0.919,
+          "rapid_conf": 0.952,
+          "tess_best_conf": 0.93
+        },
+        {
+          "line": 6,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.94)",
+          "final": "विमर्श के समय अपनी-अपनी व्यक्तिगत मान्यताओं आदि",
+          "candidates": {
+            "tesseract": {
+              "text": "के समय अपनी-अपनी व्यक्तिगत मान्यताओं",
+              "conf": 0.95,
+              "calibrated_conf": 0.817
+            },
+            "rapidocr": {
+              "text": "विमर्श के समय अपनी-अपनी व्यक्तिगत मान्यताओं आदि",
+              "conf": 0.964,
+              "calibrated_conf": 0.964
+            },
+            "tesseract_best": {
+              "text": "वेमर्श के समय अपनी-अपनी व्यक्तिगत मान्यताओं",
+              "conf": 0.934,
+              "calibrated_conf": 0.822
+            }
+          },
+          "tesseract": "के समय अपनी-अपनी व्यक्तिगत मान्यताओं",
+          "rapidocr": "विमर्श के समय अपनी-अपनी व्यक्तिगत मान्यताओं आदि",
+          "tesseract_best": "वेमर्श के समय अपनी-अपनी व्यक्तिगत मान्यताओं",
+          "tess_conf": 0.95,
+          "rapid_conf": 0.964,
+          "tess_best_conf": 0.934
+        },
+        {
+          "line": 7,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.95)",
+          "final": "को शामिल करने लग जायँ, तो मानवसेवा संघ की",
+          "candidates": {
+            "tesseract": {
+              "text": "को शामिल करने लग जायें, तो मानवसेवा संघ की",
+              "conf": 0.949,
+              "calibrated_conf": 0.816
+            },
+            "rapidocr": {
+              "text": "को शामिल करने लग जायँ, तो मानवसेवा संघ की",
+              "conf": 0.978,
+              "calibrated_conf": 0.978
+            },
+            "tesseract_best": {
+              "text": "को शामिल करने लग तो मानवसेवा संघ की",
+              "conf": 0.951,
+              "calibrated_conf": 0.837
+            }
+          },
+          "tesseract": "को शामिल करने लग जायें, तो मानवसेवा संघ की",
+          "rapidocr": "को शामिल करने लग जायँ, तो मानवसेवा संघ की",
+          "tesseract_best": "को शामिल करने लग तो मानवसेवा संघ की",
+          "tess_conf": 0.949,
+          "rapid_conf": 0.978,
+          "tess_best_conf": 0.951
+        },
+        {
+          "line": 8,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.90)",
+          "final": "व्यापकता सीमित हो जायेगी ।",
+          "candidates": {
+            "tesseract": {
+              "text": "व्यापकता मीमित जायेगी ।",
+              "conf": 0.823,
+              "calibrated_conf": 0.708
+            },
+            "rapidocr": {
+              "text": "व्यापकता सीमित हो जायेगी ।",
+              "conf": 0.979,
+              "calibrated_conf": 0.979
+            },
+            "tesseract_best": {
+              "text": "व्यापकता सीमित जारोगी",
+              "conf": 0.904,
+              "calibrated_conf": 0.796
+            }
+          },
+          "tesseract": "व्यापकता मीमित जायेगी ।",
+          "rapidocr": "व्यापकता सीमित हो जायेगी ।",
+          "tesseract_best": "व्यापकता सीमित जारोगी",
+          "tess_conf": 0.823,
+          "rapid_conf": 0.979,
+          "tess_best_conf": 0.904
+        }
+      ],
+      "tesseract": "प्रस्तुत किये जा मजह॒ब एवं सम्प्रदाय की सीमाओं से\nनिरपेक्ष, व्यक्तिगत रुढ़ियों एवं पूर्वाग्रहों से मुक्त इसी\nजीवन प्रणाली का प्रतीक जो मानव सेवा संघ है, उसके\nसाथकों एवं सद॒स्यों की सेवा मैंने यह निवेदुन किय\nकि साधन-काल में साधक सत्संग की में विचार\nके समय अपनी-अपनी व्यक्तिगत मान्यताओं\nको शामिल करने लग जायें, तो मानवसेवा संघ की\nव्यापकता मीमित जायेगी ।",
+      "rapidocr": "प्रस्तुत किये जा मजहब एवं सम्रदवाय की सीमाओं से\nनिरपेक्ष, व्यक्तिगत रूढ़ियों एवं पूरवाग्रहों से मुक्त इसी\nजीवन प्रणाली का प्रतीक जो मानव सेवा संघ है, उसके\nप्रमियों, साधकों एवं सदस्यों की सेवा मैने यह निवेदन किया\nहै कि साधन-काल में साधिक सत्संग की गोष्षियों में विचार-\nविमर्श के समय अपनी-अपनी व्यक्तिगत मान्यताओं आदि\nको शामिल करने लग जायँ, तो मानवसेवा संघ की\nव्यापकता सीमित हो जायेगी ।",
+      "tesseract_best": "प्रस्तुत किये जा मजहब एवं सम्प्रदाय की सीमाओं से\nनिरपेक्ष, व्यक्तिगत रूढ़ियों एवं पूर्वाग्रहों से मुक्त इसी\nजीवन प्रणाली का प्रतीक जो मानव सेवा संघ है, उसके\nसाधकों एवं की सेवा मैंने यह निवेदन किय\nकि साधन-काल में साधक सत्संग की गोष्टियों में विचार\nवेमर्श के समय अपनी-अपनी व्यक्तिगत मान्यताओं\nको शामिल करने लग तो मानवसेवा संघ की\nव्यापकता सीमित जारोगी",
+      "preprocess_variant": "mask",
+      "tight_crop": [
+        0,
+        3,
+        962,
+        564
+      ],
+      "deskew": 0.0,
+      "psms": [
+        4,
+        6
+      ],
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 302.0,
+      "timestamp": "05:02",
+      "all_times": [
+        302.0
+      ],
+      "final": "स्वं अहम्‌ शून्य शरणापन्न होकर व्यक्तिगत बातों की कहीं\nगन्ध नहीं आने दी। उनकी उन्मुक्त ध्वनि ने अभी भी हमारे\nकानों में रही है ईश्वरवाद का प्रचारक नहीं हूँ ।\"\n\"मैं ईश्वरवादी हूँ, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी\nसर्वहितकारी जीवन- प्रणाली को उसके शुद्ध रूप में सुरक्षित\nरखना हमारा परम धर्म है।",
+      "method": "majority+consensus",
+      "agreement": 0.752,
+      "disagreements": [
+        {
+          "line": 1,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.95)",
+          "final": "स्वं अहम्‌ शून्य शरणापन्न होकर व्यक्तिगत बातों की कहीं",
+          "candidates": {
+            "tesseract": {
+              "text": "अहम्‌ शून्य शरणापन्न होकर व्यक्तिगत बातों की कर्ई",
+              "conf": 0.844,
+              "calibrated_conf": 0.726
+            },
+            "rapidocr": {
+              "text": "स्वं अहम् शून्य शरणापत्र होकर व्यक्तिगत बातों की कहीं",
+              "conf": 0.967,
+              "calibrated_conf": 0.967
+            },
+            "tesseract_best": {
+              "text": "अहम्‌ शून्य शरणापन्न होकर व्यक्तिगत बातों की कह",
+              "conf": 0.884,
+              "calibrated_conf": 0.778
+            }
+          },
+          "tesseract": "अहम्‌ शून्य शरणापन्न होकर व्यक्तिगत बातों की कर्ई",
+          "rapidocr": "स्वं अहम् शून्य शरणापत्र होकर व्यक्तिगत बातों की कहीं",
+          "tesseract_best": "अहम्‌ शून्य शरणापन्न होकर व्यक्तिगत बातों की कह",
+          "tess_conf": 0.844,
+          "rapid_conf": 0.967,
+          "tess_best_conf": 0.884
+        },
+        {
+          "line": 2,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.98)",
+          "final": "गन्ध नहीं आने दी। उनकी उन्मुक्त ध्वनि ने अभी भी हमारे",
+          "candidates": {
+            "tesseract": {
+              "text": "गन्ध नहीं आने दी। उनकी उन्मुक्त ध्वनि अभी भी हमारे",
+              "conf": 0.866,
+              "calibrated_conf": 0.745
+            },
+            "rapidocr": {
+              "text": "गन्ध नहीं आने दी। उनकी उन्मुक्त ध्वनि ने अभी भी हमारे",
+              "conf": 0.971,
+              "calibrated_conf": 0.971
+            },
+            "tesseract_best": {
+              "text": "गन्ध नहीं आने ठी । उनकी उन्मुक्त ध्वनि अभी भी हमारे",
+              "conf": 0.864,
+              "calibrated_conf": 0.761
+            }
+          },
+          "tesseract": "गन्ध नहीं आने दी। उनकी उन्मुक्त ध्वनि अभी भी हमारे",
+          "rapidocr": "गन्ध नहीं आने दी। उनकी उन्मुक्त ध्वनि ने अभी भी हमारे",
+          "tesseract_best": "गन्ध नहीं आने ठी । उनकी उन्मुक्त ध्वनि अभी भी हमारे",
+          "tess_conf": 0.866,
+          "rapid_conf": 0.971,
+          "tess_best_conf": 0.864
+        },
+        {
+          "line": 3,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "कानों में रही है ईश्वरवाद का प्रचारक नहीं हूँ ।\"",
+          "candidates": {
+            "tesseract": {
+              "text": "कानों में रही है ईश्वरवाद का प्रचारक नहीं हूँ ।\"",
+              "conf": 0.951,
+              "calibrated_conf": 0.818
+            },
+            "rapidocr": {
+              "text": "कानों में गंज रही है ईश्वरवाद का प्रचारक नहीं हूँ \"",
+              "conf": 0.94,
+              "calibrated_conf": 0.94
+            },
+            "tesseract_best": {
+              "text": "कानों में रही है ईश्वरवाद का प्रचारक नहीं हूँ ।\"",
+              "conf": 0.943,
+              "calibrated_conf": 0.83
+            }
+          },
+          "tesseract": "कानों में रही है ईश्वरवाद का प्रचारक नहीं हूँ ।\"",
+          "rapidocr": "कानों में गंज रही है ईश्वरवाद का प्रचारक नहीं हूँ \"",
+          "tesseract_best": "कानों में रही है ईश्वरवाद का प्रचारक नहीं हूँ ।\"",
+          "tess_conf": 0.951,
+          "rapid_conf": 0.94,
+          "tess_best_conf": 0.943
+        },
+        {
+          "line": 4,
+          "chosen": "tesseract",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "\"मैं ईश्वरवादी हूँ, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी",
+          "candidates": {
+            "tesseract": {
+              "text": "\"मैं ईश्वरवादी हूँ, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी",
+              "conf": 0.899,
+              "calibrated_conf": 0.773
+            },
+            "rapidocr": {
+              "text": "\"मैं ईश्रवादी हू, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी",
+              "conf": 0.904,
+              "calibrated_conf": 0.904
+            },
+            "tesseract_best": {
+              "text": "\"मैं ईश्वरवादी हूँ, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी",
+              "conf": 0.855,
+              "calibrated_conf": 0.752
+            }
+          },
+          "tesseract": "\"मैं ईश्वरवादी हूँ, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी",
+          "rapidocr": "\"मैं ईश्रवादी हू, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी",
+          "tesseract_best": "\"मैं ईश्वरवादी हूँ, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी",
+          "tess_conf": 0.899,
+          "rapid_conf": 0.904,
+          "tess_best_conf": 0.855
+        },
+        {
+          "line": 5,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.94)",
+          "final": "सर्वहितकारी जीवन- प्रणाली को उसके शुद्ध रूप में सुरक्षित",
+          "candidates": {
+            "tesseract": {
+              "text": "रर्वहितकारी जीवन- प्रणाली को उसके शुद्ध रुप में सुरक्षिः",
+              "conf": 0.871,
+              "calibrated_conf": 0.749
+            },
+            "rapidocr": {
+              "text": "सर्वहितकारी जीवन- प्रणाली को उसके शुद्ध रूप में सुरक्षित",
+              "conf": 0.975,
+              "calibrated_conf": 0.975
+            },
+            "tesseract_best": {
+              "text": "जीवन- प्रणाली को उसके शुद्ध रूप में सुर",
+              "conf": 0.942,
+              "calibrated_conf": 0.829
+            }
+          },
+          "tesseract": "रर्वहितकारी जीवन- प्रणाली को उसके शुद्ध रुप में सुरक्षिः",
+          "rapidocr": "सर्वहितकारी जीवन- प्रणाली को उसके शुद्ध रूप में सुरक्षित",
+          "tesseract_best": "जीवन- प्रणाली को उसके शुद्ध रूप में सुर",
+          "tess_conf": 0.871,
+          "rapid_conf": 0.975,
+          "tess_best_conf": 0.942
+        }
+      ],
+      "tesseract": "अहम्‌ शून्य शरणापन्न होकर व्यक्तिगत बातों की कर्ई\nगन्ध नहीं आने दी। उनकी उन्मुक्त ध्वनि अभी भी हमारे\nकानों में रही है ईश्वरवाद का प्रचारक नहीं हूँ ।\"\n\"मैं ईश्वरवादी हूँ, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी\nरर्वहितकारी जीवन- प्रणाली को उसके शुद्ध रुप में सुरक्षिः\nरखना हमारा परम धर्म है।",
+      "rapidocr": "स्वं अहम् शून्य शरणापत्र होकर व्यक्तिगत बातों की कहीं\nगन्ध नहीं आने दी। उनकी उन्मुक्त ध्वनि ने अभी भी हमारे\nकानों में गंज रही है ईश्वरवाद का प्रचारक नहीं हूँ \"\n\"मैं ईश्रवादी हू, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी\nसर्वहितकारी जीवन- प्रणाली को उसके शुद्ध रूप में सुरक्षित\nरखना हमारा परम धर्म है।",
+      "tesseract_best": "अहम्‌ शून्य शरणापन्न होकर व्यक्तिगत बातों की कह\nगन्ध नहीं आने ठी । उनकी उन्मुक्त ध्वनि अभी भी हमारे\nकानों में रही है ईश्वरवाद का प्रचारक नहीं हूँ ।\"\n\"मैं ईश्वरवादी हूँ, परन्तु उनके द्वारा प्रतिपादित क्रान्तिकारी\nजीवन- प्रणाली को उसके शुद्ध रूप में सुर\nरखना हमारा परम धर्म है।",
+      "preprocess_variant": "mask",
+      "tight_crop": [
+        0,
+        67,
+        962,
+        516
+      ],
+      "deskew": 0.0,
+      "psms": [
+        4,
+        6
+      ],
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 342.0,
+      "timestamp": "05:42",
+      "all_times": [
+        342.0
+      ],
+      "final": "हमारे इस निवेदन को सभी आत्मीयजनों ने, संघ के सभी\nशाखा-संचालकों, सदस्यों एवं सत्संग प्रेमियों ने सहर्ष\nस्वीकार किया है और बड़ी प्रसन्नता तथा उत्साह पूर्वक श्री\nमहाराज जी की वाणी को ही आधार बनाकर अपने जीवन\nएवं समाज में मानवता जगाने की चेटा में लगे हुए हैं।\nउनकी निष्ा से उत्साहित होकर अब यह सन्त-वाणी का\nतृतीय संकलन तैयार किया गया है । आशा है कि इसे भी\nआप प्रेम पर्वक अपनायेंगे और लाभान्वित होंगे ।",
+      "method": "majority+consensus",
+      "agreement": 0.924,
+      "disagreements": [
+        {
+          "line": 1,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "हमारे इस निवेदन को सभी आत्मीयजनों ने, संघ के सभी",
+          "candidates": {
+            "tesseract": {
+              "text": "हमारे इस निवेदुन को सभी आत्मीयजनों ने, संच के सभी",
+              "conf": 0.935,
+              "calibrated_conf": 0.804
+            },
+            "rapidocr": {
+              "text": "हमारे इस निवेदन को सभी आत्मीयजनों ने, संघ के सभी",
+              "conf": 0.987,
+              "calibrated_conf": 0.987
+            },
+            "tesseract_best": {
+              "text": "हमारे इस निवेदन को सभी आत्मीयजनों ने, संघ के सभी",
+              "conf": 0.905,
+              "calibrated_conf": 0.796
+            }
+          },
+          "tesseract": "हमारे इस निवेदुन को सभी आत्मीयजनों ने, संच के सभी",
+          "rapidocr": "हमारे इस निवेदन को सभी आत्मीयजनों ने, संघ के सभी",
+          "tesseract_best": "हमारे इस निवेदन को सभी आत्मीयजनों ने, संघ के सभी",
+          "tess_conf": 0.935,
+          "rapid_conf": 0.987,
+          "tess_best_conf": 0.905
+        },
+        {
+          "line": 2,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.98)",
+          "final": "शाखा-संचालकों, सदस्यों एवं सत्संग प्रेमियों ने सहर्ष",
+          "candidates": {
+            "tesseract": {
+              "text": "शाखा-संचालकों, सद॒स्यों एवं सत्संग प्रेमियों ने सहर्ष",
+              "conf": 0.902,
+              "calibrated_conf": 0.775
+            },
+            "rapidocr": {
+              "text": "शाखा-संचालकों, सदस्यों एवं सत्सं प्रेमियों ने सहर्ष",
+              "conf": 0.914,
+              "calibrated_conf": 0.914
+            },
+            "tesseract_best": {
+              "text": "शाखा-संचालकों, सदस्यों एवं सत्संग प्रेमियों ने",
+              "conf": 0.9,
+              "calibrated_conf": 0.792
+            }
+          },
+          "tesseract": "शाखा-संचालकों, सद॒स्यों एवं सत्संग प्रेमियों ने सहर्ष",
+          "rapidocr": "शाखा-संचालकों, सदस्यों एवं सत्सं प्रेमियों ने सहर्ष",
+          "tesseract_best": "शाखा-संचालकों, सदस्यों एवं सत्संग प्रेमियों ने",
+          "tess_conf": 0.902,
+          "rapid_conf": 0.914,
+          "tess_best_conf": 0.9
+        },
+        {
+          "line": 3,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "स्वीकार किया है और बड़ी प्रसन्नता तथा उत्साह पूर्वक श्री",
+          "candidates": {
+            "tesseract": {
+              "text": "स्वीकार किया है और बड़ी प्रसन्नता तथा उत्साह पूर्वक श्री",
+              "conf": 0.945,
+              "calibrated_conf": 0.813
+            },
+            "rapidocr": {
+              "text": "स्वीकार किया है और बड़ी प्रसत्रता तथा उत्साह पूर्वक श्री",
+              "conf": 0.967,
+              "calibrated_conf": 0.967
+            },
+            "tesseract_best": {
+              "text": "स्वीकार किया है और बड़ी प्रसन्नता तथा उत्साह पूर्वक श्री",
+              "conf": 0.945,
+              "calibrated_conf": 0.832
+            }
+          },
+          "tesseract": "स्वीकार किया है और बड़ी प्रसन्नता तथा उत्साह पूर्वक श्री",
+          "rapidocr": "स्वीकार किया है और बड़ी प्रसत्रता तथा उत्साह पूर्वक श्री",
+          "tesseract_best": "स्वीकार किया है और बड़ी प्रसन्नता तथा उत्साह पूर्वक श्री",
+          "tess_conf": 0.945,
+          "rapid_conf": 0.967,
+          "tess_best_conf": 0.945
+        },
+        {
+          "line": 4,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "महाराज जी की वाणी को ही आधार बनाकर अपने जीवन",
+          "candidates": {
+            "tesseract": {
+              "text": "पहाराज जी की वाणी को ही आधार बनाकर अपने जीवन",
+              "conf": 0.922,
+              "calibrated_conf": 0.793
+            },
+            "rapidocr": {
+              "text": "महाराज जी की वाणी को ही आधार बनाकर अपने जीवन",
+              "conf": 0.972,
+              "calibrated_conf": 0.972
+            },
+            "tesseract_best": {
+              "text": "महाराज जी की वाणी को ही आधार बनाकर अपने जीवन",
+              "conf": 0.923,
+              "calibrated_conf": 0.812
+            }
+          },
+          "tesseract": "पहाराज जी की वाणी को ही आधार बनाकर अपने जीवन",
+          "rapidocr": "महाराज जी की वाणी को ही आधार बनाकर अपने जीवन",
+          "tesseract_best": "महाराज जी की वाणी को ही आधार बनाकर अपने जीवन",
+          "tess_conf": 0.922,
+          "rapid_conf": 0.972,
+          "tess_best_conf": 0.923
+        },
+        {
+          "line": 6,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 near-identical; weighted character consensus)",
+          "final": "उनकी निष्ा से उत्साहित होकर अब यह सन्त-वाणी का",
+          "candidates": {
+            "tesseract": {
+              "text": "उनकी निष्ठा से उत्साहित होकर अब यह सन्‍त-वाणी का",
+              "conf": 0.91,
+              "calibrated_conf": 0.783
+            },
+            "rapidocr": {
+              "text": "उनकी निष्ा से उत्साहित होकर अब यह सन्त-वाणी का",
+              "conf": 0.948,
+              "calibrated_conf": 0.948
+            },
+            "tesseract_best": {
+              "text": "उनकी से उत्साहित होकर अब यह सन्त-वाणी का",
+              "conf": 0.9,
+              "calibrated_conf": 0.792
+            }
+          },
+          "tesseract": "उनकी निष्ठा से उत्साहित होकर अब यह सन्‍त-वाणी का",
+          "rapidocr": "उनकी निष्ा से उत्साहित होकर अब यह सन्त-वाणी का",
+          "tesseract_best": "उनकी से उत्साहित होकर अब यह सन्त-वाणी का",
+          "tess_conf": 0.91,
+          "rapid_conf": 0.948,
+          "tess_best_conf": 0.9
+        },
+        {
+          "line": 8,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.95)",
+          "final": "आप प्रेम पर्वक अपनायेंगे और लाभान्वित होंगे ।",
+          "candidates": {
+            "tesseract": {
+              "text": "आप प्रेम पर्तक अपनायेंगे और लाभान्वित ढोंगे।",
+              "conf": 0.844,
+              "calibrated_conf": 0.726
+            },
+            "rapidocr": {
+              "text": "आप प्रेम पर्वक अपनायेंगे और लाभान्वित होंगे ।",
+              "conf": 0.975,
+              "calibrated_conf": 0.975
+            },
+            "tesseract_best": {
+              "text": "आप प्रेम पर्वक आअपनारोंगे और ।",
+              "conf": 0.803,
+              "calibrated_conf": 0.707
+            }
+          },
+          "tesseract": "आप प्रेम पर्तक अपनायेंगे और लाभान्वित ढोंगे।",
+          "rapidocr": "आप प्रेम पर्वक अपनायेंगे और लाभान्वित होंगे ।",
+          "tesseract_best": "आप प्रेम पर्वक आअपनारोंगे और ।",
+          "tess_conf": 0.844,
+          "rapid_conf": 0.975,
+          "tess_best_conf": 0.803
+        }
+      ],
+      "tesseract": "हमारे इस निवेदुन को सभी आत्मीयजनों ने, संच के सभी\nशाखा-संचालकों, सद॒स्यों एवं सत्संग प्रेमियों ने सहर्ष\nस्वीकार किया है और बड़ी प्रसन्नता तथा उत्साह पूर्वक श्री\nपहाराज जी की वाणी को ही आधार बनाकर अपने जीवन\nएवं समाज में मानवता जगाने की चेटा में लगे हुए हैं।\nउनकी निष्ठा से उत्साहित होकर अब यह सन्‍त-वाणी का\nतृतीय संकलन तैयार किया गया है । आशा है कि इसे भी\nआप प्रेम पर्तक अपनायेंगे और लाभान्वित ढोंगे।",
+      "rapidocr": "हमारे इस निवेदन को सभी आत्मीयजनों ने, संघ के सभी\nशाखा-संचालकों, सदस्यों एवं सत्सं प्रेमियों ने सहर्ष\nस्वीकार किया है और बड़ी प्रसत्रता तथा उत्साह पूर्वक श्री\nमहाराज जी की वाणी को ही आधार बनाकर अपने जीवन\nएवं समाज में मानवता जगाने की चेटा में लगे हुए हैं।\nउनकी निष्ा से उत्साहित होकर अब यह सन्त-वाणी का\nतृतीय संकलन तैयार किया गया है । आशा है कि इसे भी\nआप प्रेम पर्वक अपनायेंगे और लाभान्वित होंगे ।",
+      "tesseract_best": "हमारे इस निवेदन को सभी आत्मीयजनों ने, संघ के सभी\nशाखा-संचालकों, सदस्यों एवं सत्संग प्रेमियों ने\nस्वीकार किया है और बड़ी प्रसन्नता तथा उत्साह पूर्वक श्री\nमहाराज जी की वाणी को ही आधार बनाकर अपने जीवन\nएवं समाज में मानवता जगाने की चेटा में लगे हुए हैं।\nउनकी से उत्साहित होकर अब यह सन्त-वाणी का\nतृतीय संकलन तैयार किया गया है । आशा है कि इसे भी\nआप प्रेम पर्वक आअपनारोंगे और ।",
+      "preprocess_variant": "mask",
+      "tight_crop": [
+        0,
+        3,
+        962,
+        564
+      ],
+      "deskew": 0.0,
+      "psms": [
+        4,
+        6
+      ],
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 389.0,
+      "timestamp": "06:29",
+      "all_times": [
+        389.0
+      ],
+      "final": "इस प्रकार से चेष्टा यह हैं कि श्री महाराज जा न॑ जो जावन\nज्योति जलायी है वह अखण्ड प्रज्वलित रहे। अपना जीवन\nरस उसमें ढाल कर उसके उजाले को हम प्रज्चलित रखें।\nअज्ञानान्थकार में भटका हुआ मानव-समाज उस प्रकाश में\nमानवता के पथ पर आगे बढ़ता रहे।\nइसी सद्रावना के साथ।\nविनीता:",
+      "method": "majority+consensus",
+      "agreement": 0.888,
+      "disagreements": [
+        {
+          "line": 1,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.83)",
+          "final": "इस प्रकार से चेष्टा यह हैं कि श्री महाराज जा न॑ जो जावन",
+          "candidates": {
+            "tesseract": {
+              "text": "इस प्रकार च॑ष्टा यह ह कि श्रीं महाराज जा न॑ जां जावन",
+              "conf": 0.879,
+              "calibrated_conf": 0.756
+            },
+            "rapidocr": {
+              "text": "इस प्रकार से चेष्टा यह हैं कि श्री महाराज जो ने जो जीवन",
+              "conf": 0.947,
+              "calibrated_conf": 0.947
+            },
+            "tesseract_best": {
+              "text": "इस प्रकार से यह है कि श्रा महाराज जा न॑ जा जावन",
+              "conf": 0.855,
+              "calibrated_conf": 0.753
+            }
+          },
+          "tesseract": "इस प्रकार च॑ष्टा यह ह कि श्रीं महाराज जा न॑ जां जावन",
+          "rapidocr": "इस प्रकार से चेष्टा यह हैं कि श्री महाराज जो ने जो जीवन",
+          "tesseract_best": "इस प्रकार से यह है कि श्रा महाराज जा न॑ जा जावन",
+          "tess_conf": 0.879,
+          "rapid_conf": 0.947,
+          "tess_best_conf": 0.855
+        },
+        {
+          "line": 2,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.98)",
+          "final": "ज्योति जलायी है वह अखण्ड प्रज्वलित रहे। अपना जीवन",
+          "candidates": {
+            "tesseract": {
+              "text": "ज्योति जलायी है वह अखण्ड प्रज्ज्वलित रहे । अपना जीवन",
+              "conf": 0.898,
+              "calibrated_conf": 0.772
+            },
+            "rapidocr": {
+              "text": "ज्योति जलायी है वह अखण्ड प्रज्वलित रहे। अपना जीवन",
+              "conf": 0.941,
+              "calibrated_conf": 0.941
+            },
+            "tesseract_best": {
+              "text": "ज्योति जलायी है वह अखण्ड अपना जीवन",
+              "conf": 0.929,
+              "calibrated_conf": 0.818
+            }
+          },
+          "tesseract": "ज्योति जलायी है वह अखण्ड प्रज्ज्वलित रहे । अपना जीवन",
+          "rapidocr": "ज्योति जलायी है वह अखण्ड प्रज्वलित रहे। अपना जीवन",
+          "tesseract_best": "ज्योति जलायी है वह अखण्ड अपना जीवन",
+          "tess_conf": 0.898,
+          "rapid_conf": 0.941,
+          "tess_best_conf": 0.929
+        },
+        {
+          "line": 3,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.95)",
+          "final": "रस उसमें ढाल कर उसके उजाले को हम प्रज्चलित रखें।",
+          "candidates": {
+            "tesseract": {
+              "text": "रस उसमें ढाल कर उसके उजाले को हम प्रज्ज्वलित रखें।",
+              "conf": 0.936,
+              "calibrated_conf": 0.805
+            },
+            "rapidocr": {
+              "text": "रस उसमें ढाल कर उसके उजाले को हम प्रज्चलित रखें।",
+              "conf": 0.932,
+              "calibrated_conf": 0.932
+            },
+            "tesseract_best": {
+              "text": "रस उसमें ढाल कर उसके उजाले को हम",
+              "conf": 0.946,
+              "calibrated_conf": 0.833
+            }
+          },
+          "tesseract": "रस उसमें ढाल कर उसके उजाले को हम प्रज्ज्वलित रखें।",
+          "rapidocr": "रस उसमें ढाल कर उसके उजाले को हम प्रज्चलित रखें।",
+          "tesseract_best": "रस उसमें ढाल कर उसके उजाले को हम",
+          "tess_conf": 0.936,
+          "rapid_conf": 0.932,
+          "tess_best_conf": 0.946
+        },
+        {
+          "line": 4,
+          "chosen": "rapidocr",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "अज्ञानान्थकार में भटका हुआ मानव-समाज उस प्रकाश में",
+          "candidates": {
+            "tesseract": {
+              "text": "अज्ञानान्धकार में भटका हुआ मानव-समाज उस प्रकाश में",
+              "conf": 0.906,
+              "calibrated_conf": 0.779
+            },
+            "rapidocr": {
+              "text": "अज्ञानान्थकार में भटका हुआ मानव-समाज उस प्रकाश में",
+              "conf": 0.963,
+              "calibrated_conf": 0.963
+            },
+            "tesseract_best": {
+              "text": "अज्ञानान्थकार में भटका हुआ मानव-समाज उस प्रकाश में",
+              "conf": 0.908,
+              "calibrated_conf": 0.799
+            }
+          },
+          "tesseract": "अज्ञानान्धकार में भटका हुआ मानव-समाज उस प्रकाश में",
+          "rapidocr": "अज्ञानान्थकार में भटका हुआ मानव-समाज उस प्रकाश में",
+          "tesseract_best": "अज्ञानान्थकार में भटका हुआ मानव-समाज उस प्रकाश में",
+          "tess_conf": 0.906,
+          "rapid_conf": 0.963,
+          "tess_best_conf": 0.908
+        },
+        {
+          "line": 6,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.94)",
+          "final": "इसी सद्रावना के साथ।",
+          "candidates": {
+            "tesseract": {
+              "text": "इसी सद्भावना के साथ।",
+              "conf": 0.85,
+              "calibrated_conf": 0.731
+            },
+            "rapidocr": {
+              "text": "इसी सद्रावना के साथ।",
+              "conf": 0.97,
+              "calibrated_conf": 0.97
+            },
+            "tesseract_best": {
+              "text": "इसी सद्धावना के साथ ।",
+              "conf": 0.798,
+              "calibrated_conf": 0.702
+            }
+          },
+          "tesseract": "इसी सद्भावना के साथ।",
+          "rapidocr": "इसी सद्रावना के साथ।",
+          "tesseract_best": "इसी सद्धावना के साथ ।",
+          "tess_conf": 0.85,
+          "rapid_conf": 0.97,
+          "tess_best_conf": 0.798
+        },
+        {
+          "line": 7,
+          "chosen": "tesseract_best",
+          "decision": "majority",
+          "reason": "majority (2/3 agree on normalized text)",
+          "final": "विनीता:",
+          "candidates": {
+            "tesseract": {
+              "text": "विनीता:",
+              "conf": 0.617,
+              "calibrated_conf": 0.531
+            },
+            "rapidocr": {
+              "text": "विनीताः",
+              "conf": 0.944,
+              "calibrated_conf": 0.944
+            },
+            "tesseract_best": {
+              "text": "विनीता:",
+              "conf": 0.77,
+              "calibrated_conf": 0.677
+            }
+          },
+          "tesseract": "विनीता:",
+          "rapidocr": "विनीताः",
+          "tesseract_best": "विनीता:",
+          "tess_conf": 0.617,
+          "rapid_conf": 0.944,
+          "tess_best_conf": 0.77
+        }
+      ],
+      "tesseract": "इस प्रकार च॑ष्टा यह ह कि श्रीं महाराज जा न॑ जां जावन\nज्योति जलायी है वह अखण्ड प्रज्ज्वलित रहे । अपना जीवन\nरस उसमें ढाल कर उसके उजाले को हम प्रज्ज्वलित रखें।\nअज्ञानान्धकार में भटका हुआ मानव-समाज उस प्रकाश में\nमानवता के पथ पर आगे बढ़ता रहे।\nइसी सद्भावना के साथ।\nविनीता:",
+      "rapidocr": "इस प्रकार से चेष्टा यह हैं कि श्री महाराज जो ने जो जीवन\nज्योति जलायी है वह अखण्ड प्रज्वलित रहे। अपना जीवन\nरस उसमें ढाल कर उसके उजाले को हम प्रज्चलित रखें।\nअज्ञानान्थकार में भटका हुआ मानव-समाज उस प्रकाश में\nमानवता के पथ पर आगे बढ़ता रहे।\nइसी सद्रावना के साथ।\nविनीताः",
+      "tesseract_best": "इस प्रकार से यह है कि श्रा महाराज जा न॑ जा जावन\nज्योति जलायी है वह अखण्ड अपना जीवन\nरस उसमें ढाल कर उसके उजाले को हम\nअज्ञानान्थकार में भटका हुआ मानव-समाज उस प्रकाश में\nमानवता के पथ पर आगे बढ़ता रहे।\nइसी सद्धावना के साथ ।\nविनीता:",
+      "preprocess_variant": "gray",
+      "tight_crop": [
+        0,
+        0,
+        962,
+        564
+      ],
+      "deskew": 0.0,
+      "psms": [
+        4,
+        6
+      ],
+      "retry_used": true,
+      "post_correct": "lexicon"
+    },
+    {
+      "time": 420.0,
+      "timestamp": "07:00",
+      "all_times": [
+        420.0
+      ],
+      "final": "मानद\nशरणानन्दजी की वाणी का\nहै न\nमहात्म्य परिचय\n-देवकी जी",
+      "method": "consensus+heuristic",
+      "agreement": 0.559,
+      "disagreements": [
+        {
+          "line": 1,
+          "chosen": "tesseract_best",
+          "decision": "heuristic",
+          "reason": "near tie; preferred Tesseract (best)",
+          "final": "मानद",
+          "candidates": {
+            "tesseract": {
+              "text": "मानव",
+              "conf": 0.826,
+              "calibrated_conf": 0.711
+            },
+            "rapidocr": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            },
+            "tesseract_best": {
+              "text": "मानद",
+              "conf": 0.84,
+              "calibrated_conf": 0.739
+            }
+          },
+          "tesseract": "मानव",
+          "rapidocr": "",
+          "tesseract_best": "मानद",
+          "tess_conf": 0.826,
+          "rapid_conf": 0.0,
+          "tess_best_conf": 0.84
+        },
+        {
+          "line": 2,
+          "chosen": "rapidocr",
+          "decision": "heuristic",
+          "reason": "higher calibrated confidence (+0.49)",
+          "final": "शरणानन्दजी की वाणी का",
+          "candidates": {
+            "tesseract": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            },
+            "rapidocr": {
+              "text": "शरणानन्दजी की वाणी का",
+              "conf": 0.944,
+              "calibrated_conf": 0.944
+            },
+            "tesseract_best": {
+              "text": "हर,",
+              "conf": 0.515,
+              "calibrated_conf": 0.454
+            }
+          },
+          "tesseract": "",
+          "rapidocr": "शरणानन्दजी की वाणी का",
+          "tesseract_best": "हर,",
+          "tess_conf": 0.0,
+          "rapid_conf": 0.944,
+          "tess_best_conf": 0.515
+        },
+        {
+          "line": 4,
+          "chosen": "tesseract_best",
+          "decision": "heuristic",
+          "reason": "near tie; preferred Tesseract (best)",
+          "final": "है न",
+          "candidates": {
+            "tesseract": {
+              "text": "(५ है हज",
+              "conf": 0.645,
+              "calibrated_conf": 0.555
+            },
+            "rapidocr": {
+              "text": "",
+              "conf": null,
+              "calibrated_conf": null
+            },
+            "tesseract_best": {
+              "text": "है न",
+              "conf": 0.583,
+              "calibrated_conf": 0.513
+            }
+          },
+          "tesseract": "(५ है हज",
+          "rapidocr": "",
+          "tesseract_best": "है न",
+          "tess_conf": 0.645,
+          "rapid_conf": 0.0,
+          "tess_best_conf": 0.583
+        },
+        {
+          "line": 5,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.96)",
+          "final": "महात्म्य परिचय",
+          "candidates": {
+            "tesseract": {
+              "text": "महात्म्य परिचय",
+              "conf": 0.927,
+              "calibrated_conf": 0.797
+            },
+            "rapidocr": {
+              "text": "महात्य परिचय",
+              "conf": 0.891,
+              "calibrated_conf": 0.891
+            },
+            "tesseract_best": {
+              "text": "ं महात्म्य परिचय",
+              "conf": 0.763,
+              "calibrated_conf": 0.672
+            }
+          },
+          "tesseract": "महात्म्य परिचय",
+          "rapidocr": "महात्य परिचय",
+          "tesseract_best": "ं महात्म्य परिचय",
+          "tess_conf": 0.927,
+          "rapid_conf": 0.891,
+          "tess_best_conf": 0.763
+        },
+        {
+          "line": 7,
+          "chosen": "rapidocr",
+          "decision": "consensus",
+          "reason": "weighted character consensus after sequence alignment (max similarity 0.83)",
+          "final": "-देवकी जी",
+          "candidates": {
+            "tesseract": {
+              "text": "देवकी 5 है.",
+              "conf": 0.685,
+              "calibrated_conf": 0.59
+            },
+            "rapidocr": {
+              "text": "-देवकी जी",
+              "conf": 0.998,
+              "calibrated_conf": 0.998
+            },
+            "tesseract_best": {
+              "text": "देवकी",
+              "conf": 0.795,
+              "calibrated_conf": 0.7
+            }
+          },
+          "tesseract": "देवकी 5 है.",
+          "rapidocr": "-देवकी जी",
+          "tesseract_best": "देवकी",
+          "tess_conf": 0.685,
+          "rapid_conf": 0.998,
+          "tess_best_conf": 0.795
+        }
+      ],
+      "tesseract": "मानव\n(५ है हज\nमहात्म्य परिचय\nजो +\nदेवकी 5 है.",
+      "rapidocr": "शरणानन्दजी की वाणी का\nमहात्य परिचय\n-देवकी जी",
+      "tesseract_best": "मानद\nहर,\n+ है है. रे\nहै न\nं महात्म्य परिचय\nदेवकी",
+      "preprocess_variant": "gray",
+      "tight_crop": [
+        0,
+        0,
+        962,
+        564
+      ],
+      "deskew": 3.0,
+      "psms": [
+        4,
+        6
+      ],
+      "retry_used": true,
+      "post_correct": "lexicon"
+    }
+  ]
+}
