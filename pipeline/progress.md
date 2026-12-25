@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-25T06:02:33Z
+- Last updated: 2026-12-25T06:27:58Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 63 |
-| Pending (eligible) | 23 |
+| Done | 64 |
+| Pending (eligible) | 22 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -47,7 +47,7 @@
 | pending | 2019-02-14 | 41:26 | [F_AIPEOO4yE](https://www.youtube.com/watch?v=F_AIPEOO4yE) | आवश्यकता अनेक  कामनाओंको खा लेती है। 34(ब) - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-02-13 | 50:17 | [8G7AKYiDsOU](https://www.youtube.com/watch?v=8G7AKYiDsOU) | दु:खका प्रभाव सुखमें दु:खका दर्शन।  34(अ)  - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-02-12 | 38:49 | [hz0H2U-Rd2E](https://www.youtube.com/watch?v=hz0H2U-Rd2E) | संकल्प निवृतिसे जो शान्ति,शक्ति,स्वाधीनता मिलती है। 33(ब)  - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2019-02-11 | 52:28 | [JSbvDM04C4U](https://www.youtube.com/watch?v=JSbvDM04C4U) | कोई भी व्यक्ति सर्वांशमें, सर्वदा, और सभीके लिए दोषी नहीं होता। 33(अ) - Sri Sharnanand Ji Maharaj | queued |
+| done | 2019-02-11 | 52:28 | [JSbvDM04C4U](https://www.youtube.com/watch?v=JSbvDM04C4U) | कोई भी व्यक्ति सर्वांशमें, सर्वदा, और सभीके लिए दोषी नहीं होता। 33(अ) - Sri Sharnanand Ji Maharaj | 39 slides, processed 2026-12-25T06:27:58Z |
 | done | 2019-02-07 | 21:46 | [ugzsFT0Qi3A](https://www.youtube.com/watch?v=ugzsFT0Qi3A) | जिसको जैसा देखना चाहते हो उसे वैसा ही समझो। 32(ब) - Swami Sri Sharnanand Ji Maharaj | 23 slides, processed 2026-12-25T06:02:33Z |
 | done | 2019-02-05 | 30:04 | [LqEEk6tCTbw](https://www.youtube.com/watch?v=LqEEk6tCTbw) | No One Else Will Define Our Duty. 32 (A) - Swami Sri Sharnanand Ji Maharaj | 23 slides, processed 2026-12-25T05:52:42Z |
 | done | 2019-02-05 | 20:43 | [5_rTuzuasAE](https://www.youtube.com/watch?v=5_rTuzuasAE) | The Diseases That Make the Wealthy Destitute. 31(B) - Swami Sri Sharnanand Ji Maharaj | 27 slides, processed 2026-12-25T05:41:12Z |
