@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-25T04:02:54Z
+- Updated: 2026-12-25T04:37:01Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -37,7 +37,7 @@
 | pending | 2019-02-05 | 30:04 | [LqEEk6tCTbw](https://www.youtube.com/watch?v=LqEEk6tCTbw) | No One Else Will Define Our Duty. 32 (A) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-02-05 | 20:43 | [5_rTuzuasAE](https://www.youtube.com/watch?v=5_rTuzuasAE) | The Diseases That Make the Wealthy Destitute. 31(B) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-02-01 | 29:52 | [ekIEZA4ELjA](https://www.youtube.com/watch?v=ekIEZA4ELjA) | सांप्रदायिक भेद बुरा नहीं है – प्रीतका भेद बुरा है। 31(अ)  - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2019-02-01 | 28:46 | [Es4NBflqZD0](https://www.youtube.com/watch?v=Es4NBflqZD0) | मिले हुए का सदुपयोग है।30(ब)  - Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2019-02-01 | 28:46 | [Es4NBflqZD0](https://www.youtube.com/watch?v=Es4NBflqZD0) | मिले हुए का सदुपयोग है।30(ब)  - Swami Sri Sharnanand Ji Maharaj | [txt](Es4NBflqZD0/transcript.txt) |
 | done | 2019-02-01 | 30:39 | [DRtj6HV9Kws](https://www.youtube.com/watch?v=DRtj6HV9Kws) | हम रस के भोगी है या रस के दाता है। 30(अ) - Swami Sri Sharnanand Ji Maharaj | [txt](DRtj6HV9Kws/transcript.txt) |
 | done | 2019-01-31 | 27:19 | [WHRAOqEieb4](https://www.youtube.com/watch?v=WHRAOqEieb4) | होनेवाला चिंतन करने वाला चिंतन से मिटेगा यह भ्रम है।  29(ब) - Swami Sri Sharnanand Ji Maharaj | [txt](WHRAOqEieb4/transcript.txt) |
 | done | 2019-01-31 | 30:35 | [5BJGdwXDj3o](https://www.youtube.com/watch?v=5BJGdwXDj3o) | प्रेमीजन कृप्या यह प्रवचन सुनना न चुकें। 29(अ) - Swami Sri Sharnanand Ji Maharaj | [txt](5BJGdwXDj3o/transcript.txt) |

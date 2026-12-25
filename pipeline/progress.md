@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-25T04:02:54Z
+- Last updated: 2026-12-25T04:37:01Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 58 |
-| Pending (eligible) | 28 |
+| Done | 59 |
+| Pending (eligible) | 27 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -52,7 +52,7 @@
 | pending | 2019-02-05 | 30:04 | [LqEEk6tCTbw](https://www.youtube.com/watch?v=LqEEk6tCTbw) | No One Else Will Define Our Duty. 32 (A) - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-02-05 | 20:43 | [5_rTuzuasAE](https://www.youtube.com/watch?v=5_rTuzuasAE) | The Diseases That Make the Wealthy Destitute. 31(B) - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-02-01 | 29:52 | [ekIEZA4ELjA](https://www.youtube.com/watch?v=ekIEZA4ELjA) | सांप्रदायिक भेद बुरा नहीं है – प्रीतका भेद बुरा है। 31(अ)  - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2019-02-01 | 28:46 | [Es4NBflqZD0](https://www.youtube.com/watch?v=Es4NBflqZD0) | मिले हुए का सदुपयोग है।30(ब)  - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2019-02-01 | 28:46 | [Es4NBflqZD0](https://www.youtube.com/watch?v=Es4NBflqZD0) | मिले हुए का सदुपयोग है।30(ब)  - Swami Sri Sharnanand Ji Maharaj | 33 slides, processed 2026-12-25T04:37:01Z |
 | done | 2019-02-01 | 30:39 | [DRtj6HV9Kws](https://www.youtube.com/watch?v=DRtj6HV9Kws) | हम रस के भोगी है या रस के दाता है। 30(अ) - Swami Sri Sharnanand Ji Maharaj | 30 slides, processed 2026-12-25T04:02:54Z |
 | done | 2019-01-31 | 27:19 | [WHRAOqEieb4](https://www.youtube.com/watch?v=WHRAOqEieb4) | होनेवाला चिंतन करने वाला चिंतन से मिटेगा यह भ्रम है।  29(ब) - Swami Sri Sharnanand Ji Maharaj | 30 slides, processed 2026-12-25T03:08:23Z |
 | done | 2019-01-31 | 30:35 | [5BJGdwXDj3o](https://www.youtube.com/watch?v=5BJGdwXDj3o) | प्रेमीजन कृप्या यह प्रवचन सुनना न चुकें। 29(अ) - Swami Sri Sharnanand Ji Maharaj | 26 slides, processed 2026-12-25T02:42:32Z |
