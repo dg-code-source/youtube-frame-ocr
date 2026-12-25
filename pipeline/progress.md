@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-25T00:44:42Z
+- Last updated: 2026-12-25T00:54:37Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 48 |
-| Pending (eligible) | 38 |
+| Done | 49 |
+| Pending (eligible) | 37 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -62,7 +62,7 @@
 | pending | 2019-01-29 | 31:00 | [2xO7qUB3ySA](https://www.youtube.com/watch?v=2xO7qUB3ySA) | जगत्‌ का निर्माण मानवके लिए-मानवका निर्माण प्रभु के लिए। 27(अ) - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-01-27 | 26:50 | [Z5Y2tRRr-68](https://www.youtube.com/watch?v=Z5Y2tRRr-68) | विवेकविरोधी कर्म-संबंध-विश्वासका त्याग सत्संग है। (26अ)- Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-01-27 | 27:26 | [IYlEwi3gKkU](https://www.youtube.com/watch?v=IYlEwi3gKkU) | अनन्तकी प्रियतासे अनन्तको रस मिलता है। 26(ब) - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2019-01-26 | 31:01 | [_FOHTSpyNa8](https://www.youtube.com/watch?v=_FOHTSpyNa8) | वे चाहे जैसे हो-चाहे जहाँ हो, अपने है और प्रिय है। 25(ब) - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2019-01-26 | 31:01 | [_FOHTSpyNa8](https://www.youtube.com/watch?v=_FOHTSpyNa8) | वे चाहे जैसे हो-चाहे जहाँ हो, अपने है और प्रिय है। 25(ब) - Swami Sri Sharnanand Ji Maharaj | 40 slides, processed 2026-12-25T00:54:37Z |
 | done | 2019-01-26 | 27:22 | [Qzhxp1rFO1M](https://www.youtube.com/watch?v=Qzhxp1rFO1M) | अप्राप्त की कामना प्राप्तकी ममता दरिद्रता सिद्ध करती है। (24ब)  - Swami Sri Sharnanand Ji Maharaj | 36 slides, processed 2026-12-25T00:44:42Z |
 | done | 2019-01-26 | 29:48 | [NxPzxdNqhtg](https://www.youtube.com/watch?v=NxPzxdNqhtg) | He who is not suffering from others' suffering will be suffering from his own suffering. - Swami ... | 35 slides, processed 2026-12-25T00:33:35Z |
 | done | 2019-01-25 | 30:08 | [Oj-9hb8o9zg](https://www.youtube.com/watch?v=Oj-9hb8o9zg) | Service is the respectful gifting of the heritage of others. 24(a) - Swami Sri Sharnanand Ji Maharaj | 32 slides, processed 2026-12-25T00:25:21Z |
