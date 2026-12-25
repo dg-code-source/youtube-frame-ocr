@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-25T00:33:35Z
+- Updated: 2026-12-25T00:44:42Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -48,7 +48,7 @@
 | pending | 2019-01-27 | 26:50 | [Z5Y2tRRr-68](https://www.youtube.com/watch?v=Z5Y2tRRr-68) | विवेकविरोधी कर्म-संबंध-विश्वासका त्याग सत्संग है। (26अ)- Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-27 | 27:26 | [IYlEwi3gKkU](https://www.youtube.com/watch?v=IYlEwi3gKkU) | अनन्तकी प्रियतासे अनन्तको रस मिलता है। 26(ब) - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-26 | 31:01 | [_FOHTSpyNa8](https://www.youtube.com/watch?v=_FOHTSpyNa8) | वे चाहे जैसे हो-चाहे जहाँ हो, अपने है और प्रिय है। 25(ब) - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2019-01-26 | 27:22 | [Qzhxp1rFO1M](https://www.youtube.com/watch?v=Qzhxp1rFO1M) | अप्राप्त की कामना प्राप्तकी ममता दरिद्रता सिद्ध करती है। (24ब)  - Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2019-01-26 | 27:22 | [Qzhxp1rFO1M](https://www.youtube.com/watch?v=Qzhxp1rFO1M) | अप्राप्त की कामना प्राप्तकी ममता दरिद्रता सिद्ध करती है। (24ब)  - Swami Sri Sharnanand Ji Maharaj | [txt](Qzhxp1rFO1M/transcript.txt) |
 | done | 2019-01-26 | 29:48 | [NxPzxdNqhtg](https://www.youtube.com/watch?v=NxPzxdNqhtg) | He who is not suffering from others' suffering will be suffering from his own suffering. - Swami ... | [txt](NxPzxdNqhtg/transcript.txt) |
 | done | 2019-01-25 | 30:08 | [Oj-9hb8o9zg](https://www.youtube.com/watch?v=Oj-9hb8o9zg) | Service is the respectful gifting of the heritage of others. 24(a) - Swami Sri Sharnanand Ji Maharaj | [txt](Oj-9hb8o9zg/transcript.txt) |
 | done | 2019-01-24 | 29:33 | [mnje25wxYbY](https://www.youtube.com/watch?v=mnje25wxYbY) | जाने हुए असत्‌ को प्रकट करें - 22 (ब)  - Swami Sri Sharnanand Ji Maharaj | [txt](mnje25wxYbY/transcript.txt) |
