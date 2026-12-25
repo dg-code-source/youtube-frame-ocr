@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-24T23:56:27Z
+- Updated: 2026-12-25T00:14:44Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -51,7 +51,7 @@
 | pending | 2019-01-26 | 27:22 | [Qzhxp1rFO1M](https://www.youtube.com/watch?v=Qzhxp1rFO1M) | अप्राप्त की कामना प्राप्तकी ममता दरिद्रता सिद्ध करती है। (24ब)  - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-01-26 | 29:48 | [NxPzxdNqhtg](https://www.youtube.com/watch?v=NxPzxdNqhtg) | He who is not suffering from others' suffering will be suffering from his own suffering. - Swami ... | - |
 | pending | 2019-01-25 | 30:08 | [Oj-9hb8o9zg](https://www.youtube.com/watch?v=Oj-9hb8o9zg) | Service is the respectful gifting of the heritage of others. 24(a) - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2019-01-24 | 29:33 | [mnje25wxYbY](https://www.youtube.com/watch?v=mnje25wxYbY) | जाने हुए असत्‌ को प्रकट करें - 22 (ब)  - Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2019-01-24 | 29:33 | [mnje25wxYbY](https://www.youtube.com/watch?v=mnje25wxYbY) | जाने हुए असत्‌ को प्रकट करें - 22 (ब)  - Swami Sri Sharnanand Ji Maharaj | [txt](mnje25wxYbY/transcript.txt) |
 | done | 2019-01-24 | 22:11 | [_5AmbRgeUbc](https://www.youtube.com/watch?v=_5AmbRgeUbc) | किये हुएकी आसक्ति हमें विश्राम नहीं देती। 23(अ)  - Swami Sri Sharnanand Ji Maharaj | [txt](_5AmbRgeUbc/transcript.txt) |
 | done | 2019-01-24 | 31:44 | [LLq3iMZoYYM](https://www.youtube.com/watch?v=LLq3iMZoYYM) | There Is No Intelligence in "Is"—There Is Intelligence in "Not". 23(B) - Swami Sri Sharnanand Ji ... | [txt](LLq3iMZoYYM/transcript.txt) |
 | done | 2019-01-23 | 23:32 | [z-3LuvP0dns](https://www.youtube.com/watch?v=z-3LuvP0dns) | Preaching service should be minimized 21(b) - Swami Sri Sharnanand Ji Maharaj | [txt](z-3LuvP0dns/transcript.txt) |

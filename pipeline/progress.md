@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-24T23:56:27Z
+- Last updated: 2026-12-25T00:14:44Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 44 |
-| Pending (eligible) | 42 |
+| Done | 45 |
+| Pending (eligible) | 41 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -66,7 +66,7 @@
 | pending | 2019-01-26 | 27:22 | [Qzhxp1rFO1M](https://www.youtube.com/watch?v=Qzhxp1rFO1M) | अप्राप्त की कामना प्राप्तकी ममता दरिद्रता सिद्ध करती है। (24ब)  - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-01-26 | 29:48 | [NxPzxdNqhtg](https://www.youtube.com/watch?v=NxPzxdNqhtg) | He who is not suffering from others' suffering will be suffering from his own suffering. - Swami ... | queued |
 | pending | 2019-01-25 | 30:08 | [Oj-9hb8o9zg](https://www.youtube.com/watch?v=Oj-9hb8o9zg) | Service is the respectful gifting of the heritage of others. 24(a) - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2019-01-24 | 29:33 | [mnje25wxYbY](https://www.youtube.com/watch?v=mnje25wxYbY) | जाने हुए असत्‌ को प्रकट करें - 22 (ब)  - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2019-01-24 | 29:33 | [mnje25wxYbY](https://www.youtube.com/watch?v=mnje25wxYbY) | जाने हुए असत्‌ को प्रकट करें - 22 (ब)  - Swami Sri Sharnanand Ji Maharaj | 47 slides, processed 2026-12-25T00:14:44Z |
 | done | 2019-01-24 | 22:11 | [_5AmbRgeUbc](https://www.youtube.com/watch?v=_5AmbRgeUbc) | किये हुएकी आसक्ति हमें विश्राम नहीं देती। 23(अ)  - Swami Sri Sharnanand Ji Maharaj | 26 slides, processed 2026-12-24T23:56:27Z |
 | done | 2019-01-24 | 31:44 | [LLq3iMZoYYM](https://www.youtube.com/watch?v=LLq3iMZoYYM) | There Is No Intelligence in "Is"—There Is Intelligence in "Not". 23(B) - Swami Sri Sharnanand Ji ... | 45 slides, processed 2026-12-24T23:49:13Z |
 | done | 2019-01-23 | 23:32 | [z-3LuvP0dns](https://www.youtube.com/watch?v=z-3LuvP0dns) | Preaching service should be minimized 21(b) - Swami Sri Sharnanand Ji Maharaj | 34 slides, processed 2026-12-24T23:37:17Z |
