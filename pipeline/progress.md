@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-25T05:41:12Z
+- Last updated: 2026-12-25T05:52:42Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 61 |
-| Pending (eligible) | 25 |
+| Done | 62 |
+| Pending (eligible) | 24 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -49,7 +49,7 @@
 | pending | 2019-02-12 | 38:49 | [hz0H2U-Rd2E](https://www.youtube.com/watch?v=hz0H2U-Rd2E) | संकल्प निवृतिसे जो शान्ति,शक्ति,स्वाधीनता मिलती है। 33(ब)  - Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-02-11 | 52:28 | [JSbvDM04C4U](https://www.youtube.com/watch?v=JSbvDM04C4U) | कोई भी व्यक्ति सर्वांशमें, सर्वदा, और सभीके लिए दोषी नहीं होता। 33(अ) - Sri Sharnanand Ji Maharaj | queued |
 | pending | 2019-02-07 | 21:46 | [ugzsFT0Qi3A](https://www.youtube.com/watch?v=ugzsFT0Qi3A) | जिसको जैसा देखना चाहते हो उसे वैसा ही समझो। 32(ब) - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2019-02-05 | 30:04 | [LqEEk6tCTbw](https://www.youtube.com/watch?v=LqEEk6tCTbw) | No One Else Will Define Our Duty. 32 (A) - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2019-02-05 | 30:04 | [LqEEk6tCTbw](https://www.youtube.com/watch?v=LqEEk6tCTbw) | No One Else Will Define Our Duty. 32 (A) - Swami Sri Sharnanand Ji Maharaj | 23 slides, processed 2026-12-25T05:52:42Z |
 | done | 2019-02-05 | 20:43 | [5_rTuzuasAE](https://www.youtube.com/watch?v=5_rTuzuasAE) | The Diseases That Make the Wealthy Destitute. 31(B) - Swami Sri Sharnanand Ji Maharaj | 27 slides, processed 2026-12-25T05:41:12Z |
 | done | 2019-02-01 | 29:52 | [ekIEZA4ELjA](https://www.youtube.com/watch?v=ekIEZA4ELjA) | सांप्रदायिक भेद बुरा नहीं है – प्रीतका भेद बुरा है। 31(अ)  - Swami Sri Sharnanand Ji Maharaj | 25 slides, processed 2026-12-25T04:59:08Z |
 | done | 2019-02-01 | 28:46 | [Es4NBflqZD0](https://www.youtube.com/watch?v=Es4NBflqZD0) | मिले हुए का सदुपयोग है।30(ब)  - Swami Sri Sharnanand Ji Maharaj | 33 slides, processed 2026-12-25T04:37:01Z |
