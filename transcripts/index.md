@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-25T16:43:42Z
+- Updated: 2026-12-25T17:10:02Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -11,7 +11,7 @@
 | skipped (current year) | 2026-03-27 | 5:46:52 | [Uelo0AFwG9c](https://www.youtube.com/watch?v=Uelo0AFwG9c) | Ek Mahatma ka Prasad - Audio Book Part -1 along with Read Along Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2023-06-17 | 7:08 | [9xfO-6SB7xY](https://www.youtube.com/watch?v=9xfO-6SB7xY) | शरणानन्दजी की वाणी का महात्म्य परिचय -देवकी जी 23(अ)1- Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2021-10-20 | 42:26 | [nJSxecMSMv8](https://www.youtube.com/watch?v=nJSxecMSMv8) | जगत भगवान्‌ ही है और कुछ नहीं है। 42(B) - Swami Sri Sharnanand Ji Maharaj | - |
-| pending | 2021-10-18 | 52:10 | [Ybrsu0j9GME](https://www.youtube.com/watch?v=Ybrsu0j9GME) | प्रत्येक वस्तु या प्रभु की है या माया मात्र है, ...42(A)- Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2021-10-18 | 52:10 | [Ybrsu0j9GME](https://www.youtube.com/watch?v=Ybrsu0j9GME) | प्रत्येक वस्तु या प्रभु की है या माया मात्र है, ...42(A)- Swami Sri Sharnanand Ji Maharaj | [txt](Ybrsu0j9GME/transcript.txt) |
 | done | 2021-10-16 | 36:31 | [aHZFaLGorwM](https://www.youtube.com/watch?v=aHZFaLGorwM) | सेवा त्याग प्रेम  41(B)- Swami Sri Sharnanand Ji Maharaj | [txt](aHZFaLGorwM/transcript.txt) |
 | done | 2021-08-16 | 27:08 | [Ab7bNU_QwOg](https://www.youtube.com/watch?v=Ab7bNU_QwOg) | देवकी माँ का प्रवचन 13(B) - Swami Sri Sharnanand Ji Maharaj | [txt](Ab7bNU_QwOg/transcript.txt) |
 | done | 2021-08-15 | 31:01 | [1eRRv8NxqV8](https://www.youtube.com/watch?v=1eRRv8NxqV8) | संगीतमय प्रार्थना-कीर्तन-भजन 13(A) - Swami Sri Sharnanand Ji Maharaj | [txt](1eRRv8NxqV8/transcript.txt) |
