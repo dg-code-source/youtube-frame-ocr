@@ -1,7 +1,7 @@
 # Videos and Transcripts
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Updated: 2026-12-25T05:52:42Z
+- Updated: 2026-12-25T06:02:33Z
 - Stored in git: video list and text transcripts/reports only (no videos or frames).
 
 | Status | Uploaded | Duration | Video | Title | Transcript |
@@ -33,7 +33,7 @@
 | pending | 2019-02-13 | 50:17 | [8G7AKYiDsOU](https://www.youtube.com/watch?v=8G7AKYiDsOU) | दु:खका प्रभाव सुखमें दु:खका दर्शन।  34(अ)  - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-02-12 | 38:49 | [hz0H2U-Rd2E](https://www.youtube.com/watch?v=hz0H2U-Rd2E) | संकल्प निवृतिसे जो शान्ति,शक्ति,स्वाधीनता मिलती है। 33(ब)  - Swami Sri Sharnanand Ji Maharaj | - |
 | pending | 2019-02-11 | 52:28 | [JSbvDM04C4U](https://www.youtube.com/watch?v=JSbvDM04C4U) | कोई भी व्यक्ति सर्वांशमें, सर्वदा, और सभीके लिए दोषी नहीं होता। 33(अ) - Sri Sharnanand Ji Maharaj | - |
-| pending | 2019-02-07 | 21:46 | [ugzsFT0Qi3A](https://www.youtube.com/watch?v=ugzsFT0Qi3A) | जिसको जैसा देखना चाहते हो उसे वैसा ही समझो। 32(ब) - Swami Sri Sharnanand Ji Maharaj | - |
+| done | 2019-02-07 | 21:46 | [ugzsFT0Qi3A](https://www.youtube.com/watch?v=ugzsFT0Qi3A) | जिसको जैसा देखना चाहते हो उसे वैसा ही समझो। 32(ब) - Swami Sri Sharnanand Ji Maharaj | [txt](ugzsFT0Qi3A/transcript.txt) |
 | done | 2019-02-05 | 30:04 | [LqEEk6tCTbw](https://www.youtube.com/watch?v=LqEEk6tCTbw) | No One Else Will Define Our Duty. 32 (A) - Swami Sri Sharnanand Ji Maharaj | [txt](LqEEk6tCTbw/transcript.txt) |
 | done | 2019-02-05 | 20:43 | [5_rTuzuasAE](https://www.youtube.com/watch?v=5_rTuzuasAE) | The Diseases That Make the Wealthy Destitute. 31(B) - Swami Sri Sharnanand Ji Maharaj | [txt](5_rTuzuasAE/transcript.txt) |
 | done | 2019-02-01 | 29:52 | [ekIEZA4ELjA](https://www.youtube.com/watch?v=ekIEZA4ELjA) | सांप्रदायिक भेद बुरा नहीं है – प्रीतका भेद बुरा है। 31(अ)  - Swami Sri Sharnanand Ji Maharaj | [txt](ekIEZA4ELjA/transcript.txt) |
