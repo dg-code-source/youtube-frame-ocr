@@ -1,0 +1,796 @@
+Video: https://www.youtube.com/watch?v=1eRRv8NxqV8
+Engines: Tesseract + RapidOCR + Tesseract (best)
+Slides: 20 | with disagreements: 20 | majority-resolved slides: 17 | consensus slides: 16 | heuristic tie-break slides: 5
+============================================================
+
+[00:00] method=consensus+heuristic agreement=0.522
+Line 1:
+  Tesseract         : (no line)
+  RapidOCR           [0.90]: त्याग
+  Tesseract (best)   [0.56]: दि
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: higher calibrated confidence (+0.41)
+  Final: त्याग
+Line 2:
+  Tesseract          [0.68]: है
+  RapidOCR          : (no line)
+  Tesseract (best)   [0.53]: कक”
+  Decision: heuristic tie-break
+  Chosen: Tesseract
+  Reason: higher calibrated confidence (+0.12)
+  Final: है
+Line 3:
+  Tesseract         : (no line)
+  RapidOCR           [0.98]: प्रेम
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
+  Final: प्रेम
+Line 5:
+  Tesseract          [0.71]: सेवा संघ व 7 हे «7
+  RapidOCR           [0.95]: मानव सेवा संघ के प्रवर्तक सन्त ब्रह्मलीन पूज्यपाद
+  Tesseract (best)   [0.80]: सेवा संघ के सन्तश््रह्मलीन
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.65)
+  Final: मानव सेवा संघ के प्रवर्तक सन्त ब्रह्मलीन पूज्यपाद
+Line 6:
+  Tesseract          [0.77]: संघ के प्रवत्तक पूज्यपाद
+  RapidOCR          : (no line)
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: Tesseract
+  Reason: only Tesseract detected this line
+  Final: संघ के प्रवत्तक पूज्यपाद
+Line 8:
+  Tesseract         : (no line)
+  RapidOCR           [0.94]: स्वामी श्री शरणानन्द जी
+  Tesseract (best)   [0.61]: छा हर 7 बा: [व
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: higher calibrated confidence (+0.41)
+  Final: स्वामी श्री शरणानन्द जी
+Line 11:
+  Tesseract          [0.81]: प्राथना व
+  RapidOCR           [0.98]: संगीतुमय प्रार्थना-कीर्तन-भजन
+  Tesseract (best)   [0.49]: न है;
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: संगीतुमय प्रार्थना-कीर्तन-भजन
+Line 13:
+  Tesseract          [0.59]: श्रीरमशरण सश्य्वती बह 2208 0
+  RapidOCR           [0.94]: (श्रीशरीरामशरण सरस्वती जी महाराज
+  Tesseract (best)   [0.60]: « श्रीरामशरण सरस्वती:
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.76)
+  Final: (श्रीशरीरामशरण सरस्वती जी महाराज
+Line 14:
+  Tesseract          [0.71]: है "(कन्हैया लाल ११ - $ है ५. है के वाणी ५
+  RapidOCR          : (no line)
+  Tesseract (best)   [0.82]: देख
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: higher calibrated confidence (+0.10)
+  Final: देख
+Line 15:
+  Tesseract          [0.74]: 3 राज:
+  RapidOCR           [0.92]: (कन्हैया लाल दुगड़) के वाणी में
+  Tesseract (best)   [0.64]: रे कम के वाणी 4 ज 2"
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: heuristic pairwise wins: 2/2 pair comparisons
+  Final: (कन्हैया लाल दुगड़) के वाणी में
+Line 16:
+  Tesseract          [0.52]: है; 9 कैट.
+  RapidOCR          : (no line)
+  Tesseract (best)   [0.56]: कै. # नि जे 2५
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: higher calibrated confidence (+0.05)
+  Final: कै. # नि जे 2५
+Line 17:
+  Tesseract          [0.51]: ६ की
+  RapidOCR          : (no line)
+  Tesseract (best)   [0.60]: टूर
+  Decision: heuristic tie-break
+  Chosen: Tesseract (best)
+  Reason: higher calibrated confidence (+0.10)
+  Final: टूर
+
+[00:06] method=majority+consensus agreement=0.958
+Line 1:
+  Tesseract          [0.93]: प्रार्थना
+  RapidOCR           [0.99]: प्रार्थना - 1
+  Tesseract (best)   [0.93]: प्रार्थना -
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: प्रार्थना -
+Line 3:
+  Tesseract          [0.90]: हैतुकी कृपा से, दुःखी प्राणीयों के हृदय में,त्याग का ब
+  RapidOCR           [0.95]: महैतुकी कृपा से, ु:खी प्राणीयों के हृदय में,त्याग का ब
+  Tesseract (best)   [0.88]: हैतुकी कृपा से, दु:खी प्राणीयों के का ब
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: महैतुकी कृपा से, ु:खी प्राणीयों के हृदय में,त्याग का ब
+Line 4:
+  Tesseract          [0.92]: वम, सुखी प्राणियों के हुद॒य में, सेवा का बल प्रदान
+  RapidOCR           [0.95]: वम, सुखी प्राणियों के हृदय में, सेवा का बल प्रदवान क
+  Tesseract (best)   [0.87]: बम, सुखी प्राणियों के हृदय में, सेवा का बल प्रदान द
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: वम, सुखी प्राणियों के हृदय में, सेवा का बल प्रदावान क
+Line 5:
+  Tesseract          [0.88]: जेससे वे सुख- दु:ख के बंधन से मुक्त हो, आपके,
+  RapidOCR           [0.94]: जिससे वेर सुख- दुःख के बंधन से मुक्त हो, आपके, पि
+  Tesseract (best)   [0.83]: नेंससे वे सुख- दुःख के बंधन से मुक्त हो, आपके, पटि
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.91)
+  Final: जिससे वेर सुख- दुःख के बंधन से मुक्त हो, आपके, पि
+Line 6:
+  Tesseract          [0.92]: प्रेम का, आस्वादन कर, कृतकृत्य हो जायें।
+  RapidOCR           [0.93]: प्रम का, आस्वादन कर, कृतकृत्य हो जायें।
+  Tesseract (best)   [0.93]: प्रेम का, आस्वादन कर, हो
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: प्रेम का, आस्वादन कर, कृतकृत्य हो जायें।
+
+[04:30] method=majority+consensus agreement=0.138
+Line 1:
+  Tesseract          [0.96]: संत हृदय की करुणा पुकार
+  RapidOCR           [0.97]: संत हृदय की करूणा पुकार
+  Tesseract (best)   [0.95]: संत हृदय की करुणा पुकार
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: संत हृदय की करुणा पुकार
+Line 2:
+  Tesseract          [0.93]: हे हृदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+  RapidOCR           [0.87]: हे हृदयेश्वर, हे सवेश्र, हे प्राणेशवर, है परमेश्वर
+  Tesseract (best)   [0.93]: हे हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.93)
+  Final: हे हृदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+Line 3:
+  Tesseract          [0.88]: हे हृदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+  RapidOCR           [0.80]: हे हृदयेश्वर, हे सवेश्र, The प्राणेश्वर, हेै परमेश्वर
+  Tesseract (best)   [0.89]: हे हे हे प्राणेश्वर, हे परमेश्वर
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.90)
+  Final: हे हृदयेश्वर, हे सवेश्र, The प्राणेश्वर, हे परमेश्वर
+Line 4:
+  Tesseract          [0.91]: हे हृदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+  RapidOCR           [0.93]: हे हृदयेश्वर, हे सव्ेश्वर, है प्राणेश्वर, है परमेश्वर
+  Tesseract (best)   [0.84]: हे हदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: हे हृदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+Line 5:
+  Tesseract          [0.93]: हे हृदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+  RapidOCR           [0.90]: हे हृदयेश्वर, हे सरवं्र, प्राणेश्वर, है परमेश्वर।
+  Tesseract (best)   [0.87]: हे हृद्येश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: हे हृदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+Line 6:
+  Tesseract          [0.92]: हे हृदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+  RapidOCR           [0.91]: हे हृदयेश्वर, हे सरवें्वर, प्राणेश्वर, हेै परमेश्वर
+  Tesseract (best)   [0.88]: हे हदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: हे हृदयेश्वर, हे सर्वेश्वर, हे प्राणेश्वर, हे परमेश्वर
+
+[06:57] method=majority+consensus agreement=0.607
+Line 1:
+  Tesseract          [0.96]: संत हृदय की करुणा पुकार
+  RapidOCR           [0.98]: संत हृदय की करुणा पुकार
+  Tesseract (best)   [0.95]: संत की करुणा पुकार
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: संत हृदय की करुणा पुकार
+Line 2:
+  Tesseract          [0.94]: हे समर्थ, हे करूणा सागर, विनती यह स्वीकार करो
+  RapidOCR           [0.96]: समर्थ, है करुणा सागर, विनती यह स्वीकार करो।
+  Tesseract (best)   [0.90]: हे समर्थ, हे करुणा सागर, विनती यह स्वीकार करो
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: हे समर्थ, हे करुणा सागर, विनती यह स्वीकार करो।
+Line 3:
+  Tesseract          [0.94]: हे समर्थ, हे करूणा सागर, विनती यह स्वीकार करो
+  RapidOCR           [0.93]: समर्थ, है करुणा सागर, विनती यह स्वीकार करो।
+  Tesseract (best)   [0.92]: हे समर्थ, हे करुणा सागर, विनती यह स्वीकार करो
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: हे समर्थ, हे करुणा सागर, विनती यह स्वीकार करो।
+Line 4:
+  Tesseract          [0.95]: भूल दिखाकर उसे मिटाकर, अपना प्रेम प्रदान करो
+  RapidOCR           [0.97]: भूल दिखाकर उसे मिटाकर, अपना ्रेम प्रदान करो।
+  Tesseract (best)   [0.94]: भूल दिखाकर उसे मिटाकर, अपना प्रेम प्रदान करो
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: भूल दिखाकर उसे मिटाकर, अपना प्रेम प्रदान करो।
+Line 5:
+  Tesseract          [0.93]: भूल दिखाकर उसे मिटाकर, अपना प्रेम प्रदान करो
+  RapidOCR           [0.94]: भूल दिखाकर उसे मिटाकर, अपना प्रे प्रदान करो।
+  Tesseract (best)   [0.90]: भूल दिखाकर उसे मिटाकर, अपना प्रेम प्रदान करो ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: भूल दिखाकर उसे मिटाकर, अपना प्रेम प्रदान करो।
+Line 6:
+  Tesseract          [0.92]: पीर हरो हरि पीर हरो हरि पीर हरो प्रभु पीर हरो ।
+  RapidOCR           [0.95]: पीर हरो हिरि पीर हरो हर पीर हरो प्रभु पीर हरो ।
+  Tesseract (best)   [0.92]: पीर हरो हरि पीर हरो हरि पीर हरो प्रभु पीर हरो ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: पीर हरो हरि पीर हरो हरि पीर हरो प्रभु पीर हरो ।
+Line 7:
+  Tesseract          [0.93]: पीर हरो हरि पीर हरो हरि पीर हरो प्रभ पीर हरो ।
+  RapidOCR           [0.92]: पीर हरो हरि पीर हरो हरि पीर हरो प्रभु पीर हरो ।
+  Tesseract (best)   [0.89]: पीर हरो हरि पीर हरो हरि पीर हरो प्रभ पीर हरो ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: पीर हरो हरि पीर हरो हरि पीर हरो प्रभ पीर हरो ।
+
+[09:42] method=majority+consensus+heuristic agreement=0.879
+Line 1:
+  Tesseract          [0.77]: ज्यू
+  RapidOCR           [0.87]: प्राथना - 2
+  Tesseract (best)  : (no line)
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: higher calibrated confidence (+0.21)
+  Final: प्राथना - 2
+Line 3:
+  Tesseract          [0.88]: ग्राप अपनी सुधामयी, सर्व समर्थ, पतितपावनी, अहैतुः
+  RapidOCR           [0.95]: आप अपनी सुधामयी, सर्व समरथ, ं, पतितपावनी, अहैतुव
+  Tesseract (best)   [0.88]: अपनी सुधामयी, सर्व समर्थ, पतितपावनी, अहैतु'
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.93)
+  Final: आप अपनी सुधामयी, सर्व समर्थ, ं, पतितपावनी, अहैतुव
+Line 4:
+  Tesseract          [0.95]: कृपा से, मानव मात्र को, विवेक का आदुर तथा बल व
+  RapidOCR           [0.98]: कृपा से, मानव मात को, विवेक का आदर तथा बल क
+  Tesseract (best)   [0.92]: कृपा से, मानव मात्र को, विवेक का आदर तथा बल व
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: कृपा से, मानव मात्र को, विवेक का आदुर तथा बल व
+Line 5:
+  Tesseract          [0.95]: करने की सामर्थ्य प्रदान करें एवं हे करुणा
+  RapidOCR           [0.95]: सदुपयोग करने की सामर्थ प्रदान कें एवं है करुणा
+  Tesseract (best)   [0.95]: सदुपयोग करने की सामर्थ्य प्रदान करें एवं हे करुणा
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.94)
+  Final: सदुपयोग करने की सामर्थ् प्रदान क एवं हे करुणा
+Line 6:
+  Tesseract          [0.90]: अपनी अपार करुणा से शीघ्र ही राग-द्वेश का न
+  RapidOCR           [0.89]: गागर । अपनी अपार करुणा से शीपघ्र ही राग-दवेश का ना
+  Tesseract (best)   [0.87]: एगर । अपनी अपार करुणा से शीघ्र ही राग-ट्रेश का न
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.90)
+  Final: गागर । अपनी अपार करुणा से शीपघ्र ही राग-दवेश का न
+Line 7:
+  Tesseract          [0.90]: रें। सभी का जीवन सेवा-त्याग-प्रेम से परिषूर्ण हो जा
+  RapidOCR           [0.93]: रें। सभी का जीवन सेवा-त्याग-परम से परिपूर्ण हो जा
+  Tesseract (best)   [0.94]: रें। सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जा
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: रें। सभी का जीवन सेवा-त्याग-प्रेम से परिपूर्ण हो जा
+
+[12:46] method=majority agreement=0.945
+Line 2:
+  Tesseract          [0.95]: त्याग रुप बल दो दुखियो को,
+  RapidOCR           [0.95]: त्याग रुूप बल दो दुखियो को,
+  Tesseract (best)   [0.95]: त्याग रुप बल दो दुखियो को,
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: त्याग रुप बल दो दुखियो को,
+Line 5:
+  Tesseract          [0.92]: मुक्त जगत्‌ के प्राणी ।
+  RapidOCR           [0.92]: मुक्त जगत् न्के प्राणी ।
+  Tesseract (best)   [0.91]: मुक्त जगत्‌ के प्राणी ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: मुक्त जगत्‌ के प्राणी ।
+Line 6:
+  Tesseract          [0.88]: रे स्वामी मेरे स्वामी कृपा करो हे अर्न्तयार्म
+  RapidOCR           [0.95]: मेरे स्वामी मेरे स्वामी कृपा करो हे अन्तयामी
+  Tesseract (best)   [0.92]: रे स्वामी मेरे स्वामी कृपा करो हे अर्न्तयार्मी
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: रे स्वामी मेरे स्वामी कृपा करो हे अर्न्तयार्मी
+
+[14:20] method=majority+consensus agreement=0.938
+Line 3:
+  Tesseract          [0.89]: हो कृत कृत्य तत्त्व जीवन का
+  RapidOCR           [0.93]: हो कृत कृत्य तत्व जीवन का
+  Tesseract (best)   [0.94]: हो कृत कृत्य तत्त्व जीवन का
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: हो कृत कृत्य तत्त्व जीवन का
+Line 5:
+  Tesseract          [0.94]: सेवा त्याग प्रेम पहिचानी
+  RapidOCR           [0.95]: सेवा त्याग प्रेम पहिंचानी
+  Tesseract (best)   [0.94]: सेवा त्याग प्रेम पहिचानी
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: सेवा त्याग प्रेम पहिचानी
+Line 6:
+  Tesseract          [0.91]: मेरे स्वामी मेरे स्वामी कृपा करो हे
+  RapidOCR           [0.96]: मेरे स्वामी मेरे स्वामी कृपा करो हे अन्तयामी।
+  Tesseract (best)   [0.90]: मेरे स्वामी मेरे स्वामी कृपा करो अन्तेयामी ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: मेरे स्वामी मेरे स्वामी कृपा करो हे अन्तयामी।
+
+[14:56] method=majority+consensus agreement=0.888
+Line 2:
+  Tesseract          [0.94]: आप अपनी सुधारुपिणी,
+  RapidOCR           [0.99]: आप अपनी सुधारपणी,
+  Tesseract (best)   [0.94]: आप अपनी सुधारुपिणी,
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: आप अपनी सुधारुपिणी,
+Line 5:
+  Tesseract          [0.87]: कृपा करो हे
+  RapidOCR           [0.96]: कृपा करो हे अ्तयामी।
+  Tesseract (best)   [0.86]: कृपा करो हे अर्न्तयामी ।
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.91)
+  Final: कृपा करो हे अ्तयामी।
+Line 6:
+  Tesseract          [0.88]: मेरे स्वामी मेरे स्वामी कृपा करो हे
+  RapidOCR           [0.96]: मेरे स्वामी मेरे स्वामी कृपा करो है अन्तयामी।
+  Tesseract (best)   [0.91]: मेरे स्वामी मेरे स्वामी कृपा करो हे ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: मेरे स्वामी मेरे स्वामी कृपा करो हे ।
+
+[16:11] method=majority agreement=0.981
+Line 1:
+  Tesseract          [0.91]: भजन
+  RapidOCR          : (no line)
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: Tesseract
+  Reason: only Tesseract detected this line
+  Final: भजन
+Line 2:
+  Tesseract          [0.95]: साधनरत हो साधक भैया, साधनरत हो साधक भैया
+  RapidOCR           [0.96]: साधनरत हो साधक भैया, साधनरत हो साधक भैया,
+  Tesseract (best)   [0.92]: हो साधक भैया, साथनरत हो साधक भैया
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: साधनरत हो साधक भैया, साधनरत हो साधक भैया,
+Line 3:
+  Tesseract          [0.93]: परमेश्वर पार करे नेया, साधनरत हो साधक भैया
+  RapidOCR           [0.97]: परमेश्वर पार कर नैया, साधनरत हो साधक भैया।
+  Tesseract (best)   [0.85]: परमेश्वर पार करे नैया, साधनरत हो साधक भैया ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: परमेश्वर पार कर नैया, साधनरत हो साधक भैया।
+
+[16:57] method=majority+consensus agreement=0.946
+Line 2:
+  Tesseract          [0.92]: परमेश्वर पार करे नैया, साधनरत हो साधक
+  RapidOCR           [0.95]: परमेश्वर पार करे नैया, साधनरत हो साधक भैया।
+  Tesseract (best)   [0.85]: परमेश्वर पार करे नैया, साधनरत हो साधक भैया ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: परमेश्वर पार करे नैया, साधनरत हो साधक भैया।
+Line 4:
+  Tesseract          [0.94]: जगहित रत तन मन धन त्रय हो ।
+  RapidOCR           [0.94]: जगहित रत तन मन धन लय हो ।
+  Tesseract (best)   [0.86]: जगहित रत तन मन धन लय हो ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: जगहित रत तन मन धन लय हो ।
+Line 5:
+  Tesseract          [0.92]: सम उद्यम शरणाश्रराय हो
+  RapidOCR           [0.90]: सम दम उद्म शरणाश्राय हो
+  Tesseract (best)   [0.84]: सम दम उद्यम शरणाश्रराय हो
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.95)
+  Final: सम दम उद्यम शरणाश्रराय हो
+Line 7:
+  Tesseract          [0.92]: परमेश्वर पार करे नैया,
+  RapidOCR           [0.90]: परमेश्वर पार करैे नेया,
+  Tesseract (best)   [0.91]: पार करे नैया,
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.92)
+  Final: परमेश्वर पार करे नैया,
+Line 8:
+  Tesseract          [0.93]: प्राधनरत हो साधक भैया। साधनरत हो साधक भैया
+  RapidOCR           [0.94]: साधनरत हो साधक भैया। साधनरत हो साधक भैया
+  Tesseract (best)   [0.85]: प्राधनरत हो साधक भैया। साधनरत हो साधक भैया
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: प्राधनरत हो साधक भैया। साधनरत हो साधक भैया
+
+[18:15] method=majority agreement=0.952
+Line 4:
+  Tesseract          [0.93]: स्वार्थ बिना जो सबकी सेवा, करते नहीं अचाते ।
+  RapidOCR           [0.98]: स्वार्थ बिना जो सबकी सेवा, करते नहीं अघाते ।
+  Tesseract (best)   [0.92]: स्वार्थ बिना जो सबकी सेवा, करते नहीं अचाते ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: स्वार्थ बिना जो सबकी सेवा, करते नहीं अचाते ।
+Line 5:
+  Tesseract          [0.92]: र दुख दुखी सुखी पर सुख लख, प्रभु को वो जन भात
+  RapidOCR           [0.95]: पर दुख दुखी सुखी पर सुख लख, प्रभु को वो जन भाते
+  Tesseract (best)   [0.94]: र दुख दुखी सुखी पर सुख लख, प्रभु को वो जन भाते
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: र दुख दुखी सुखी पर सुख लख, प्रभु को वो जन भाते
+Line 6:
+  Tesseract          [0.95]: हरि के नाते से सब नाते, इससे सभी सुहाते ।
+  RapidOCR           [0.92]: हरि के नाते से सब नाते, इसे सभी सुहाते ।
+  Tesseract (best)   [0.94]: हरि के नाते से सब नाते, इससे सभी सुहाते ।
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: हरि के नाते से सब नाते, इससे सभी सुहाते ।
+Line 7:
+  Tesseract          [0.95]: हरि के नाते से सब नाते, इससे सभी सहाते ।
+  RapidOCR           [0.96]: हरि के नाते से सब नाते, इससे सभी सुहाते ।
+  Tesseract (best)   [0.91]: हरि के नाते से सब नाते, इससे सभी सहाते ।
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: हरि के नाते से सब नाते, इससे सभी सहाते ।
+
+[19:48] method=majority+consensus agreement=0.925
+Line 1:
+  Tesseract          [0.94]: सौपां जो दायित्व हमे हम, क्यों न उसे कर पाते
+  RapidOCR           [0.97]: सौपां जो दायित् हमे हम, क्यों न उसे कर पाते
+  Tesseract (best)   [0.94]: सौपां जो दायित्व हमे हम, क्यों न उसे कर पाते
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: सौपां जो दायित्व हमे हम, क्यों न उसे कर पाते
+Line 2:
+  Tesseract          [0.93]: चूंकि प्राप्त का हम अविवेकी, दुरुपयोग कर जाते ॥
+  RapidOCR           [0.95]: चूंकि प्राप्त का हम अविवेकी, दुरूपयोग कर जाते ॥
+  Tesseract (best)   [0.94]: चूंकि प्राप्त का हम अविवेकी, दुरुपयोग कर जाते ॥
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: चूंकि प्राप्त का हम अविवेकी, दुरुपयोग कर जाते ॥
+Line 6:
+  Tesseract          [0.92]: असली मांग जगे से पहले, सिद्धि स्वांग धर लाते ॥
+  RapidOCR           [0.94]: असली मांग जगे से पहले, सिद्ि स्वांग धर लाते ॥
+  Tesseract (best)   [0.93]: असली मांग जगे से पहले, सिद्धि स्वांग धर लाते ॥
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: असली मांग जगे से पहले, सिद् स्वांग धर लाते ॥
+Line 8:
+  Tesseract         : (no line)
+  RapidOCR           [0.63]: चत कैे नते मे ममन नते
+  Tesseract (best)  : (no line)
+  Decision: single
+  Chosen: RapidOCR
+  Reason: only RapidOCR detected this line
+  Final: चत कैे नते मे ममन नते
+
+[23:08] method=majority+consensus agreement=0.972
+Line 1:
+  Tesseract          [0.92]: खेलो खेलो होली रे, कृष्ण बांसुरी बोली रे, खेलो खेलो होली रे
+  RapidOCR           [0.94]: खेलो खेलो होली रे, कृष्ण बांसुरी बोली रे, खेलो खेलो होली रे
+  Tesseract (best)   [0.94]: खेलो खेलो होली रे, कृष्ण बांसुरी बोली रे, खेलो होली रे
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: खेलो खेलो होली रे, कृष्ण बांसुरी बोली रे, खेलो खेलो होली रे
+Line 2:
+  Tesseract          [0.93]: गुरु बचनामृत री गुलाल हो, सतप्रचार री उछाल हो
+  RapidOCR           [0.92]: (1) गुरु बचनामृत री गुलाल हो, सतप्रचार री चहु उछाल हो
+  Tesseract (best)   [0.92]: गुरु बचनामृत री गुलाल हो, सतप्रचार री चहूं उछाल हो
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.95)
+  Final: (1) गुरु वचनामृत री गुलाल हो, सतप्रचार री चहु उछाल हो
+Line 3:
+  Tesseract          [0.90]: मनव सेवा संघ थाल हो साधक टोली रे
+  RapidOCR           [0.97]: मनव सेवा संघ थाल हो साधक टोली रे
+  Tesseract (best)   [0.88]: मनव सेवा संघ थधाल हो साधक टोली रे
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: मनव सेवा संघ थाल हो साधक टोली रे
+Line 4:
+  Tesseract          [0.95]: टोली रे
+  RapidOCR           [0.96]: साधक टोली रे
+  Tesseract (best)   [0.92]: साधक टोली रे
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: साधक टोली रे
+Line 5:
+  Tesseract          [0.94]: खेलो खेलो होली रे, कृष्ण बांसुरी बोली रे,
+  RapidOCR           [0.95]: खेलो खेलो होली रे, कृषण बांसुरी बोली रे,
+  Tesseract (best)   [0.91]: खेलो खेलो होली रे, कृष्ण बांसुरी बोली रे,
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: खेलो खेलो होली रे, कृष्ण बांसुरी बोली रे,
+Line 6:
+  Tesseract          [0.94]: खेलो खेलो होली रे
+  RapidOCR           [0.99]: खेलो खेलो होली रे
+  Tesseract (best)   [0.94]: खेलो होली रे
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: खेलो खेलो होली रे
+
+[24:34] method=majority+consensus agreement=0.938
+Line 1:
+  Tesseract         : (no line)
+  RapidOCR          : (no line)
+  Tesseract (best)   [0.92]: भजन
+  Decision: single
+  Chosen: Tesseract (best)
+  Reason: only Tesseract (best) detected this line
+  Final: भजन
+Line 2:
+  Tesseract          [0.89]: (2) योग बोध का रंग अमोलो प्रेमानंदु नीर में चोलो
+  RapidOCR           [0.96]: (2) योग बोध का रे रंग अमोलो प्रेमानंद नीर में घोलो।
+  Tesseract (best)   [0.92]: (2) योग का रंग अमोलो नीर में घोलो
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.93)
+  Final: (2) योग बोध का रे रंग अमोलो प्रेमानंद नीर में घोलो।
+Line 3:
+  Tesseract          [0.93]: भर भर श्रद्धा पात्न उड़ेलो, भई रंग रोली रे,
+  RapidOCR           [0.89]: भर भर श्रद्रा पाल उड़ेलो, भई रंग रे रोली रे,
+  Tesseract (best)   [0.94]: भर भर श्रद्धा पात्र उड़ेलो, भई रंग रोली रे,
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: भर भर श्रद्धा पात् उड़ेलो, भई रंग रे रोली रे,
+Line 4:
+  Tesseract          [0.94]: भई रंग रोली रे
+  RapidOCR           [0.92]: भई रंगरे रोली रे
+  Tesseract (best)   [0.93]: भई रंग रोली रे
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: भई रंग रोली रे
+Line 6:
+  Tesseract          [0.94]: खेलो खेलो होली रे
+  RapidOCR           [0.94]: खेलोर खेलो होली रे
+  Tesseract (best)   [0.93]: खेलो खेलो होली रे
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: खेलो खेलो होली रे
+
+[26:29] method=majority+consensus+heuristic agreement=0.960
+Line 1:
+  Tesseract          [0.47]: भजन
+  RapidOCR           [0.90]: भजन ने.-४
+  Tesseract (best)  : (no line)
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: contains the %s result (more complete)
+  Final: भजन ने.-४
+Line 3:
+  Tesseract          [0.86]: चम चम चमके विरह मिलण री।
+  RapidOCR           [0.94]: चम चम चमकै विरह मिलण री।
+  Tesseract (best)   [0.89]: चम चम चमकै विरह मिलण री ।
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: चम चम चमकै विरह मिलण री।
+Line 5:
+  Tesseract          [0.78]: लठ़्टा टोली रे॥
+  RapidOCR           [0.96]: लठ्टा टोली रे॥
+  Tesseract (best)  : (no line)
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: higher calibrated confidence (+0.29)
+  Final: लठ्टा टोली रे॥
+Line 6:
+  Tesseract          [0.87]: अहो भाई लठ्टा टोली रे ॥
+  RapidOCR           [0.95]: अहो भाई ल लठ्टा टोली रे॥
+  Tesseract (best)   [0.92]: अहो भाई टोली रे ॥
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: अहो भाई ल लठ्टा टोली रे॥
+Line 8:
+  Tesseract          [0.89]: खेलों खेलो होली लीरे॥
+  RapidOCR           [0.98]: खेलोर खेलो होली रे॥
+  Tesseract (best)   [0.78]: खेलों खेलो ! होली ली रे ॥
+  Decision: majority
+  Chosen: Tesseract
+  Reason: majority (2/3 agree on normalized text)
+  Final: खेलों खेलो होली लीरे॥
+
+[27:24] method=majority+consensus+heuristic agreement=0.920
+Line 1:
+  Tesseract          [0.95]: सेवा त्याग प्रेम री लाठी, हाथाँ पकडी काठी
+  RapidOCR           [0.99]: (5) सेवा त्याग प्रेम री लाठी, दोन्यूह हाथाँ पकडी काठी
+  Tesseract (best)   [0.93]: '5) सेवा त्याग प्रेम री लाठी, हाथाँ पकडी काठी
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 near-identical; weighted character consensus)
+  Final: '5) सेवा त्याग प्रेम री लाठी, हाथाँ पकडी काठी
+Line 2:
+  Tesseract          [0.94]: मार अहम की होज्या माटी, होली रे ॥
+  RapidOCR           [0.93]: मार अहम की होज्या माटी, लदटूम होली रे॥
+  Tesseract (best)   [0.90]: मार अहम की होज्या माटी, लट्टम होली रे ॥
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.93)
+  Final: मार अहम की होज्या माटी, लदटूम होली रे॥
+Line 3:
+  Tesseract          [0.97]: होली रे
+  RapidOCR           [0.82]: लदटूम होली रे
+  Tesseract (best)   [0.95]: होली रे
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: lone result is more complete and contains the majority text (confidence comparable)
+  Final: लदटूम होली रे
+Line 5:
+  Tesseract          [0.92]: खेलो खेलों होली रे,
+  RapidOCR           [0.98]: खेलो खेलो होली रे,
+  Tesseract (best)   [0.94]: खेलो खेलों होली रे,
+  Decision: majority
+  Chosen: Tesseract (best)
+  Reason: majority (2/3 agree on normalized text)
+  Final: खेलो खेलों होली रे,
+
+[28:21] method=majority+consensus+heuristic agreement=0.969
+Line 1:
+  Tesseract         : (no line)
+  RapidOCR           [0.93]: भजन ने.-4
+  Tesseract (best)   [0.75]: सजन
+  Decision: heuristic tie-break
+  Chosen: RapidOCR
+  Reason: higher calibrated confidence (+0.27)
+  Final: भजन ने.-4
+Line 2:
+  Tesseract          [0.86]: (6) यदि बृज कुंज गलयाँ नहीं चीन्ही,
+  RapidOCR           [0.97]: (6) यदि बृज कुंज गलयाँ नहीं चीन्ही,
+  Tesseract (best)   [0.93]: (6) यदि बृज कुंज गलयाँ नहीं
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: (6) यदि बृज कुंज गलयाँ नहीं चीन्ही,
+Line 4:
+  Tesseract          [0.86]: सदुगुण शरणानन्द रुपिणी,
+  RapidOCR           [0.92]: सद्गुण शरणानन्द रपिणी,
+  Tesseract (best)   [0.75]: सदुगुण शरणानन्द्‌ रुपिणी,
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.98)
+  Final: सदुगुण शरणानन्द रूपिणी,
+Line 5:
+  Tesseract          [0.82]: चढठज्या डोली रे ॥
+  RapidOCR           [0.98]: चढज्या डोली रे॥
+  Tesseract (best)   [0.92]: चढज्या डोली रे ॥
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: चढज्या डोली रे॥
+Line 7:
+  Tesseract          [0.94]: खेलो खेलो होली रे, कृष्ण वांसुरी बोली रे,
+  RapidOCR           [0.90]: खेलो खेलो होली रे, कृष्ण वांसुरी बोलीरे
+  Tesseract (best)   [0.95]: खेलो होली रे, कृष्ण वांसुरी बोली रे,
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: खेलो खेलो होली रे, कृष्ण वांसुरी बोलीरे
+
+[29:23] method=consensus agreement=0.880
+Line 1:
+  Tesseract          [0.96]: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय
+  RapidOCR           [0.98]: श्री राम जयर राम जय जय राम, श्ी राम जय राम जय जय राम
+  Tesseract (best)   [0.94]: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय राः
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: श्री राम जयर राम जय जय राम, श्ी राम जय राम जय जय राम
+Line 3:
+  Tesseract          [0.95]: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय रा
+  RapidOCR           [0.96]: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय राम
+  Tesseract (best)   [0.95]: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय राः
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: all 3 candidates near-identical; weighted character consensus
+  Final: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय राम
+Line 4:
+  Tesseract          [0.96]: रोम रोम में रम जाओ राम मेरे कण कण में बस जाओ रा
+  RapidOCR           [0.97]: मेरे रोम रोम में रम जाओ राम मेरे कण कण में बस जाओ रा
+  Tesseract (best)   [0.93]: परे रोम रोम में रम जाओ राम मेरे कण कण में बस जाओ रा
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.96)
+  Final: मेरे रोम रोम में रम जाओ राम मेरे कण कण में बस जाओ रा
+
+[30:09] method=consensus agreement=0.950
+Line 3:
+  Tesseract          [0.94]: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय राः
+  RapidOCR           [0.97]: श्री राम जय राम जय जय राम, श्रीर राम जय राम जय जय राम
+  Tesseract (best)   [0.94]: भ्री राम जय राम जय जय राम, श्री राम जय राम जय जय राः
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: श्री राम जय राम जय जय राम, श्रीर राम जय राम जय जय राःम
+Line 4:
+  Tesseract          [0.89]: घट घट वासी राजा राम राज राजा राम ॥
+  RapidOCR           [0.99]: घट घट वासी राजा राम राज सन्यासी राजा राम ॥
+  Tesseract (best)   [0.89]: चट घट वासी राजा राम राज सन्यासी राजा राम ॥
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: घट घट वासी राजा राम राज सन्यासी राजा राम ॥
+Line 6:
+  Tesseract          [0.94]: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय राग
+  RapidOCR           [0.98]: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय राम
+  Tesseract (best)   [0.94]: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय राः
+  Decision: weighted character consensus
+  Chosen: RapidOCR
+  Reason: weighted character consensus after sequence alignment (max similarity 0.97)
+  Final: श्री राम जय राम जय जय राम, श्री राम जय राम जय जय राम
+
+[30:56] method=majority agreement=0.884
+Line 2:
+  Tesseract          [0.93]: श्री सरस्वती जी महाराज
+  RapidOCR           [0.99]: श्री श्रीरामशरण सरस्वती जी महाराज
+  Tesseract (best)   [0.90]: श्री श्रीरामशरण सरस्वती जी महाराज
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: श्री श्रीरामशरण सरस्वती जी महाराज
+Line 3:
+  Tesseract          [0.93]: (कन्हैया लाल दुगड़)
+  RapidOCR           [0.98]: (कन्हैया लाल दुगड़)
+  Tesseract (best)   [0.92]: लाल दुगड़)
+  Decision: majority
+  Chosen: RapidOCR
+  Reason: majority (2/3 agree on normalized text)
+  Final: (कन्हैया लाल दुगड़)

@@ -1,7 +1,7 @@
 # Channel OCR Pipeline Progress
 
 - Channel: https://www.youtube.com/@SwamiSharnanandJiMaharaj/videos
-- Last updated: 2026-12-25T15:57:58Z
+- Last updated: 2026-12-25T16:05:36Z
 - Rule: skip videos uploaded in current calendar year (2026); process older uploads
 - Output directory: `/mnt/sdcard/Download/code/video/pipeline_out`
 
@@ -10,8 +10,8 @@
 | Metric | Count |
 |---|---:|
 | Discovered | 89 |
-| Done | 80 |
-| Pending (eligible) | 6 |
+| Done | 81 |
+| Pending (eligible) | 5 |
 | Failed (retry with --retry-failed) | 0 |
 | Skipped (current year) | 3 |
 | Skipped (future) | 0 |
@@ -29,7 +29,7 @@
 | pending | 2021-10-18 | 52:10 | [Ybrsu0j9GME](https://www.youtube.com/watch?v=Ybrsu0j9GME) | प्रत्येक वस्तु या प्रभु की है या माया मात्र है, ...42(A)- Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2021-10-16 | 36:31 | [aHZFaLGorwM](https://www.youtube.com/watch?v=aHZFaLGorwM) | सेवा त्याग प्रेम  41(B)- Swami Sri Sharnanand Ji Maharaj | queued |
 | pending | 2021-08-16 | 27:08 | [Ab7bNU_QwOg](https://www.youtube.com/watch?v=Ab7bNU_QwOg) | देवकी माँ का प्रवचन 13(B) - Swami Sri Sharnanand Ji Maharaj | queued |
-| pending | 2021-08-15 | 31:01 | [1eRRv8NxqV8](https://www.youtube.com/watch?v=1eRRv8NxqV8) | संगीतमय प्रार्थना-कीर्तन-भजन 13(A) - Swami Sri Sharnanand Ji Maharaj | queued |
+| done | 2021-08-15 | 31:01 | [1eRRv8NxqV8](https://www.youtube.com/watch?v=1eRRv8NxqV8) | संगीतमय प्रार्थना-कीर्तन-भजन 13(A) - Swami Sri Sharnanand Ji Maharaj | 20 slides, processed 2026-12-25T16:05:36Z |
 | done | 2021-08-13 | 4:52 | [fTQassXOzHk](https://www.youtube.com/watch?v=fTQassXOzHk) | महाप्रयाण संदेश 12(सी) - Swami Sri Sharnanand Ji Maharaj | 12 slides, processed 2026-12-22T20:24:35Z |
 | done | 2019-08-01 | 46:48 | [glgyy7UvsRY](https://www.youtube.com/watch?v=glgyy7UvsRY) | उदारता का शेषजो रहेगा उसीका नाम जीवन है। 41(अ) | 23 slides, processed 2026-12-25T15:57:58Z |
 | done | 2019-03-10 | 35:48 | [I_nHAgTZfjs](https://www.youtube.com/watch?v=I_nHAgTZfjs) | Meera's Lord Girdhar Nagar, meet us and never be separated. 40(b) - Swami Sri Sharnanand Ji Maharaj | 29 slides, processed 2026-12-25T15:27:32Z |
