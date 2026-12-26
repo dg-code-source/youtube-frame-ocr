@@ -365,11 +365,134 @@ def apply_to_repo(video_id, feedback, config_path, state_path, output_override=N
     return save_path
 
 
+def load_video_state(state_path):
+    path = Path(state_path)
+    if not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {}
+    return data.get("videos") or {}
+
+
+def gemini_work_items(state_path):
+    videos = load_video_state(state_path)
+    done = []
+    corrected = []
+    pending = []
+    for video_id, meta in videos.items():
+        if meta.get("status") != "done":
+            continue
+        item = {
+            "id": video_id,
+            "title": meta.get("title") or "",
+            "upload_date": meta.get("upload_date") or "",
+            "slides": meta.get("slides"),
+        }
+        done.append(item)
+        if feedback_path(video_id).is_file():
+            corrected.append(item)
+        else:
+            pending.append(item)
+    return done, corrected, pending
+
+
+def build_gemini_prompt(video_id, meta):
+    raw_path = TRANSCRIPTS_DIR / video_id / "transcript_ocr.txt"
+    if not raw_path.is_file():
+        raw_path = TRANSCRIPTS_DIR / video_id / "transcript.txt"
+    if not raw_path.is_file():
+        raise ValueError("No transcript found for video %s" % video_id)
+    body = _raw_body(raw_path.read_text(encoding="utf-8", errors="ignore"))
+    lines = [
+        "Fix OCR, spelling, grammar, punctuation, and broken matra errors in this Hindi transcript.",
+        "Preserve the full content and order. Do not summarize, abbreviate, or omit any text.",
+        "Return the complete corrected transcript first, then a separate notes section for uncertain fragments and corrections.",
+        "If you cannot fit or retrieve the full transcript, say so clearly and do not silently truncate it.",
+        "",
+        "Video ID: %s" % video_id,
+        "Title: %s" % (meta.get("title") or ""),
+        "Upload date: %s" % (meta.get("upload_date") or ""),
+        "Raw transcript file: transcripts/%s/%s" % (video_id, raw_path.name),
+        "",
+        "----- BEGIN TRANSCRIPT -----",
+        "",
+        body,
+        "",
+        "----- END TRANSCRIPT -----",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def command_status(args):
+    done, corrected, pending = gemini_work_items(args.state)
+    pending_sorted = sorted(pending, key=lambda x: (x["upload_date"], x["id"]), reverse=(args.order == "newest"))
+    print("Gemini correction status")
+    print("  Completed OCR videos: %d" % len(done))
+    print("  Corrected with feedback: %d" % len(corrected))
+    print("  Pending feedback: %d" % len(pending))
+    if pending_sorted:
+        limit = args.limit if args.limit > 0 else len(pending_sorted)
+        print("  Next pending (%s first):" % args.order)
+        for item in pending_sorted[:limit]:
+            print("    %-12s %-10s %s" % (item["id"], item["upload_date"], item["title"]))
+        if len(pending_sorted) > limit:
+            print("    ... %d more" % (len(pending_sorted) - limit))
+    else:
+        print("  All completed videos already have Gemini feedback.")
+    return 0
+
+
+def command_next(args):
+    done, corrected, pending = gemini_work_items(args.state)
+    items = pending
+    if args.video_id:
+        items = [item for item in pending if item["id"] == args.video_id]
+        if not items:
+            if any(item["id"] == args.video_id for item in corrected):
+                print("Video %s already has Gemini feedback." % args.video_id)
+            else:
+                print("Video %s is not a completed video pending Gemini feedback." % args.video_id)
+            return 1
+    if not items:
+        print("No completed video is pending Gemini feedback.")
+        return 0
+    items = sorted(items, key=lambda x: (x["upload_date"], x["id"]), reverse=(args.order == "newest"))
+    item = items[0]
+    prompt = build_gemini_prompt(item["id"], item)
+    out_dir = Path(args.out_dir).expanduser()
+    out_dir.mkdir(parents=True, exist_ok=True)
+    prompt_path = out_dir / ("gemini_prompt_%s.txt" % item["id"])
+    prompt_path.write_text(prompt, encoding="utf-8")
+    print("Next video: %s — %s" % (item["id"], item["title"]))
+    print("Upload date: %s" % item["upload_date"])
+    print("Prompt file: %s" % prompt_path)
+    print("Open the prompt file, paste it into Gemini, then share the conversation URL.")
+    print("Apply with:")
+    print("  python3 gemini_feedback.py apply --video-id %s --url \"https://share.gemini.google/...\"" % item["id"])
+    if args.print_prompt:
+        print()
+        print(prompt)
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(
-        description="Import Gemini OCR feedback (share URL, saved HTML, or corrected text) and apply it to a video transcript.",
+        description="Incremental Gemini OCR feedback workflow: status, next prompt, and apply feedback.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
+    sp = sub.add_parser("status", help="Show completed/pending Gemini correction progress")
+    sp.add_argument("--state", default=str(DEFAULT_STATE), help="Pipeline state path")
+    sp.add_argument("--order", choices=["oldest", "newest"], default="oldest", help="Order for listed pending videos")
+    sp.add_argument("--limit", type=int, default=10, help="Maximum pending videos to list (0 = all)")
+    np = sub.add_parser("next", help="Prepare a Gemini prompt for the next pending video")
+    np.add_argument("--state", default=str(DEFAULT_STATE), help="Pipeline state path")
+    np.add_argument("--video-id", default=None, help="Prepare a specific pending video")
+    np.add_argument("--order", choices=["oldest", "newest"], default="oldest", help="Which pending video to choose")
+    np.add_argument("--out-dir", default="/tmp", help="Directory for the generated prompt file")
+    np.add_argument("--print-prompt", action="store_true", help="Also print the full prompt to stdout")
     ap = sub.add_parser("apply", help="Fetch feedback and apply its corrected text to the transcript")
     ap.add_argument("source", nargs="?", help="Gemini share URL, saved share HTML, or corrected text file")
     ap.add_argument("--url", default=None, help="Gemini share URL")
@@ -381,6 +504,11 @@ def main():
     ap.add_argument("--output", default=None, help="Override pipeline output directory")
     ap.add_argument("--no-sync", action="store_true", help="Only store feedback JSON; do not update transcripts")
     args = parser.parse_args()
+
+    if args.command == "status":
+        raise SystemExit(command_status(args))
+    if args.command == "next":
+        raise SystemExit(command_next(args))
 
     source = args.url or args.file or args.source
     if not source:

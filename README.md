@@ -164,6 +164,17 @@ python3 benchmark/evaluate.py --post-correct lexicon --output benchmark/postcorr
 
 ## Gemini OCR feedback
 
+For an incremental, resumable one-video-at-a-time workflow, see
+[`pipeline/GEMINI_PLAN.md`](pipeline/GEMINI_PLAN.md).
+
+Track progress and prepare the next prompt:
+
+```bash
+python3 gemini_feedback.py status
+python3 gemini_feedback.py next
+# writes /tmp/gemini_prompt_<video_id>.txt for pasting into Gemini
+```
+
 Import a shared Gemini chat that corrects an OCR transcript:
 
 ```bash
