@@ -1,5 +1,34 @@
 # Incremental Gemini OCR Feedback Plan
 
+## Start / Resume Here
+
+Everything needed to resume is in this repository; chat history is not required.
+
+```bash
+cd /mnt/sdcard/Download/code/youtube-frame-ocr
+cat GEMINI_PLAN.md
+python3 gemini_feedback.py status
+python3 gemini_feedback.py next
+```
+
+`next` prepares one ready-to-paste prompt in `/tmp/gemini_prompt_<video_id>.txt`.
+After Gemini returns a share link, apply it, review, and commit:
+
+```bash
+python3 gemini_feedback.py apply --video-id VIDEO_ID --url "https://share.gemini.google/..."
+git add feedback/VIDEO_ID.json feedback/VIDEO_ID.md \
+  transcripts/VIDEO_ID transcripts/master_transcripts.txt videos.json
+git commit -m "Apply Gemini feedback to VIDEO_ID"
+git push origin main
+```
+
+Persistent state lives in:
+
+- `pipeline/state.json` — completed OCR videos and metadata
+- `feedback/` — applied Gemini feedback and notes
+- `transcripts/` — corrected and raw OCR transcripts
+- `GEMINI_PLAN.md` — this workflow guide
+
 ## Goal
 
 Incrementally improve completed OCR transcripts using Gemini corrections, one

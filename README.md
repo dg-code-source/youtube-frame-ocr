@@ -5,6 +5,21 @@ Works with YouTube URLs (downloaded with `yt-dlp`) or local video files.
 
 Typical use case: discourse/lecture/pravachan videos where the speaker's text is shown as slides or text overlays on the video, but no captions exist.
 
+## Resume Work (Start Here)
+
+```bash
+cd /mnt/sdcard/Download/code/youtube-frame-ocr
+
+# Channel OCR pipeline (remaining/skipped videos)
+python3 pipeline.py --dry-run
+python3 pipeline.py --limit 0
+
+# Incremental Gemini feedback workflow
+cat GEMINI_PLAN.md
+python3 gemini_feedback.py status
+python3 gemini_feedback.py next
+```
+
 ## Features
 
 - YouTube URL or local video input
@@ -165,7 +180,7 @@ python3 benchmark/evaluate.py --post-correct lexicon --output benchmark/postcorr
 ## Gemini OCR feedback
 
 For an incremental, resumable one-video-at-a-time workflow, see
-[`pipeline/GEMINI_PLAN.md`](pipeline/GEMINI_PLAN.md).
+[`GEMINI_PLAN.md`](GEMINI_PLAN.md).
 
 Track progress and prepare the next prompt:
 
